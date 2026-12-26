@@ -1,6 +1,8 @@
 /* Nightfall Chess: site-renderer.js
-   Orchestrates automatic GitHub synchronization, periodic refresh, manual
-   refresh UI, loading/error/cached states, and DOM hydration across all pages. */
+   Central GitHub synchronization orchestrator:
+   - Fetches repo metadata, recursive tree (docs + media), releases, and README
+   - Hydrates Home, Features, Download, Updates, About, and real Screenshot Gallery
+   - Broadcasts sync state via `nf:github-synced` for Documentation Center */
 (function () {
   'use strict';
 
@@ -10,6 +12,7 @@
     syncing: false,
     repo: null,
     releases: null,
+    assetIndex: null,
     siteData: null,
     parsedReadme: null,
     sourceLabel: 'cached',
@@ -27,15 +30,13 @@
 
   function setTextAll(selector, value) {
     if (value === undefined || value === null || value === '') return;
-    var nodes = document.querySelectorAll(selector);
-    Array.prototype.forEach.call(nodes, function (el) {
+    Array.prototype.forEach.call(document.querySelectorAll(selector), function (el) {
       el.textContent = String(value);
     });
   }
 
   function updateSyncBars() {
-    var bars = document.querySelectorAll('[data-gh-sync-bar]');
-    Array.prototype.forEach.call(bars, function (bar) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-gh-sync-bar]'), function (bar) {
       var dot = bar.querySelector('[data-gh-sync-dot]');
       var label = bar.querySelector('[data-gh-sync-status]');
       var timeEl = bar.querySelector('[data-gh-sync-time]');
@@ -51,19 +52,12 @@
         btn.setAttribute('aria-busy', state.syncing ? 'true' : 'false');
       }
       if (label) {
-        if (state.syncing) {
-          label.textContent = 'Syncing with GitHub…';
-        } else if (state.error) {
-          label.textContent = 'Offline fallback (' + state.error + ')';
-        } else if (state.sourceLabel === 'live') {
-          label.textContent = 'Synced live from GitHub';
-        } else if (state.sourceLabel === 'not-modified') {
-          label.textContent = 'GitHub up to date (304)';
-        } else if (state.sourceLabel === 'stale-cache') {
-          label.textContent = 'Cached data (GitHub unavailable)';
-        } else {
-          label.textContent = 'Cached GitHub data';
-        }
+        if (state.syncing) label.textContent = 'Syncing with GitHub…';
+        else if (state.error) label.textContent = 'Offline fallback (' + state.error + ')';
+        else if (state.sourceLabel === 'live') label.textContent = 'Synced live from GitHub';
+        else if (state.sourceLabel === 'not-modified') label.textContent = 'GitHub up to date (304)';
+        else if (state.sourceLabel === 'stale-cache') label.textContent = 'Cached data (GitHub unavailable)';
+        else label.textContent = 'Cached GitHub data';
       }
       if (timeEl) {
         timeEl.textContent = state.lastSyncedAt ? 'Last synced: ' + formatRelativeSync(state.lastSyncedAt) : '';
@@ -108,12 +102,11 @@
         link.classList.add('is-disabled');
         link.title = 'No APK asset attached to this release';
         var lbl = link.querySelector('[data-apk-btn-label]');
-        if (lbl) lbl.textContent = 'APK Unavailable — View Releases';
+        if (lbl) lbl.textContent = 'APK Unavailable - View Releases';
       }
     });
 
-    var availabilityNotes = document.querySelectorAll('[data-gh-apk-availability]');
-    Array.prototype.forEach.call(availabilityNotes, function (note) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-gh-apk-availability]'), function (note) {
       if (latest && !hasApk) {
         note.hidden = false;
         note.innerHTML =
@@ -127,24 +120,92 @@
       }
     });
 
-    var releaseLinks = document.querySelectorAll('[data-gh-release-link]');
-    Array.prototype.forEach.call(releaseLinks, function (a) {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-gh-release-link]'), function (a) {
       a.setAttribute('href', releasePage);
     });
+  }
+
+  function renderScreenshotGallery(assetIndex) {
+    var host = document.querySelector('[data-gh-screenshots-gallery]');
+    var countBadge = document.querySelector('[data-gh-screenshots-count]');
+    if (!host) return;
+
+    var screenshots = (assetIndex && Array.isArray(assetIndex.screenshots)) ? assetIndex.screenshots : [];
+    if (countBadge) {
+      countBadge.textContent = screenshots.length
+        ? screenshots.length + ' official captures'
+        : 'Awaiting captures';
+    }
+
+    host.innerHTML = '';
+    if (!screenshots.length) {
+      var empty = document.createElement('div');
+      empty.className = 'callout';
+      empty.innerHTML =
+        '<svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>' +
+        '<div><p><strong>Official Android captures unavailable right now.</strong> Browse <a href="' +
+        NF.root() + 'pages/docs.html?doc=docs%2FSCREENSHOTS.md">SCREENSHOTS.md in Documentation</a> or view the <a href="' +
+        NF.github.REPO_URL + '" target="_blank" rel="noopener noreferrer">GitHub repository</a>.</p></div>';
+      host.appendChild(empty);
+      return;
+    }
+
+    var grid = document.createElement('div');
+    grid.className = 'gh-shot-grid';
+    grid.setAttribute('role', 'group');
+    grid.setAttribute('aria-label', 'Official Android application screenshots from GitHub');
+
+    screenshots.forEach(function (shot) {
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'gh-shot-card';
+      card.setAttribute('data-lightbox', '');
+      card.setAttribute('data-lb-kind', 'image');
+      card.setAttribute('data-lb-src', shot.rawUrl);
+      card.setAttribute('data-lb-alt', shot.title + ': ' + shot.desc);
+      card.setAttribute('data-lb-title', shot.title);
+      card.setAttribute('data-lb-desc', shot.desc + ' (' + shot.path + ')');
+
+      var media = document.createElement('span');
+      media.className = 'gh-shot-card__media';
+      var img = document.createElement('img');
+      img.src = shot.rawUrl;
+      img.alt = shot.title + ' - Nightfall Chess Android screenshot';
+      img.width = 270;
+      img.height = 600;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.setAttribute('data-gh-img', '');
+      media.appendChild(img);
+
+      var meta = document.createElement('span');
+      meta.className = 'gh-shot-card__meta';
+      meta.innerHTML =
+        '<span class="gh-shot-card__title">' + NF.features.escapeHtml(shot.title) + '</span>' +
+        '<span class="gh-shot-card__desc">' + NF.features.escapeHtml(shot.desc) + '</span>';
+
+      card.appendChild(media);
+      card.appendChild(meta);
+      grid.appendChild(card);
+    });
+
+    host.appendChild(grid);
+    if (NF.markdown) NF.markdown.wireImageFallbacks(host);
+    if (NF.refreshLightbox) NF.refreshLightbox();
   }
 
   function renderHomeFeatures(parsed) {
     var host = document.querySelector('[data-gh-home-features]');
     if (!host || !parsed || !Array.isArray(parsed.featureGroups) || !parsed.featureGroups.length) return;
 
-    var iconIds = ['i-grid', 'i-bot', 'i-trophy', 'i-cpu', 'i-user'];
+    var iconIds = ['i-zap', 'i-grid', 'i-bot', 'i-trophy', 'i-puzzle', 'i-cpu', 'i-layers', 'i-shield'];
     host.innerHTML = '';
-    parsed.featureGroups.forEach(function (group, idx) {
+    parsed.featureGroups.slice(0, 6).forEach(function (group, idx) {
       var card = document.createElement('article');
       card.className = 'card card--hover feature-card';
 
       var iconWrap = document.createElement('span');
-      iconWrap.className = 'card__icon' + (idx === 4 ? ' card__icon--violet' : idx === 2 ? ' card__icon--amber' : '');
+      iconWrap.className = 'card__icon' + (idx % 3 === 2 ? ' card__icon--violet' : idx % 3 === 1 ? ' card__icon--amber' : '');
       iconWrap.setAttribute('aria-hidden', 'true');
       iconWrap.innerHTML = '<svg class="icon"><use href="#' + (iconIds[idx] || 'i-layers') + '"></use></svg>';
       card.appendChild(iconWrap);
@@ -158,21 +219,21 @@
       list.className = 'dot-list card__text';
       group.items.slice(0, 3).forEach(function (item) {
         var li = document.createElement('li');
-        li.innerHTML = '<strong>' + NF.features.escapeHtml(item.name) + ':</strong> ' +
-          NF.features.escapeHtml(item.details.slice(0, 115) + (item.details.length > 115 ? '…' : ''));
+        var label = item.name && item.name !== group.title ? '<strong>' + NF.features.escapeHtml(item.name) + ':</strong> ' : '';
+        li.innerHTML = label + NF.features.escapeHtml(item.details.slice(0, 115) + (item.details.length > 115 ? '…' : ''));
         list.appendChild(li);
       });
       card.appendChild(list);
 
       var meta = document.createElement('p');
       meta.className = 'card__meta';
-      meta.textContent = group.items.length + ' documented modules · ' + group.status;
+      meta.textContent = group.items.length + ' documented items · ' + group.status;
       card.appendChild(meta);
 
       var link = document.createElement('a');
       link.className = 'card__link';
       link.href = NF.root() + 'pages/features.html#' + encodeURIComponent(group.id);
-      link.innerHTML = 'Explore ' + NF.features.escapeHtml(group.title.split(',')[0]) +
+      link.innerHTML = 'Explore ' + NF.features.escapeHtml(group.title) +
         ' <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>';
       card.appendChild(link);
 
@@ -240,15 +301,9 @@
     var left = document.createElement('div');
     var eyebrow = document.createElement('div');
     eyebrow.className = 'release__eyebrow';
-    if (isLatestStable) {
-      eyebrow.innerHTML += '<span class="pill pill--green">Latest stable</span>';
-    }
-    if (rel.prerelease) {
-      eyebrow.innerHTML += '<span class="pill pill--amber">Pre-release</span>';
-    }
-    if (rel.tagName) {
-      eyebrow.innerHTML += '<span class="pill">Tag ' + NF.features.escapeHtml(rel.tagName) + '</span>';
-    }
+    if (isLatestStable) eyebrow.innerHTML += '<span class="pill pill--green">Latest stable</span>';
+    if (rel.prerelease) eyebrow.innerHTML += '<span class="pill pill--amber">Pre-release</span>';
+    if (rel.tagName) eyebrow.innerHTML += '<span class="pill">Tag ' + NF.features.escapeHtml(rel.tagName) + '</span>';
     left.appendChild(eyebrow);
 
     var h3 = document.createElement('h3');
@@ -374,6 +429,7 @@
     if (specsHost && parsed && parsed.requirements) {
       specsHost.innerHTML =
         '<li><strong>Repository:</strong> <code>' + NF.features.escapeHtml((repoData && repoData.full_name) || 'lexxyxyforger/NIGHTFALL-CHESS') + '</code></li>' +
+        '<li><strong>Source Version:</strong> ' + NF.features.escapeHtml(parsed.sourceVersion || '4.0.0') + '</li>' +
         '<li><strong>License:</strong> ' + NF.features.escapeHtml((repoData && repoData.license && repoData.license.spdx_id) || 'GPL-3.0') + '</li>' +
         '<li><strong>Android minimum:</strong> ' + NF.features.escapeHtml(parsed.requirements.minAndroid || 'Android 8.0+ (API 26)') + '</li>' +
         '<li><strong>Native ABI:</strong> ' + NF.features.escapeHtml(parsed.requirements.abi || 'arm64-v8a') + '</li>' +
@@ -433,8 +489,7 @@
         setTextAll('[data-gh-apk-size-full]', latest.apk.sizeFull);
         if (latest.apk.sha256) {
           setTextAll('[data-gh-sha256]', latest.apk.sha256);
-          var copyBtns = document.querySelectorAll('[data-gh-copy-sha]');
-          Array.prototype.forEach.call(copyBtns, function (b) {
+          Array.prototype.forEach.call(document.querySelectorAll('[data-gh-copy-sha]'), function (b) {
             b.setAttribute('data-copy', latest.apk.sha256);
           });
         }
@@ -449,8 +504,7 @@
       if (parsed.stats) {
         Object.keys(parsed.stats).forEach(function (k) {
           var val = parsed.stats[k];
-          var els = document.querySelectorAll('[data-gh-stat="' + k + '"]');
-          Array.prototype.forEach.call(els, function (el) {
+          Array.prototype.forEach.call(document.querySelectorAll('[data-gh-stat="' + k + '"]'), function (el) {
             if (!el.hasAttribute('data-count') || el.getAttribute('data-count-done') === 'true') {
               el.textContent = NF.formatNumber(val);
             }
@@ -464,12 +518,15 @@
       }
     }
 
+    renderScreenshotGallery(state.assetIndex);
     renderHomeFeatures(parsed);
     renderFeaturesPage(parsed);
     renderReleaseLists(state.releases);
     renderAboutAndSpecs(state.repo, parsed);
     renderRoadmapAndLimitations(parsed);
     updateSyncBars();
+
+    document.dispatchEvent(new CustomEvent('nf:github-synced', { detail: Object.assign({}, state) }));
   }
 
   function syncFromGitHub(options) {
@@ -494,32 +551,35 @@
 
       return Promise.all([
         NF.github.fetchRepo({ force: force }),
-        NF.github.fetchLatestRelease({ force: force }),
         NF.github.fetchReleases({ force: force })
       ]).then(function (results) {
         var repoRes = results[0];
-        var latestRes = results[1];
-        var allRes = results[2];
-
+        var allRes = results[1];
         state.repo = repoRes.data;
-        state.releases = NF.releases.buildReleaseModel(latestRes.data, allRes.data);
-        var sources = [repoRes.source, latestRes.source, allRes.source];
+        var branch = (state.repo && state.repo.default_branch) || 'main';
+        state.releases = NF.releases.buildReleaseModel(null, allRes.data);
+
+        var sources = [repoRes.source, allRes.source];
         if (sources.indexOf('stale-cache') !== -1) state.sourceLabel = 'stale-cache';
         else if (sources.indexOf('live') !== -1) state.sourceLabel = 'live';
         else if (sources.indexOf('not-modified') !== -1) state.sourceLabel = 'not-modified';
         else state.sourceLabel = 'cache';
 
-        state.lastSyncedAt = Math.max(repoRes.fetchedAt || 0, latestRes.fetchedAt || 0, allRes.fetchedAt || 0) || Date.now();
+        state.lastSyncedAt = Math.max(repoRes.fetchedAt || 0, allRes.fetchedAt || 0) || Date.now();
         NF.cache.writeMeta({ lastSyncedAt: state.lastSyncedAt });
 
-        var branch = (state.repo && state.repo.default_branch) || 'main';
-        return NF.github.fetchReadme(branch, { force: force }).then(function (readmeRes) {
-          state.parsedReadme = NF.features.parseReadme(readmeRes.data, state.siteData);
-          if (readmeRes.source === 'live' && state.sourceLabel === 'cache') {
-            state.sourceLabel = 'live';
+        return Promise.all([
+          NF.github.fetchTree(branch, { force: force }).catch(function () { return null; }),
+          NF.github.fetchReadme(branch, { force: force }).catch(function () { return null; })
+        ]).then(function (subResults) {
+          var treeRes = subResults[0];
+          var readmeRes = subResults[1];
+          if (treeRes && treeRes.data && NF.assets) {
+            state.assetIndex = NF.assets.indexTree(treeRes.data, branch);
           }
-        }).catch(function () {
-          state.parsedReadme = NF.features.parseReadme('', state.siteData);
+          if (readmeRes && readmeRes.data) {
+            state.parsedReadme = NF.features.parseReadme(readmeRes.data, state.siteData);
+          }
         });
       });
     }).catch(function (err) {
@@ -527,36 +587,43 @@
       if (!state.parsedReadme && state.siteData) {
         state.parsedReadme = NF.features.parseReadme('', state.siteData);
       }
-      if (!state.releases) {
-        return NF.github.fetchLocalReleaseData().then(function (relJson) {
-          var rel = relJson && relJson.release;
-          if (rel) {
-            var fakeRaw = {
-              id: rel.tag,
-              tag_name: rel.tag,
-              name: rel.name,
-              published_at: rel.publishedAt,
-              prerelease: false,
-              draft: false,
-              html_url: rel.pageUrl,
-              body: rel.notes || '',
-              assets: [{
-                name: rel.assetName,
-                size: rel.sizeBytes,
-                browser_download_url: rel.downloadUrl,
-                content_type: 'application/vnd.android.package-archive',
-                digest: rel.sha256 ? ('sha256:' + rel.sha256) : ''
-              }]
-            };
-            state.releases = NF.releases.buildReleaseModel(fakeRaw, [fakeRaw]);
-          }
-        }).catch(function () { /* ignore */ });
-      }
+      /* Always try live raw README even if REST API is rate-limited */
+      return Promise.all([
+        NF.github.fetchReadme('main', { force: false }).catch(function () { return null; }),
+        NF.github.fetchLocalReleaseData().catch(function () { return null; })
+      ]).then(function (fbResults) {
+        var readmeRes = fbResults[0];
+        var relJson = fbResults[1];
+        if (readmeRes && readmeRes.data) {
+          state.parsedReadme = NF.features.parseReadme(readmeRes.data, state.siteData);
+        }
+        if (!state.releases && relJson && relJson.release) {
+          var rel = relJson.release;
+          var fakeRaw = {
+            id: rel.tag,
+            tag_name: rel.tag,
+            name: rel.name,
+            published_at: rel.publishedAt,
+            prerelease: false,
+            draft: false,
+            html_url: rel.pageUrl,
+            body: rel.notes || '',
+            assets: [{
+              name: rel.assetName,
+              size: rel.sizeBytes,
+              browser_download_url: rel.downloadUrl,
+              content_type: 'application/vnd.android.package-archive',
+              digest: rel.sha256 ? ('sha256:' + rel.sha256) : ''
+            }]
+          };
+          state.releases = NF.releases.buildReleaseModel(fakeRaw, [fakeRaw]);
+        }
+      });
     }).then(function () {
       state.syncing = false;
       applyAll();
       if (force && !state.error && NF.toast) {
-        NF.toast('Synchronized with GitHub repository.');
+        NF.toast('Synchronized repository tree, releases & docs from GitHub.');
       }
     });
   }

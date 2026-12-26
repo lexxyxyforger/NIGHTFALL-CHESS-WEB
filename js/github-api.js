@@ -1,7 +1,7 @@
 /* Nightfall Chess: github-api.js
    Public GitHub REST API + raw content client for lexxyxyforger/NIGHTFALL-CHESS.
-   Supports ETag / Last-Modified conditional requests on api.github.com,
-   rate-limit awareness, zero credentials, and stale-cache fallback. */
+   Supports recursive git tree discovery, conditional ETag/Last-Modified
+   requests on api.github.com, zero credentials, and stale-cache fallback. */
 (function () {
   'use strict';
 
@@ -22,6 +22,29 @@
       return fallback || '';
     }
     return fallback || '';
+  }
+
+  function encodeRepoPath(repoPath) {
+    return String(repoPath || '')
+      .replace(/^\/+/, '')
+      .split('/')
+      .map(function (seg) { return encodeURIComponent(seg); })
+      .join('/');
+  }
+
+  function rawFileUrl(branch, repoPath) {
+    var cleanBranch = (typeof branch === 'string' && /^[A-Za-z0-9._/-]+$/.test(branch))
+      ? branch
+      : 'main';
+    return RAW_BASE + '/' + encodeRepoPath(cleanBranch) + '/' + encodeRepoPath(repoPath);
+  }
+
+  function blobPageUrl(branch, repoPath) {
+    var cleanBranch = (typeof branch === 'string' && /^[A-Za-z0-9._/-]+$/.test(branch))
+      ? branch
+      : 'main';
+    return 'https://github.com/' + REPO_OWNER + '/' + REPO_NAME + '/blob/' +
+      encodeRepoPath(cleanBranch) + '/' + encodeRepoPath(repoPath);
   }
 
   function extractHeaders(res) {
@@ -113,6 +136,14 @@
     return fetchWithCache('repo', API_BASE, Object.assign({ accept: 'application/vnd.github+json' }, opts));
   }
 
+  function fetchTree(defaultBranch, opts) {
+    var branch = (typeof defaultBranch === 'string' && /^[A-Za-z0-9._/-]+$/.test(defaultBranch))
+      ? defaultBranch
+      : 'main';
+    var url = API_BASE + '/git/trees/' + encodeURIComponent(branch) + '?recursive=1';
+    return fetchWithCache('tree_' + branch, url, Object.assign({ accept: 'application/vnd.github+json' }, opts));
+  }
+
   function fetchLatestRelease(opts) {
     return fetchWithCache('release_latest', API_BASE + '/releases/latest', Object.assign({ accept: 'application/vnd.github+json' }, opts));
   }
@@ -121,17 +152,21 @@
     return fetchWithCache('releases_all', API_BASE + '/releases', Object.assign({ accept: 'application/vnd.github+json' }, opts));
   }
 
+  function fetchRawFile(branch, repoPath, opts) {
+    var url = rawFileUrl(branch, repoPath);
+    var key = 'raw_' + branch + '_' + repoPath;
+    /* Simple GET on raw.githubusercontent.com avoids CORS preflight and API rate quota */
+    return fetchWithCache(key, url, Object.assign({
+      rawText: true,
+      conditional: false
+    }, opts));
+  }
+
   function fetchReadme(defaultBranch, opts) {
     var branch = (typeof defaultBranch === 'string' && /^[A-Za-z0-9._/-]+$/.test(defaultBranch))
       ? defaultBranch
       : 'main';
-    /* Simple GET on raw.githubusercontent.com avoids CORS preflight and REST API quota */
-    var rawUrl = RAW_BASE + '/' + branch + '/README.md';
-    return fetchWithCache('readme_' + branch, rawUrl, Object.assign({
-      rawText: true,
-      conditional: false
-    }, opts)).catch(function () {
-      /* Fallback to REST API /readme if raw host fails */
+    return fetchRawFile(branch, 'README.md', opts).catch(function () {
       return fetchWithCache('readme_api', API_BASE + '/readme', Object.assign({
         rawText: true,
         accept: 'application/vnd.github.raw+json'
@@ -161,10 +196,15 @@
     REPO_URL: 'https://github.com/' + REPO_OWNER + '/' + REPO_NAME,
     RELEASES_URL: 'https://github.com/' + REPO_OWNER + '/' + REPO_NAME + '/releases',
     API_BASE: API_BASE,
+    RAW_BASE: RAW_BASE,
     safeUrl: safeUrl,
+    rawFileUrl: rawFileUrl,
+    blobPageUrl: blobPageUrl,
     fetchRepo: fetchRepo,
+    fetchTree: fetchTree,
     fetchLatestRelease: fetchLatestRelease,
     fetchReleases: fetchReleases,
+    fetchRawFile: fetchRawFile,
     fetchReadme: fetchReadme,
     fetchLocalSiteData: fetchLocalSiteData,
     fetchLocalReleaseData: fetchLocalReleaseData

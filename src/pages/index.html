@@ -341,11 +341,11 @@
     <header class="section__header" data-reveal>
       <div>
         <p class="eyebrow">Artwork &amp; screens</p>
-        <h2 class="section__title" id="screens-title">Brand art today. Device captures next.</h2>
+        <h2 class="section__title" id="screens-title">Real Android captures &amp; official brand artwork.</h2>
       </div>
       <div class="section__intro">
-        <p class="section__lead">These three illustrations ship inside the app. The device views further down are labelled placeholders because no runtime screenshot has been committed to the source repository yet. Open any card for a larger view.</p>
-        <a class="text-link" href="{{root}}pages/updates.html#roadmap">Why screenshots are pending <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <p class="section__lead">Discovered directly from the official GitHub repository: three bundled WebP artworks and real <code class="inline">1080 &times; 2400</code> Android screenshots stored in <code class="inline">assets/Chess/</code>. Click any tile for full-screen preview.</p>
+        <a class="text-link" href="{{root}}pages/docs.html?doc=docs%2FSCREENSHOTS.md">View full screenshot catalog <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
       </div>
     </header>
 
@@ -399,117 +399,14 @@
     <div class="shot-block">
       <div class="shot-block__head">
         <div>
-          <h3>Device screen placeholders</h3>
-          <p>Seven views from the repository&rsquo;s screenshot checklist. Every card and its gallery slide says <strong>Screenshot pending</strong>; none of them imitates or fills in a real app screen.</p>
+          <h3>Official Android Application Screenshots</h3>
+          <p>Loaded dynamically from the GitHub repository tree (<code class="inline">assets/Chess/</code>). Never mocked or fabricated.</p>
         </div>
-        <span class="pill pill--amber">7 pending captures</span>
+        <span class="pill pill--green" data-gh-screenshots-count>Loading captures…</span>
       </div>
 
-      <div class="shot-grid" role="group" aria-label="Pending device screenshots, opens in gallery viewer">
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Home Dashboard &amp; Quick Play"
-          data-lb-desc="Planned capture from HomeDashboardScreen.kt: the home dashboard with quick play entry points."
-          data-lb-meta="docs/screenshots/home-dashboard.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Home Dashboard &amp; Quick Play</span>
-            <span class="shot-card__desc">Dashboard and quick play entry points.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Live Chessboard"
-          data-lb-desc="Planned capture from LiveGameScreen.kt: the board during a game with clock, evaluation bar and opponent dialogue."
-          data-lb-meta="docs/screenshots/live-chessboard.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Live Chessboard</span>
-            <span class="shot-card__desc">Board, clock, eval bar and opponent dialogue.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Ranked Arena"
-          data-lb-desc="Planned capture from RankedHubScreen.kt: the 20-tier league ladder and the 24-hour opponent pool."
-          data-lb-meta="docs/screenshots/ranked-arena.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Ranked Arena</span>
-            <span class="shot-card__desc">20-tier league ladder and the 24-hour opponent pool.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Animated Offline Matchmaking"
-          data-lb-desc="Planned capture from MatchmakingScreen.kt: the full-screen search that finds a calibrated local opponent."
-          data-lb-meta="docs/screenshots/matchmaking.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Offline Matchmaking</span>
-            <span class="shot-card__desc">Animated search for a calibrated local opponent.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Seasonal Events"
-          data-lb-desc="Planned capture from EventsScreen.kt: the Christmas 2026 and New Year 2027 event tabs, missions and countdown."
-          data-lb-meta="docs/screenshots/seasonal-events.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Seasonal Events</span>
-            <span class="shot-card__desc">Christmas 2026 and New Year 2027 tabs with missions and countdown.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Game Review &amp; Multi-PV"
-          data-lb-desc="Planned capture from AnalysisScreens.kt: post-match accuracy, the move classifications and Multi-PV lines."
-          data-lb-meta="docs/screenshots/game-review.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Game Review &amp; Multi-PV</span>
-            <span class="shot-card__desc">Accuracy, move labels and engine lines after a game.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
-
-        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
-          data-lb-title="Player Profile &amp; Local Leaderboard"
-          data-lb-desc="Planned capture from ProfileStatsScreens.kt: the five-section player profile, achievements and offline leaderboard."
-          data-lb-meta="docs/screenshots/profile.webp">
-          <span class="shot-card__visual">
-            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
-            <span class="placeholder-tag shot-card__tag">Placeholder</span>
-          </span>
-          <span class="shot-card__meta">
-            <span class="shot-card__title">Profile &amp; Local Leaderboard</span>
-            <span class="shot-card__desc">Five-section profile, achievements and offline leaderboard.</span>
-            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
-          </span>
-        </button>
+      <div data-gh-screenshots-gallery aria-live="polite">
+        <p class="muted">Discovering screenshots from GitHub repository…</p>
       </div>
     </div>
   </div>

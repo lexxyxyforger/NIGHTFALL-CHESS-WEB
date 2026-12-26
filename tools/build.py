@@ -33,7 +33,7 @@ RELEASES_URL = "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases"
 RELEASE_PAGE_URL = "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/tag/1.3.0"
 APK_SHA256 = "d4b8a96b2d114025994da9a393d400ee082e1429cc0af7d7b211a49932cd946d"
 
-NAV_KEYS = ["home", "features", "ai", "puzzles", "analysis", "download", "updates", "about", "faq"]
+NAV_KEYS = ["home", "features", "ai", "puzzles", "analysis", "download", "docs", "updates", "about", "faq"]
 FEATURE_GROUP = {"features", "ai", "puzzles", "analysis"}
 
 DEFAULT_CTA = {
@@ -120,6 +120,20 @@ PAGES = [
         "priority": "0.9",
         "changefreq": "weekly",
         "cta": False,
+    },
+    {
+        "src": "docs.html",
+        "out": "pages/docs.html",
+        "nav": "docs",
+        "breadcrumbs": [("Home", "/"), ("Documentation", "/pages/docs.html")],
+        "title": "Documentation Center: Live GitHub Guides | Nightfall Chess",
+        "description": "Browse all Nightfall Chess Markdown documentation synced directly from GitHub: architecture, features, installation, screenshots, build guide and release history.",
+        "og_title": "Documentation Center | Nightfall Chess",
+        "og_description": "Live GitHub documentation browser for Nightfall Chess with search, categories, relative diagrams and safe Markdown rendering.",
+        "priority": "0.8",
+        "changefreq": "weekly",
+        "lightbox": True,
+        "scripts": ["docs-center"],
     },
     {
         "src": "updates.html",

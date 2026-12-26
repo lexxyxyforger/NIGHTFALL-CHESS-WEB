@@ -73,7 +73,9 @@
     if (!dialog) return;
 
     var triggers = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox]'));
-    if (!triggers.length) return;
+    NF.refreshLightbox = function () {
+      triggers = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox]'));
+    };
 
     var stage = dialog.querySelector('[data-lb-stage]');
     var counter = dialog.querySelector('[data-lb-counter]');
@@ -194,10 +196,12 @@
       if (closeBtn) closeBtn.focus({ preventScroll: true });
     }
 
-    triggers.forEach(function (trigger, index) {
-      trigger.addEventListener('click', function () {
-        openLightbox(index, trigger);
-      });
+    document.addEventListener('click', function (event) {
+      var trigger = event.target.closest('[data-lightbox]');
+      if (!trigger) return;
+      NF.refreshLightbox();
+      var idx = triggers.indexOf(trigger);
+      if (idx !== -1) openLightbox(idx, trigger);
     });
 
     if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });

@@ -1,0 +1,76 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Documentation</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">GitHub Documentation Center</p>
+        <h1>Every repository guide, rendered live from GitHub.</h1>
+        <p class="page-hero__lead">Automatically discovered from the official <code class="inline">lexxyxyforger/NIGHTFALL-CHESS</code> repository tree: architecture, features, installation, screenshots, catalogs and release history.</p>
+        <div class="gh-sync" data-gh-sync-bar aria-live="polite">
+          <span class="gh-sync__status-wrap">
+            <span class="gh-sync__dot" data-gh-sync-dot aria-hidden="true"></span>
+            <span data-gh-sync-status>Discovering repository documentation…</span>
+          </span>
+          <span class="gh-sync__time" data-gh-sync-time></span>
+          <button class="gh-sync__btn" type="button" data-gh-refresh aria-label="Refresh documentation tree from GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+            Refresh
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== DOCS WORKSPACE ============================== -->
+<section class="section theme-light" aria-label="Repository documentation browser" data-docs-center>
+  <div class="container">
+    <div class="docs-mobile-bar">
+      <button class="btn btn--outline btn--sm" type="button" data-docs-sidebar-toggle aria-expanded="false" aria-controls="docs-sidebar">
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-list"></use></svg>
+        Browse Docs
+      </button>
+      <span class="muted" data-docs-count aria-live="polite">Loading index…</span>
+    </div>
+
+    <div class="docs-layout">
+      <aside class="docs-sidebar" id="docs-sidebar" data-docs-sidebar aria-label="Documentation files">
+        <div class="docs-search">
+          <label class="sr-only" for="docs-search-input">Search documentation files</label>
+          <svg class="icon icon--sm docs-search__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input class="docs-search__input" id="docs-search-input" type="search" placeholder="Filter docs by name or path…" data-docs-search>
+        </div>
+        <nav class="docs-nav" data-docs-nav aria-label="Discovered Markdown documentation"></nav>
+      </aside>
+
+      <article class="docs-main">
+        <header class="docs-header">
+          <p class="docs-header__crumb" data-docs-breadcrumb>Core Documentation &middot; README.md</p>
+          <h2 class="docs-header__title" data-docs-title>README Overview</h2>
+          <div class="docs-header__meta-row">
+            <span class="muted" data-docs-meta>Loading from GitHub…</span>
+            <a class="text-link" data-docs-gh-link href="{{repo}}/blob/main/README.md" target="_blank" rel="noopener noreferrer">
+              View file on GitHub
+              <svg class="icon icon--xs" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+        </header>
+
+        <nav class="docs-toc" data-docs-toc hidden aria-label="On this page"></nav>
+
+        <div class="docs-prose" data-docs-body aria-live="polite">
+          <p class="muted">Loading repository documentation from GitHub…</p>
+        </div>
+
+        <nav class="docs-pager" data-docs-pager aria-label="Previous and next documentation pages"></nav>
+      </article>
+    </div>
+  </div>
+</section>
