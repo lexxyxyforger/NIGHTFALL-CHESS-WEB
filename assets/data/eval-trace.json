@@ -1,0 +1,630 @@
+{
+  "source": "app/src/test/resources/player-vs-bot.evals.json",
+  "description": "Stockfish Multi-PV evaluations recorded for a 115-ply (58-move) test game, first line of each position from White's perspective. Mate scores are mapped to a bounded plotting scale and the terminal position is marked separately.",
+  "plies": 116,
+  "series": [
+    {
+      "ply": 0,
+      "cp": 31,
+      "kind": "cp"
+    },
+    {
+      "ply": 1,
+      "cp": 35,
+      "kind": "cp"
+    },
+    {
+      "ply": 2,
+      "cp": 38,
+      "kind": "cp"
+    },
+    {
+      "ply": 3,
+      "cp": 34,
+      "kind": "cp"
+    },
+    {
+      "ply": 4,
+      "cp": 35,
+      "kind": "cp"
+    },
+    {
+      "ply": 5,
+      "cp": -22,
+      "kind": "cp"
+    },
+    {
+      "ply": 6,
+      "cp": 9,
+      "kind": "cp"
+    },
+    {
+      "ply": 7,
+      "cp": -6,
+      "kind": "cp"
+    },
+    {
+      "ply": 8,
+      "cp": 6,
+      "kind": "cp"
+    },
+    {
+      "ply": 9,
+      "cp": 7,
+      "kind": "cp"
+    },
+    {
+      "ply": 10,
+      "cp": 293,
+      "kind": "cp"
+    },
+    {
+      "ply": 11,
+      "cp": 278,
+      "kind": "cp"
+    },
+    {
+      "ply": 12,
+      "cp": 304,
+      "kind": "cp"
+    },
+    {
+      "ply": 13,
+      "cp": 306,
+      "kind": "cp"
+    },
+    {
+      "ply": 14,
+      "cp": 419,
+      "kind": "cp"
+    },
+    {
+      "ply": 15,
+      "cp": 340,
+      "kind": "cp"
+    },
+    {
+      "ply": 16,
+      "cp": 343,
+      "kind": "cp"
+    },
+    {
+      "ply": 17,
+      "cp": 338,
+      "kind": "cp"
+    },
+    {
+      "ply": 18,
+      "cp": 347,
+      "kind": "cp"
+    },
+    {
+      "ply": 19,
+      "cp": 349,
+      "kind": "cp"
+    },
+    {
+      "ply": 20,
+      "cp": 394,
+      "kind": "cp"
+    },
+    {
+      "ply": 21,
+      "cp": 335,
+      "kind": "cp"
+    },
+    {
+      "ply": 22,
+      "cp": 432,
+      "kind": "cp"
+    },
+    {
+      "ply": 23,
+      "cp": 313,
+      "kind": "cp"
+    },
+    {
+      "ply": 24,
+      "cp": 309,
+      "kind": "cp"
+    },
+    {
+      "ply": 25,
+      "cp": 280,
+      "kind": "cp"
+    },
+    {
+      "ply": 26,
+      "cp": 303,
+      "kind": "cp"
+    },
+    {
+      "ply": 27,
+      "cp": 307,
+      "kind": "cp"
+    },
+    {
+      "ply": 28,
+      "cp": 499,
+      "kind": "cp"
+    },
+    {
+      "ply": 29,
+      "cp": 362,
+      "kind": "cp"
+    },
+    {
+      "ply": 30,
+      "cp": 583,
+      "kind": "cp"
+    },
+    {
+      "ply": 31,
+      "cp": 571,
+      "kind": "cp"
+    },
+    {
+      "ply": 32,
+      "cp": 586,
+      "kind": "cp"
+    },
+    {
+      "ply": 33,
+      "cp": 587,
+      "kind": "cp"
+    },
+    {
+      "ply": 34,
+      "cp": 611,
+      "kind": "cp"
+    },
+    {
+      "ply": 35,
+      "cp": 551,
+      "kind": "cp"
+    },
+    {
+      "ply": 36,
+      "cp": 568,
+      "kind": "cp"
+    },
+    {
+      "ply": 37,
+      "cp": 488,
+      "kind": "cp"
+    },
+    {
+      "ply": 38,
+      "cp": 493,
+      "kind": "cp"
+    },
+    {
+      "ply": 39,
+      "cp": 222,
+      "kind": "cp"
+    },
+    {
+      "ply": 40,
+      "cp": 200,
+      "kind": "cp"
+    },
+    {
+      "ply": 41,
+      "cp": 242,
+      "kind": "cp"
+    },
+    {
+      "ply": 42,
+      "cp": 465,
+      "kind": "cp"
+    },
+    {
+      "ply": 43,
+      "cp": 60,
+      "kind": "cp"
+    },
+    {
+      "ply": 44,
+      "cp": 64,
+      "kind": "cp"
+    },
+    {
+      "ply": 45,
+      "cp": 64,
+      "kind": "cp"
+    },
+    {
+      "ply": 46,
+      "cp": 61,
+      "kind": "cp"
+    },
+    {
+      "ply": 47,
+      "cp": 14,
+      "kind": "cp"
+    },
+    {
+      "ply": 48,
+      "cp": 170,
+      "kind": "cp"
+    },
+    {
+      "ply": 49,
+      "cp": 175,
+      "kind": "cp"
+    },
+    {
+      "ply": 50,
+      "cp": 326,
+      "kind": "cp"
+    },
+    {
+      "ply": 51,
+      "cp": 239,
+      "kind": "cp"
+    },
+    {
+      "ply": 52,
+      "cp": 262,
+      "kind": "cp"
+    },
+    {
+      "ply": 53,
+      "cp": 277,
+      "kind": "cp"
+    },
+    {
+      "ply": 54,
+      "cp": 371,
+      "kind": "cp"
+    },
+    {
+      "ply": 55,
+      "cp": 216,
+      "kind": "cp"
+    },
+    {
+      "ply": 56,
+      "cp": 275,
+      "kind": "cp"
+    },
+    {
+      "ply": 57,
+      "cp": 287,
+      "kind": "cp"
+    },
+    {
+      "ply": 58,
+      "cp": 435,
+      "kind": "cp"
+    },
+    {
+      "ply": 59,
+      "cp": 360,
+      "kind": "cp"
+    },
+    {
+      "ply": 60,
+      "cp": 428,
+      "kind": "cp"
+    },
+    {
+      "ply": 61,
+      "cp": 425,
+      "kind": "cp"
+    },
+    {
+      "ply": 62,
+      "cp": 571,
+      "kind": "cp"
+    },
+    {
+      "ply": 63,
+      "cp": 555,
+      "kind": "cp"
+    },
+    {
+      "ply": 64,
+      "cp": 702,
+      "kind": "cp"
+    },
+    {
+      "ply": 65,
+      "cp": 786,
+      "kind": "cp"
+    },
+    {
+      "ply": 66,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 15
+    },
+    {
+      "ply": 67,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 12
+    },
+    {
+      "ply": 68,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 12
+    },
+    {
+      "ply": 69,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 11
+    },
+    {
+      "ply": 70,
+      "cp": 1020,
+      "kind": "mate",
+      "mate": 9
+    },
+    {
+      "ply": 71,
+      "cp": 902,
+      "kind": "cp"
+    },
+    {
+      "ply": 72,
+      "cp": 1233,
+      "kind": "cp"
+    },
+    {
+      "ply": 73,
+      "cp": 1020,
+      "kind": "cp"
+    },
+    {
+      "ply": 74,
+      "cp": 1339,
+      "kind": "cp"
+    },
+    {
+      "ply": 75,
+      "cp": 1151,
+      "kind": "cp"
+    },
+    {
+      "ply": 76,
+      "cp": 1137,
+      "kind": "cp"
+    },
+    {
+      "ply": 77,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 15
+    },
+    {
+      "ply": 78,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 15
+    },
+    {
+      "ply": 79,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 14
+    },
+    {
+      "ply": 80,
+      "cp": 1080,
+      "kind": "mate",
+      "mate": 6
+    },
+    {
+      "ply": 81,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 13
+    },
+    {
+      "ply": 82,
+      "cp": 1100,
+      "kind": "mate",
+      "mate": 5
+    },
+    {
+      "ply": 83,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 20
+    },
+    {
+      "ply": 84,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 13
+    },
+    {
+      "ply": 85,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 20
+    },
+    {
+      "ply": 86,
+      "cp": 1060,
+      "kind": "mate",
+      "mate": 7
+    },
+    {
+      "ply": 87,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 17
+    },
+    {
+      "ply": 88,
+      "cp": 1020,
+      "kind": "mate",
+      "mate": 9
+    },
+    {
+      "ply": 89,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 12
+    },
+    {
+      "ply": 90,
+      "cp": 1020,
+      "kind": "mate",
+      "mate": 9
+    },
+    {
+      "ply": 91,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 11
+    },
+    {
+      "ply": 92,
+      "cp": 1000,
+      "kind": "mate",
+      "mate": 10
+    },
+    {
+      "ply": 93,
+      "cp": 1020,
+      "kind": "mate",
+      "mate": 9
+    },
+    {
+      "ply": 94,
+      "cp": 1080,
+      "kind": "mate",
+      "mate": 6
+    },
+    {
+      "ply": 95,
+      "cp": 1100,
+      "kind": "mate",
+      "mate": 5
+    },
+    {
+      "ply": 96,
+      "cp": 1100,
+      "kind": "mate",
+      "mate": 5
+    },
+    {
+      "ply": 97,
+      "cp": 1100,
+      "kind": "mate",
+      "mate": 5
+    },
+    {
+      "ply": 98,
+      "cp": 1120,
+      "kind": "mate",
+      "mate": 4
+    },
+    {
+      "ply": 99,
+      "cp": 1120,
+      "kind": "mate",
+      "mate": 4
+    },
+    {
+      "ply": 100,
+      "cp": 1120,
+      "kind": "mate",
+      "mate": 4
+    },
+    {
+      "ply": 101,
+      "cp": 1120,
+      "kind": "mate",
+      "mate": 4
+    },
+    {
+      "ply": 102,
+      "cp": 1140,
+      "kind": "mate",
+      "mate": 3
+    },
+    {
+      "ply": 103,
+      "cp": 1140,
+      "kind": "mate",
+      "mate": 3
+    },
+    {
+      "ply": 104,
+      "cp": 1140,
+      "kind": "mate",
+      "mate": 3
+    },
+    {
+      "ply": 105,
+      "cp": 1140,
+      "kind": "mate",
+      "mate": 3
+    },
+    {
+      "ply": 106,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 107,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 108,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 109,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 110,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 111,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 112,
+      "cp": 1160,
+      "kind": "mate",
+      "mate": 2
+    },
+    {
+      "ply": 113,
+      "cp": 1180,
+      "kind": "mate",
+      "mate": 1
+    },
+    {
+      "ply": 114,
+      "cp": 1180,
+      "kind": "mate",
+      "mate": 1
+    },
+    {
+      "ply": 115,
+      "cp": 1400,
+      "kind": "final"
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nightfall Chess | Offline Android Chess Game &amp; Stockfish 17.1</title>
+  <meta name="description" content="Nightfall Chess is an offline Android chess game powered by Stockfish 17.1: 113 AI opponents, 46,345 puzzles, 9 variants, 20 ranked tiers and local analysis.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nightfallchess.example/">
+  <meta name="theme-color" content="#262522">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nightfall Chess">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Nightfall Chess | Offline Android Chess Game">
+  <meta property="og:description" content="Offline Android chess powered by Stockfish 17.1: 113 chess AI opponents, 46,345 tactical puzzles, 9 variants and 20 ranked league tiers.">
+  <meta property="og:url" content="https://nightfallchess.example/">
+  <meta property="og:image" content="https://nightfallchess.example/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nightfall Chess | Offline Android Chess Game">
+  <meta name="twitter:description" content="Offline Android chess powered by Stockfish 17.1: 113 chess AI opponents, 46,345 tactical puzzles, 9 variants and 20 ranked league tiers.">
+  <meta name="twitter:image" content="https://nightfallchess.example/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Icons and manifest -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Styles: fonts are self-hosted subset WOFF2 files -->
+  <link rel="preload" href="assets/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Flag JS early so reveal animations do not flash, while no-JS keeps full visibility -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nightfallchess.example/#organization",
+      "name": "Nightfall Chess Contributors",
+      "url": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS",
+      "logo": "https://nightfallchess.example/assets/icons/app-icon-512.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nightfallchess.example/#website",
+      "name": "Nightfall Chess",
+      "url": "https://nightfallchess.example/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://nightfallchess.example/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nightfallchess.example/#app",
+      "name": "Nightfall Chess",
+      "url": "https://nightfallchess.example/",
+      "description": "Offline-first Android chess application powered by Stockfish 17.1 with 113 AI opponents, 46,345 tactical puzzles, 9 chess variants, Rapid/Blitz/Bullet time controls, 20 ranked league tiers, local Elo tracking and on-device game analysis.",
+      "downloadUrl": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk",
+      "releaseNotes": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/tag/1.3.0",
+      "softwareVersion": "1.3.0",
+      "datePublished": "2026-12-25",
+      "operatingSystem": "Android",
+      "applicationPlatform": "Android",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Chess",
+      "fileSize": "70.4MB",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "author": {
+        "@id": "https://nightfallchess.example/#organization"
+      },
+      "screenshot": "https://nightfallchess.example/assets/images/nf_hero_strategist.webp",
+      "image": "https://nightfallchess.example/assets/images/og-cover.jpg"
+    }
+  ]
+}
+  </script>
+</head>
+<body class="" data-root="">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Inline icon sprite: 24x24 stroke icons, single source for every page. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16 9.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4Z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M5.5 15.5h-1A1.5 1.5 0 0 1 3 14V4.5A1.5 1.5 0 0 1 4.5 3H14a1.5 1.5 0 0 1 1.5 1.5v1"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/><rect x="13.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-step-back" viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5.5 9 12l10 6.5Z"/></symbol>
+  <symbol id="i-step-forward" viewBox="0 0 24 24"><path d="M18 5v14"/><path d="m5 5.5 10 6.5-10 6.5Z"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.2" r="1"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"/><path d="M9 16.5h6"/><path d="M2 12.5V15M22 12.5V15"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+  <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="m3 3 18 18"/><path d="M8.5 8.7A11.5 11.5 0 0 1 21 10.7"/><path d="M5 13.2a10.4 10.4 0 0 1 3.1-2.1"/><path d="M1.8 8.7a15.5 15.5 0 0 1 4.1-2.5"/><path d="M13.4 13.5a5.3 5.3 0 0 1 3.6 1.6"/><path d="M8.9 16.2a5.2 5.2 0 0 1 4.3-1.4"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M19.4 7.9a1 1 0 0 0 .3.8l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.6 1.6a1 1 0 0 1-.9.3c-.5-.1-.8-.5-1-.9a2.5 2.5 0 1 0-3.2 3.2c.4.2.8.5.9 1a1 1 0 0 1-.3.8l-1.6 1.6a2.4 2.4 0 0 1-3.4 0l-1.6-1.6a1 1 0 0 0-.9-.3c-.5.1-.8.5-1 1a2.5 2.5 0 1 1-3.2-3.2c.5-.2.9-.5 1-1a1 1 0 0 0-.3-.9L2.6 13.7a2.4 2.4 0 0 1 0-3.4l1.6-1.6a1 1 0 0 1 .9-.3c.5.1.9.5 1 1a2.5 2.5 0 1 0 3.3-3.2c-.5-.2-.9-.6-1-1.1a1 1 0 0 1 .3-.9l1.5-1.5a2.4 2.4 0 0 1 3.4 0l1.6 1.6a1 1 0 0 0 .9.3c.5-.1.8-.5 1-1a2.5 2.5 0 1 1 3.2 3.2c-.5.2-.9.5-1 1Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 3.5v17h17"/><path d="m7 15 4-4 3 2.5 5-6.5"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12Z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.2 11"/><path d="M17 6h3v1.5A3.5 3.5 0 0 1 16.8 11"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6"/><path d="M17.5 14.2A6.5 6.5 0 0 1 21.5 20"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.5 4L12 5l4.5 7L21 8l-2 11H5Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 19.5 6v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3.5 12.5 8.5 4.7 8.5-4.7"/><path d="m3.5 16.5 8.5 4.7 8.5-4.7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z"/><path d="M8.5 7.5h7M8.5 11h5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 5h12l-2.5 4L17 13H5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></symbol>
+</svg>
+
+  <header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="Nightfall Chess home">
+      <img class="brand__mark" src="assets/icons/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand__text">
+        <span class="brand__name">NIGHTFALL CHESS</span>
+        <span class="brand__sub">OFFLINE CHESS</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link is-active" href="index.html" aria-current="page">Home</a></li>
+        <li class="nav-dropdown">
+          <button class="site-nav__link nav-dropdown__toggle" type="button" aria-expanded="false" aria-controls="features-menu">
+            Features
+            <svg class="icon icon--xs nav-dropdown__chev" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+          </button>
+          <div class="nav-dropdown__panel" id="features-menu" hidden>
+            <a class="nav-dropdown__item" href="pages/features.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+              <span><strong>All features</strong><small>Play, train, analyze and customize</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="pages/ai.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-bot"></use></svg></span>
+              <span><strong>AI opponents</strong><small>113 bots, from Wisp to Stockfish 17.1</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="pages/puzzles.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-puzzle"></use></svg></span>
+              <span><strong>Puzzles &amp; training</strong><small>46,345 tactics puzzles and drill rooms</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="pages/analysis.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+              <span><strong>Game review &amp; analysis</strong><small>Move labels, accuracy and eval graph</small></span>
+            </a>
+          </div>
+        </li>
+        <li><a class="site-nav__link" href="pages/download.html">Download</a></li>
+        <li><a class="site-nav__link" href="pages/updates.html">Updates</a></li>
+        <li><a class="site-nav__link" href="pages/about.html">About</a></li>
+        <li><a class="site-nav__link" href="pages/faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm header-cta" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+        <span class="header-cta__label">Download APK</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <main id="main-content" tabindex="-1">
+<!-- ============================== HERO ============================== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="hero__kicker"><span class="hero__kicker-dot" aria-hidden="true"></span> Offline Android chess &middot; Stockfish 17.1 engine</p>
+      <h1 id="hero-title">Your Chess. <span class="hero__title-accent">Your Rules.</span></h1>
+      <p class="hero__lead">An offline Android chess game powered by the Stockfish 17.1 chess engine. Challenge 113 AI opponents, solve 46,345 tactical puzzles, play 9 variants and review every move without an internet connection.</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download for Android">Download for Android</span>
+        </a>
+        <a class="btn btn--outline btn--lg" href="pages/features.html">
+          Explore Features
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <p class="hero__proof" data-gh-apk-availability hidden></p>
+
+      <ul class="hero__proof">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> <span data-gh-apk-size>70.4 MB</span> APK</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> <span data-gh-min-android>Android 8.0+</span> &middot; <span data-gh-abi>arm64-v8a</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> No account, no ads</li>
+      </ul>
+
+      <div class="hero__release">
+        <img src="assets/icons/app-icon-512.png" alt="" width="48" height="48" decoding="async">
+        <div>
+          <strong data-gh-release-title>NIGHTFALL CHESS V1.3.0</strong>
+          <span>GitHub Release <span data-gh-tag>1.3.0</span> &middot; <span data-gh-release-date>Dec 25, 2026</span> &middot; synced with GitHub Releases</span>
+        </div>
+      </div>
+
+      <div class="gh-sync" data-gh-sync-bar aria-live="polite">
+        <span class="gh-sync__status-wrap">
+          <span class="gh-sync__dot" data-gh-sync-dot aria-hidden="true"></span>
+          <span data-gh-sync-status>Syncing with GitHub…</span>
+        </span>
+        <span class="gh-sync__time" data-gh-sync-time></span>
+        <button class="gh-sync__btn" type="button" data-gh-refresh aria-label="Refresh repository data from GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+          Refresh
+        </button>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <img class="hero__crest" src="assets/images/nf_crest_ultimate.webp" alt="" width="512" height="512" fetchpriority="high" decoding="async">
+
+      <div class="device" role="img" aria-label="Illustrative phone mockup showing a chess position from the Opera Game after 14. Rd1, with a 10-minute clock for each side. This is not an app screenshot.">
+        <div class="device__screen" aria-hidden="true">
+          <span class="device__camera"></span>
+          <div class="device__bar">
+            <span class="device__brand">
+              <img src="assets/icons/logo-mark.svg" alt="" width="20" height="20">
+              Nightfall
+            </span>
+            <span class="device__mode">Offline preview</span>
+          </div>
+
+          <div class="device__player">
+            <span class="device__avatar">B</span>
+            <span class="device__who"><strong>Black</strong><small>Duke &amp; Count, 1858</small></span>
+            <span class="device__clock">10:00</span>
+          </div>
+
+          <div class="board board--sm" data-board data-fen="4kb1r/p2rqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR4 b - - 0 1" data-set="classic" data-board-theme="classic-green"></div>
+
+          <div class="device__player">
+            <span class="device__avatar device__avatar--self">W</span>
+            <span class="device__who"><strong>White</strong><small>Morphy</small></span>
+            <span class="device__clock device__clock--active">10:00</span>
+          </div>
+
+          <p class="device__status">
+            <svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg>
+            Illustrative board preview, not an app screenshot
+          </p>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--top" aria-hidden="true">
+        <svg class="icon" aria-hidden="true"><use href="#i-bot"></use></svg>
+        <span>113 AI opponents<small>Wisp 350 to Stockfish 17.1 at 3200</small></span>
+      </div>
+      <div class="hero__float hero__float--bottom" aria-hidden="true">
+        <svg class="icon" aria-hidden="true"><use href="#i-wifi-off"></use></svg>
+        <span>Zero network permission<small>No INTERNET permission in the APK</small></span>
+      </div>
+
+      <p class="hero__caption"><span class="placeholder-tag">Illustrative mockup</span> Board built from the app&rsquo;s bundled piece art</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== STATS ============================== -->
+<section class="stats-band" aria-label="Nightfall Chess by the numbers">
+  <div class="container">
+    <div class="stats-band__grid">
+      <div class="stat">
+        <span class="stat__value" data-count="113" data-gh-stat="sourceOpponents">113</span>
+        <span class="stat__label">AI Opponents</span>
+        <span class="stat__note">31 originals including Stockfish 17.1, 10 Pro specialists and 72 anime-pack rivals. The README says 109; the 1.3.0 source enumerates 113.</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" data-count="46345" data-gh-stat="puzzles">46,345</span>
+        <span class="stat__label">Tactical Puzzles</span>
+        <span class="stat__note">The Lichess CC0 puzzle database, bundled in the APK and solved offline.</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" data-count="9" data-gh-stat="variants">9</span>
+        <span class="stat__label">Chess Variants</span>
+        <span class="stat__note">Standard, Chess960, King of the Hill, Three-Check, Atomic, Giveaway, Crazyhouse, Horde and Blindfold Practice.</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" data-count="20" data-gh-stat="leagueTiers">20</span>
+        <span class="stat__label">Ranked League Tiers</span>
+        <span class="stat__note">Sequential divisions from Bronze III at 0 Elo to Legendary at 2800.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BOARD STUDIO ============================== -->
+<section class="section theme-light" id="studio" aria-labelledby="studio-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Interactive board preview</p>
+        <h2 class="section__title" id="studio-title">Replay a classic game. Change how the board looks.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Step through Morphy&rsquo;s Opera Game from Paris, 1858, using the app&rsquo;s bundled piece sets and four real board themes. It is an illustrative website demo built from the same art the app ships, not a recording of the app.</p>
+        <a class="text-link" href="pages/analysis.html">See how game review works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="studio__grid" data-studio>
+      <div class="studio__console">
+        <div class="studio__frame">
+          <div class="board" data-studio-board data-set="classic" data-board-theme="classic-green" role="img" aria-label="Opera Game replay board, starting position."></div>
+        </div>
+
+        <div class="studio__transport" role="group" aria-label="Opera Game replay controls">
+          <button class="icon-btn" type="button" data-studio-prev aria-label="Previous move" disabled>
+            <svg class="icon" aria-hidden="true"><use href="#i-step-back"></use></svg>
+          </button>
+          <button class="studio__play" type="button" data-studio-play aria-label="Play Opera Game replay">
+            <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+            <span data-play-label>Play</span>
+          </button>
+          <button class="icon-btn" type="button" data-studio-next aria-label="Next move">
+            <svg class="icon" aria-hidden="true"><use href="#i-step-forward"></use></svg>
+          </button>
+          <button class="icon-btn" type="button" data-studio-reset aria-label="Reset to starting position">
+            <svg class="icon" aria-hidden="true"><use href="#i-rotate"></use></svg>
+          </button>
+          <span class="studio__speed" data-studio-count aria-live="polite">Starting position</span>
+        </div>
+
+        <div class="studio__tuning">
+          <label class="field" for="studio-set">
+            <span class="field__label">Piece set</span>
+            <select class="select" id="studio-set" data-studio-set>
+              <option value="classic" selected>Classic</option>
+              <option value="merida">Merida</option>
+              <option value="chessnut">Chessnut</option>
+              <option value="spatial">Spatial</option>
+            </select>
+          </label>
+          <label class="field" for="studio-theme">
+            <span class="field__label">Board theme</span>
+            <select class="select" id="studio-theme" data-studio-theme>
+              <option value="classic-green" selected>Classic Green</option>
+              <option value="emerald-night">Emerald Night</option>
+              <option value="purple-dusk">Purple Dusk</option>
+              <option value="royal-marble">Royal Marble</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="studio__fine">With the studio focused, the Left and Right arrow keys step through moves, and Home and End jump to the start or finish. These four piece sets and four board themes are real in-app options; the replay controls are a website demo.</p>
+      </div>
+
+      <div class="studio__side">
+        <div class="studio__now">
+          <div class="studio__now-head">
+            <span class="pill pill--green">Opera Game &middot; Paris 1858</span>
+            <span class="pill">Morphy vs. Duke &amp; Count</span>
+          </div>
+          <p class="studio__san" data-studio-san>Start position</p>
+          <p class="studio__note" data-studio-note>Morphy, playing White, gives up material to drag the Black king into the open. Step through all 33 plies, or press Play.</p>
+        </div>
+
+        <ol class="studio__moves" data-studio-moves aria-label="Opera Game move list"></ol>
+
+        <p class="studio__fine">Final move: 17. Rd8#. Frames are generated from <code>assets/data/opera-game.json</code> and follow the standard published score; the app lists Morphy 1858 among its Master Games.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEATURES ============================== -->
+<section class="section theme-dark" id="features" aria-labelledby="features-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">What&rsquo;s inside</p>
+        <h2 class="section__title" id="features-title">Everything you need to improve. Nothing you don&rsquo;t.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">No sign-up, no server and no connection. Nightfall Chess installs as a single APK and keeps your games, ratings and progress on your device.</p>
+        <a class="text-link" href="pages/features.html">See every feature <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="grid grid--3 grid--stretch" data-feature-core>
+      <article class="card card--hover feature-card" data-reveal>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-bot"></use></svg></span>
+        <h3 class="card__title">AI Opponents</h3>
+        <p class="card__text">Pick from <strong>113 opponents</strong>, each with its own rating, style and personality. Start with a gentle beginner or sit across from the unrestricted Stockfish 17.1 engine at 3200.</p>
+        <p class="card__meta">31 originals &middot; 10 Pro specialists &middot; 72 anime pack</p>
+        <a class="card__link" href="pages/ai.html">Meet the AI roster <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:70ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-wifi-off"></use></svg></span>
+        <h3 class="card__title">Offline Chess</h3>
+        <p class="card__text">The APK requests <strong>no INTERNET permission</strong>. Games, puzzles, reviews and progress run on the device, so a flight or a dead zone changes nothing.</p>
+        <p class="card__meta">Zero network permissions &middot; Local Room SQLite v4</p>
+        <a class="card__link" href="pages/features.html#offline">How offline works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:140ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"></use></svg></span>
+        <h3 class="card__title">Rapid, Blitz &amp; Bullet</h3>
+        <p class="card__text">Play bullet, blitz, rapid and classical with presets from 1+0 to 30+20, or set a custom base, increment and delay. Pass &amp; Play works on one device.</p>
+        <p class="card__meta">Bullet &middot; Blitz &middot; Rapid &middot; Classical &middot; Custom</p>
+        <a class="card__link" href="pages/features.html#time-controls">Time controls <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-puzzle"></use></svg></span>
+        <h3 class="card__title">Chess Puzzles</h3>
+        <p class="card__text">Work through <strong>46,345</strong> offline tactics puzzles with 15 theme filters, Missed Puzzle review, Rush, Survival, Streak and a Puzzle Battle against a bot.</p>
+        <p class="card__meta">46,345 puzzles &middot; Lichess CC0 data &middot; 15 theme filters</p>
+        <a class="card__link" href="pages/puzzles.html">Try a puzzle <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:70ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <h3 class="card__title">Stockfish Game Analysis</h3>
+        <p class="card__text">Run Stockfish 17.1 over a finished game for an accuracy score, 11 move classifications, critical moments and plain-language explanations, then open Multi-PV for any position.</p>
+        <p class="card__meta">Automatic review &middot; Multi-PV analysis &middot; Eval graph</p>
+        <a class="card__link" href="pages/analysis.html">How review works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:140ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"></use></svg></span>
+        <h3 class="card__title">ELO Rating</h3>
+        <p class="card__text">Build separate ratings for Bullet, Blitz, Rapid, Classical, Puzzle, Training and Variant. An expected-score formula with K=40, 24 or 16 scaling updates each one after a game.</p>
+        <p class="card__meta">Seven rating pools &middot; Stored locally</p>
+        <a class="card__link" href="pages/features.html#elo">About the rating engine <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-trophy"></use></svg></span>
+        <h3 class="card__title">Ranked League</h3>
+        <p class="card__text">Climb 20 sequential divisions from Bronze III at 0 Elo to Legendary at 2800. Each promotion unlocks a new band with XP and coin milestone rewards.</p>
+        <p class="card__meta">20 tiers &middot; Bronze III to Legendary</p>
+        <a class="card__link" href="pages/features.html#league">See the tier ladder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:70ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-history"></use></svg></span>
+        <h3 class="card__title">Game History</h3>
+        <p class="card__text">Search your archive, replay finished games move by move and export PGN files. Import games through Android share intents or load a FEN to set up any position.</p>
+        <p class="card__meta">PGN import &amp; export &middot; FEN editor &middot; Auto-replay</p>
+        <a class="card__link" href="pages/features.html#history">History &amp; PGN tools <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:140ms">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-user"></use></svg></span>
+        <h3 class="card__title">Player Profiles &amp; Leaderboard</h3>
+        <p class="card__text">Keep separate local profiles on one device, compare standings on the offline Local Leaderboard, choose from 110 banners and 122 avatars, and unlock 21 achievements.</p>
+        <p class="card__meta">Local profiles &middot; Local leaderboard &middot; 110 banners &middot; 21 badges</p>
+        <a class="card__link" href="pages/features.html#profiles">Profiles &amp; customization <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+    </div>
+
+    <div class="feature-extras" data-feature-extras>
+      <div class="feature-extras__head" data-reveal>
+        <p class="eyebrow">Also in the box</p>
+        <h3 class="feature-extras__title">Three more wings of the platform.</h3>
+      </div>
+      <div class="grid grid--3 grid--stretch">
+      <article class="card card--hover feature-card" data-reveal>
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-grid"></use></svg></span>
+        <h3 class="card__title">9 Chess Variants &amp; Odds</h3>
+        <p class="card__text">Play Standard, Chess960, King of the Hill, Three-Check, Atomic, Giveaway, Crazyhouse, Horde and Blindfold Practice, plus Pawn, Knight, Rook and Queen odds.</p>
+        <p class="card__meta">9 rule-enforced variants &middot; 4 material odds &middot; Custom FEN</p>
+        <a class="card__link" href="pages/features.html#variants">Explore all 9 variants <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:70ms">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Openings, Lessons &amp; Drills</h3>
+        <p class="card__text">Study <strong>7,981 ECO opening lines</strong>, train traps in the Opening Trap Trainer, complete 10 structured lessons and 11 endgame drills, or play Master Games Guess the Move.</p>
+        <p class="card__meta">7,981 ECO lines &middot; 10 lessons &middot; 11 endgame drills</p>
+        <a class="card__link" href="pages/puzzles.html#training">Open training studio <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card" data-reveal style="--reveal-delay:140ms">
+        <span class="card__icon card__icon--amber" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+        <h3 class="card__title">27 Boards &amp; Local Tournaments</h3>
+        <p class="card__text">Customize with 27 board themes, 7 piece sets and 5 synthesized sound packs, and run 6 offline tournament formats against AI: Swiss, Round-Robin, Knockout, Arena and more.</p>
+        <p class="card__meta">27 boards &middot; 7 piece sets &middot; 6 tournament formats</p>
+        <a class="card__link" href="pages/features.html#customize">See customization &amp; events <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+    </div>
+
+    <div class="mt-4" aria-labelledby="readme-showcase-heading">
+      <div class="shot-block__head">
+        <div>
+          <h3 id="readme-showcase-heading">Synced Feature Modules from GitHub</h3>
+          <p>Automatically extracted from the repository&rsquo;s documented <code class="inline">README.md</code> feature tables (<code class="inline">site-data.json</code> fallback).</p>
+        </div>
+        <a class="text-link" href="pages/features.html#readme-sync">Full feature tables <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+      <div class="grid grid--3 grid--stretch" data-gh-home-features aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GALLERY ============================== -->
+<section class="section theme-light" id="screens" aria-labelledby="screens-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Artwork &amp; screens</p>
+        <h2 class="section__title" id="screens-title">Brand art today. Device captures next.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">These three illustrations ship inside the app. The device views further down are labelled placeholders because no runtime screenshot has been committed to the source repository yet. Open any card for a larger view.</p>
+        <a class="text-link" href="pages/updates.html#roadmap">Why screenshots are pending <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="art-grid" role="group" aria-label="Official bundled artwork, opens in gallery viewer">
+      <button class="art-card" type="button" data-lightbox data-lb-kind="image"
+        data-lb-src="assets/images/nf_hero_strategist.webp"
+        data-lb-alt="Nightfall Strategist: official bundled artwork of a hooded chess strategist in violet and gold tones."
+        data-lb-title="Nightfall Strategist"
+        data-lb-desc="Official bundled hero illustration, 512 × 512 WebP (drawable-nodpi/nf_hero_strategist.webp). Artwork, not an app screenshot.">
+        <span class="art-card__media">
+          <img src="assets/images/nf_hero_strategist.webp" alt="Nightfall Strategist, hooded strategist artwork in violet and gold." width="92" height="92" loading="lazy" decoding="async">
+        </span>
+        <span class="art-card__body">
+          <span class="art-card__label">Bundled artwork</span>
+          <span class="art-card__title">Nightfall Strategist</span>
+          <span class="art-card__text">Hero portrait &middot; 512 px WebP</span>
+        </span>
+      </button>
+
+      <button class="art-card" type="button" data-lightbox data-lb-kind="image"
+        data-lb-src="assets/images/nf_crest_ultimate.webp"
+        data-lb-alt="Ultimate Edition Crest: official bundled artwork of a circular violet and gold Nightfall crest."
+        data-lb-title="Ultimate Edition Crest"
+        data-lb-desc="Official bundled crest illustration, 512 × 512 WebP (drawable-nodpi/nf_crest_ultimate.webp). Artwork, not an app screenshot.">
+        <span class="art-card__media">
+          <img src="assets/images/nf_crest_ultimate.webp" alt="Ultimate Edition Crest, circular Nightfall emblem in violet and gold." width="92" height="92" loading="lazy" decoding="async">
+        </span>
+        <span class="art-card__body">
+          <span class="art-card__label">Bundled artwork</span>
+          <span class="art-card__title">Ultimate Edition Crest</span>
+          <span class="art-card__text">Edition crest &middot; 512 px WebP</span>
+        </span>
+      </button>
+
+      <button class="art-card" type="button" data-lightbox data-lb-kind="image"
+        data-lb-src="assets/images/nf_emblem_badge.webp"
+        data-lb-alt="Geometric Knight Emblem: official bundled artwork of a stylised violet knight badge."
+        data-lb-title="Geometric Knight Emblem"
+        data-lb-desc="Official bundled emblem, 512 × 512 WebP (drawable-nodpi/nf_emblem_badge.webp). The site logo mark is a recreation of the launcher icon, not this badge. Artwork, not an app screenshot.">
+        <span class="art-card__media">
+          <img src="assets/images/nf_emblem_badge.webp" alt="Geometric Knight Emblem, stylised violet Nightfall knight badge." width="92" height="92" loading="lazy" decoding="async">
+        </span>
+        <span class="art-card__body">
+          <span class="art-card__label">Bundled artwork</span>
+          <span class="art-card__title">Geometric Knight Emblem</span>
+          <span class="art-card__text">Brand emblem &middot; 512 px WebP</span>
+        </span>
+      </button>
+    </div>
+
+    <div class="shot-block">
+      <div class="shot-block__head">
+        <div>
+          <h3>Device screen placeholders</h3>
+          <p>Seven views from the repository&rsquo;s screenshot checklist. Every card and its gallery slide says <strong>Screenshot pending</strong>; none of them imitates or fills in a real app screen.</p>
+        </div>
+        <span class="pill pill--amber">7 pending captures</span>
+      </div>
+
+      <div class="shot-grid" role="group" aria-label="Pending device screenshots, opens in gallery viewer">
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Home Dashboard &amp; Quick Play"
+          data-lb-desc="Planned capture from HomeDashboardScreen.kt: the home dashboard with quick play entry points."
+          data-lb-meta="docs/screenshots/home-dashboard.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Home Dashboard &amp; Quick Play</span>
+            <span class="shot-card__desc">Dashboard and quick play entry points.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Live Chessboard"
+          data-lb-desc="Planned capture from LiveGameScreen.kt: the board during a game with clock, evaluation bar and opponent dialogue."
+          data-lb-meta="docs/screenshots/live-chessboard.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Live Chessboard</span>
+            <span class="shot-card__desc">Board, clock, eval bar and opponent dialogue.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Ranked Arena"
+          data-lb-desc="Planned capture from RankedHubScreen.kt: the 20-tier league ladder and the 24-hour opponent pool."
+          data-lb-meta="docs/screenshots/ranked-arena.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Ranked Arena</span>
+            <span class="shot-card__desc">20-tier league ladder and the 24-hour opponent pool.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Animated Offline Matchmaking"
+          data-lb-desc="Planned capture from MatchmakingScreen.kt: the full-screen search that finds a calibrated local opponent."
+          data-lb-meta="docs/screenshots/matchmaking.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Offline Matchmaking</span>
+            <span class="shot-card__desc">Animated search for a calibrated local opponent.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Seasonal Events"
+          data-lb-desc="Planned capture from EventsScreen.kt: the Christmas 2026 and New Year 2027 event tabs, missions and countdown."
+          data-lb-meta="docs/screenshots/seasonal-events.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Seasonal Events</span>
+            <span class="shot-card__desc">Christmas 2026 and New Year 2027 tabs with missions and countdown.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Game Review &amp; Multi-PV"
+          data-lb-desc="Planned capture from AnalysisScreens.kt: post-match accuracy, the move classifications and Multi-PV lines."
+          data-lb-meta="docs/screenshots/game-review.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Game Review &amp; Multi-PV</span>
+            <span class="shot-card__desc">Accuracy, move labels and engine lines after a game.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+
+        <button class="shot-card" type="button" data-lightbox data-lb-kind="pending"
+          data-lb-title="Player Profile &amp; Local Leaderboard"
+          data-lb-desc="Planned capture from ProfileStatsScreens.kt: the five-section player profile, achievements and offline leaderboard."
+          data-lb-meta="docs/screenshots/profile.webp">
+          <span class="shot-card__visual">
+            <span class="shot-card__phone"><svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg><span>Screenshot pending</span></span>
+            <span class="placeholder-tag shot-card__tag">Placeholder</span>
+          </span>
+          <span class="shot-card__meta">
+            <span class="shot-card__title">Profile &amp; Local Leaderboard</span>
+            <span class="shot-card__desc">Five-section profile, achievements and offline leaderboard.</span>
+            <span class="shot-card__more">Preview placeholder <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== AI SHOWCASE ============================== -->
+<section class="section theme-dark" id="ai" aria-labelledby="ai-title">
+  <div class="container split split--top">
+    <div data-reveal>
+      <p class="eyebrow">AI opponents</p>
+      <h2 id="ai-title">113 named opponents. One for every kind of player.</h2>
+      <p class="lead">Every rival runs on your device. Begin with Wisp at 350 Elo, work through club-strength originals and style specialists, then test yourself against the unrestricted Stockfish 17.1 engine at 3200.</p>
+
+      <ul class="mini-facts mt-3">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>31 originals</strong> with their own names, titles, ratings and table talk, from Wisp at 350 to Stockfish 17.1 at 3200.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>10 Pro style specialists</strong>, such as Renzo Blitz&rsquo;s speed, Bjorn Fjeld&rsquo;s endgame squeeze or Clara Trickster&rsquo;s gambits.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>72 anime-pack opponents</strong> across Starlight Vanguard, Crimson Blades and Mythic Echoes.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Beyond the built-in 113:</strong> Shadow Mirror, a custom Elo dial from 300 to 3200 and local JSON bot import.</span></li>
+      </ul>
+
+      <div class="cluster mt-3">
+        <a class="btn btn--primary" href="pages/ai.html">Explore AI opponents <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <a class="btn btn--outline" href="pages/ai.html#roster">Browse the sample roster</a>
+      </div>
+    </div>
+
+    <div class="ladder" data-reveal aria-label="Sample of seven AI opponents from the 113-opponent roster">
+      <div class="ladder__head">
+        <strong>Sample ladder</strong>
+        <span>7 of 113 opponents</span>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating">350</span>
+        <div><div class="ladder__name">Wisp <small>Novice &middot; Nightfall Originals</small></div><p class="ladder__note">Just learning piece values and simple mates.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating">850</span>
+        <div><div class="ladder__name">Vesper <small>Defender &middot; Nightfall Originals</small></div><p class="ladder__note">Solid fundamentals and stubborn defense.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating">1250</span>
+        <div><div class="ladder__name">Quill <small>Scholar &middot; Nightfall Originals</small></div><p class="ladder__note">Harmonious pieces and quiet improvements.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating">2120</span>
+        <div><div class="ladder__name">Clara Trickster <small>Gambit &middot; Pro archetype</small></div><p class="ladder__note">Sharp gambits, cheeky traps, and double-edged sidelines.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating">2350</span>
+        <div><div class="ladder__name">Nocturne <small>Tactical Assassin &middot; Nightfall Originals</small></div><p class="ladder__note">One loose piece is all it needs.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating ladder__rating--elite">2650</span>
+        <div><div class="ladder__name">Sovereign <small>Grandmaster &middot; Nightfall Originals</small></div><p class="ladder__note">Grandmaster strength. Zero room for inaccuracy.</p></div>
+      </div>
+      <div class="ladder__row">
+        <span class="ladder__rating ladder__rating--elite">3200</span>
+        <div><div class="ladder__name">Stockfish 17.1 <small>Unleashed &middot; Bundled engine</small></div><p class="ladder__note">Unrestricted Stockfish engine at maximum strength.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PUZZLES ============================== -->
+<section class="section theme-light" id="puzzles" aria-labelledby="puzzles-title">
+  <div class="container split split--top">
+    <div data-reveal>
+      <p class="eyebrow">Tactical puzzles</p>
+      <h2 id="puzzles-title">46,345 puzzles. One board. No connection.</h2>
+      <p class="lead">Nightfall Chess bundles the Lichess puzzle database (CC0) as an offline tactics trainer. Solve at your own rating, chase a daily puzzle, or start a timed sprint against the clock.</p>
+
+      <ul class="check-list mt-3">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Rated puzzles and a Daily Puzzle</strong> with a puzzle Elo kept separately from your game ratings.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Seven ways to solve:</strong> Rated Tactics, Daily Puzzle, Puzzle Rush (3 minutes, 3 strikes), Survival (untimed, 3 strikes), Streak (one miss ends the run), Battle vs Bot (2-minute sprint) and Marathon (10 strikes).</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>15 theme filters</strong>, Missed Puzzle review, a Custom Puzzle creator and a Performance Report to show where points are leaking.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>All 46,345 puzzles ship in the APK</strong>, so there is nothing to download and no network call to make.</span></li>
+      </ul>
+
+      <div class="cluster mt-3">
+        <a class="btn btn--primary" href="pages/puzzles.html">Explore puzzles &amp; training <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="puzzle-card" data-puzzle data-reveal>
+      <div class="puzzle-card__bar">
+        <span class="puzzle-card__id">Lichess puzzle <strong>Hiwsz</strong> &middot; Rated 1051</span>
+        <span class="pill pill--green">Mate in 2 &middot; White to move</span>
+      </div>
+      <div class="puzzle-card__boardwrap">
+        <div class="board" data-puzzle-board data-board-theme="classic-green" role="img" aria-label="Puzzle position. White to move and mate in 2."></div>
+      </div>
+      <div class="puzzle-card__body">
+        <p class="puzzle-card__status" data-puzzle-status>
+          <svg class="icon" aria-hidden="true"><use href="#i-target"></use></svg>
+          <span data-puzzle-status-text aria-live="polite">White to move and mate in 2. Tap a white piece, then its destination square.</span>
+        </p>
+        <div class="puzzle-card__actions">
+          <button class="btn btn--primary btn--sm" type="button" data-puzzle-show>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-eye"></use></svg>
+            Show solution
+          </button>
+          <button class="btn btn--outline btn--sm" type="button" data-puzzle-reset>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-rotate"></use></svg>
+            Reset
+          </button>
+        </div>
+        <ol class="puzzle-card__moves" data-puzzle-moves hidden aria-label="Puzzle solution"></ol>
+        <p class="puzzle-card__source">Puzzle Hiwsz from the Lichess puzzle database (CC0), bundled in the app. Rendered with the Classic piece set as a website demo, not an app screenshot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ANALYSIS ============================== -->
+<section class="section theme-dark" id="analysis" aria-labelledby="analysis-title">
+  <div class="container split">
+    <div class="eval-card" data-reveal>
+      <div class="eval-card__head">
+        <div>
+          <p class="eval-card__title">Evaluation through one test game</p>
+          <p class="eval-card__sub">First-line Stockfish scores, White&rsquo;s perspective</p>
+        </div>
+        <span class="pill pill--violet">Test fixture</span>
+      </div>
+      <div class="eval-card__legend" aria-hidden="true">
+        <span><i class="eval-legend-dot"></i> First-line evaluation</span>
+        <span><i class="eval-legend-dot eval-legend-dot--violet"></i> Active position</span>
+      </div>
+      <div class="eval-chart" data-eval-chart>
+        <p>Chart requires JavaScript. The evaluation stays positive for most of the 58-move test game, enters a mapped mate band at ply 66 and ends with a terminal marker at ply 115.</p>
+      </div>
+      <span class="sr-only" aria-live="polite" data-eval-live></span>
+      <p class="eval-card__foot">
+        <span>116 positions &middot; 58-move JVM test fixture</span>
+        <span>Mate scores use a bounded plotting scale</span>
+      </p>
+    </div>
+
+    <div data-reveal>
+      <p class="eyebrow">Stockfish 17.1 analysis</p>
+      <h2 id="analysis-title">Review games like a coach who never gets tired.</h2>
+      <p class="lead">When a game ends, Nightfall Chess runs the bundled Stockfish 17.1 engine over it on your device. You get an accuracy score, a classified move list, critical moments and explanations in plain language. Open any position for Multi-PV lines when you want to go deeper.</p>
+
+      <div class="review-legend mt-3" aria-label="Move classifications used in game review">
+        <span class="review-chip" style="--badge:#22D3EE"><span class="review-chip__sym">!!</span>Brilliant</span>
+        <span class="review-chip" style="--badge:#38BDF8"><span class="review-chip__sym">!</span>Great</span>
+        <span class="review-chip" style="--badge:#A855F7"><span class="review-chip__sym">!?</span>Tricky</span>
+        <span class="review-chip" style="--badge:#8B5CF6"><span class="review-chip__sym">&#9733;</span>Best</span>
+        <span class="review-chip" style="--badge:#10B981"><span class="review-chip__sym">&#10003;&#10003;</span>Excellent</span>
+        <span class="review-chip" style="--badge:#34D399"><span class="review-chip__sym">&#10003;</span>Good</span>
+        <span class="review-chip" style="--badge:#C084FC"><span class="review-chip__sym">B</span>Book</span>
+        <span class="review-chip" style="--badge:#FACC15"><span class="review-chip__sym">?!</span>Inaccuracy</span>
+        <span class="review-chip" style="--badge:#FB923C"><span class="review-chip__sym">?</span>Mistake</span>
+        <span class="review-chip" style="--badge:#F472B6"><span class="review-chip__sym">&#10005;</span>Miss</span>
+        <span class="review-chip" style="--badge:#EF4444"><span class="review-chip__sym">??</span>Blunder</span>
+      </div>
+      <p class="mt-2 muted">All 11 labels, symbols and badge colors come from the app&rsquo;s <code>Review.kt</code> source. The chart is real output from a JVM test fixture, not a screenshot of the app.</p>
+
+      <div class="cluster mt-3">
+        <a class="btn btn--primary" href="pages/analysis.html">See how analysis works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <a class="btn btn--outline" href="pages/faq.html#analysis">Analysis FAQ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== OFFLINE-FIRST ============================== -->
+<section class="section theme-light" id="offline-first" aria-labelledby="offline-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Offline-first architecture</p>
+        <h2 class="section__title" id="offline-title">Zero internet permission. Everything stays on your phone.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Nightfall Chess is built for flights, commutes and uninterrupted study. The Android APK does not declare <code class="inline">android.permission.INTERNET</code>, so nothing leaves your device.</p>
+        <a class="text-link" href="pages/features.html#scope">Read the full offline scope <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="limit-grid" data-reveal>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-wifi-off"></use></svg></span>
+        <div>
+          <h3>No network permission in the APK</h3>
+          <p>Verified with <code class="inline">aapt2</code> on release 1.3.0: only Android&rsquo;s internal <code class="inline">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> is present. No analytics, no crash reporters and no ad SDKs.</p>
+        </div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <div>
+          <h3>Bundled Stockfish 17.1 &amp; datasets</h3>
+          <p>Native <code class="inline">libstockfish.so</code> (arm64-v8a), all 46,345 CC0 puzzles and 7,981 ECO opening lines live inside the 70.4 MB package ready to run offline.</p>
+        </div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-lock"></use></svg></span>
+        <div>
+          <h3>Local SQLite &amp; JSON backups</h3>
+          <p>Game history, seven Elo pools, 20-tier league progress and multi-profile saves live in local Room SQLite v4 and Preferences DataStore, with versioned JSON export.</p>
+        </div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-users"></use></svg></span>
+        <div>
+          <h3>No cloud sync or online multiplayer</h3>
+          <p>Every opponent is an on-device AI rival or local Pass &amp; Play partner. There are no user accounts, online matchmaking queues or global cloud leaderboards.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ PREVIEW ============================== -->
+<section class="section theme-dark" id="faq-preview" aria-labelledby="faq-preview-title">
+  <div class="container faq-layout">
+    <div class="faq-aside" data-reveal>
+      <p class="eyebrow">Quick answers</p>
+      <h2 id="faq-preview-title">Common questions before you install.</h2>
+      <p>Clear answers on Android compatibility, offline boundaries, APK verification and why different version numbers appear across the repo.</p>
+      <div class="cluster">
+        <a class="btn btn--outline" href="pages/faq.html">Read all FAQ topics <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="faq-list" data-faq-group data-reveal>
+      <details class="faq" open>
+        <summary>
+          <span>Which Android devices can run Nightfall Chess?</span>
+          <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
+        </summary>
+        <div class="faq__body">
+          <p>The published <code class="inline">nightfall-chess.apk</code> requires <strong>Android 8.0 or newer (API 26+)</strong> on an <strong>arm64-v8a</strong> device and takes 70.4 MB before install. Most modern Android phones are arm64-v8a; 32-bit ARM devices, x86_64 emulators, iOS and desktop OSes are not supported by this build.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span>Does Nightfall Chess include online multiplayer or cloud sync?</span>
+          <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
+        </summary>
+        <div class="faq__body">
+          <p>No. Nightfall Chess is strictly offline-first with no <code class="inline">INTERNET</code> permission. You play against 113 built-in AI opponents, Shadow Mirror, a custom Elo bot or locally via Pass &amp; Play. Your Ranked League, Local Leaderboard and profiles are stored locally on your device, and you can move data with versioned JSON backups.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span>Why do the release tag (1.3.0), APK manifest (1.0.0) and source (3.0.0) differ?</span>
+          <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
+        </summary>
+        <div class="faq__body">
+          <p>All three numbers refer to real artifacts verified on 26 Dec 2026: GitHub tag <code class="inline">1.3.0</code> hosts the 70.4 MB APK whose internal Android manifest still reads <code class="inline">versionName 1.0.0</code> (<code class="inline">versionCode 1</code>), while the <code class="inline">main</code> branch <code class="inline">app/build.gradle.kts</code> has advanced to <code class="inline">3.0.0</code> (<code class="inline">versionCode 3</code>). See <a href="pages/download.html#versions">Download &amp; version labels</a> for the full breakdown.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span>How do I verify the APK before installing it?</span>
+          <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
+        </summary>
+        <div class="faq__body">
+          <p>Download <code class="inline">nightfall-chess.apk</code> only from the verified GitHub 1.3.0 release and compare its SHA-256 hash against <code class="inline">d4b8a96b2d114025994da9a393d400ee082e1429cc0af7d7b211a49932cd946d</code>. Step-by-step <code class="inline">sha256sum</code> and PowerShell commands are on the <a href="pages/download.html#verify">Download &amp; verify page</a>.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="download" aria-labelledby="cta-title">
+  <div class="container cta-band__inner">
+    <div>
+      <p class="cta-band__kicker">Get the app</p>
+      <h2 id="cta-title">Ready to Make Your Move?</h2>
+      <p class="cta-band__lead">Download Nightfall Chess for Android and play offline from the first move.</p>
+      <div class="cta-band__actions">
+        <a class="btn btn--dark btn--lg" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+        </a>
+        <a class="btn btn--outline-on-green btn--lg" href="pages/download.html#install">Installation guide</a>
+      </div>
+      <p class="cta-band__meta" data-gh-cta-meta>Release tag 1.3.0 (APK manifest 1.0.0) &middot; Android 8.0+ &middot; arm64-v8a &middot; 70.4 MB &middot; SHA-256 verified 26 Dec 2026.</p>
+      <p class="cta-band__meta" data-gh-apk-availability hidden></p>
+    </div>
+
+    <div class="cta-band__guide">
+      <h3>Install in four steps</h3>
+      <ol class="steps steps--on-green">
+        <li><strong>Check your device.</strong><p>Android 8.0 or newer on an arm64-v8a phone or tablet.</p></li>
+        <li><strong>Allow installs from your browser.</strong><p>When Android asks, allow &ldquo;Install unknown apps&rdquo; for the app you downloaded with.</p></li>
+        <li><strong>Open nightfall-chess.apk.</strong><p>Confirm the install. Play Protect may ask you to verify the source first.</p></li>
+        <li><strong>Launch and play offline.</strong><p>No sign-in, no network permission and no account setup.</p></li>
+      </ol>
+      <a class="text-link" href="pages/download.html">Requirements, checksum &amp; verification <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Nightfall Chess home">
+          <img class="brand__mark" src="assets/icons/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand__text">
+            <span class="brand__name">NIGHTFALL CHESS</span>
+            <span class="brand__sub">OFFLINE CHESS</span>
+          </span>
+        </a>
+        <p class="site-footer__tagline">Your Chess. Your Rules.</p>
+        <p class="site-footer__blurb">An offline-first Android chess platform powered by Stockfish 17.1. No accounts, no ads and no network permission.</p>
+        <a class="btn btn--primary btn--sm" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+        </a>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Explore features">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="pages/features.html">All features</a></li>
+          <li><a href="pages/ai.html">AI opponents</a></li>
+          <li><a href="pages/puzzles.html">Puzzles &amp; training</a></li>
+          <li><a href="pages/analysis.html">Game review &amp; analysis</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Get Nightfall">
+        <h2 class="site-footer__heading">Get Nightfall</h2>
+        <ul>
+          <li><a href="pages/download.html">Download &amp; install</a></li>
+          <li><a href="pages/download.html#verify">Verify the APK</a></li>
+          <li><a href="pages/updates.html">Release notes &amp; roadmap</a></li>
+          <li><a href="pages/faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Project">
+        <h2 class="site-footer__heading">Project</h2>
+        <ul>
+          <li><a href="pages/about.html">About &amp; credits</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
+          <li><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">License: GPL-3.0</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__notice">
+      <span><strong>Developer:</strong> Nightfall Chess Contributors.</span>
+      <span><strong>Contact:</strong> GitHub Issues is the only listed channel. No public email address or chat server is published yet, so treat direct contact as a placeholder until one is announced.</span>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Nightfall Chess Contributors. Free software under the GNU GPL-3.0. Stockfish 17.1 is bundled under GPL-3.0; puzzle and opening data are CC0.</p>
+      <p>Static site, no trackers. <a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+  <div class="mobile-menu__backdrop" id="mobile-menu-backdrop" hidden></div>
+<div class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
+  <nav aria-label="Mobile primary navigation">
+    <a class="mobile-menu__link is-active" href="index.html" aria-current="page">
+      Home
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Explore features</p>
+    <a class="mobile-menu__link" href="pages/features.html">
+      All features
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="pages/ai.html">
+      AI opponents
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="pages/puzzles.html">
+      Puzzles &amp; training
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="pages/analysis.html">
+      Game review &amp; analysis
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Product</p>
+    <a class="mobile-menu__link" href="pages/download.html">
+      Download &amp; install
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="pages/updates.html">
+      Updates
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="pages/faq.html">
+      FAQ
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Project</p>
+    <a class="mobile-menu__link" href="pages/about.html">
+      About &amp; credits
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">
+      GitHub repository
+      <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+    </a>
+  </nav>
+
+  <div class="mobile-menu__actions">
+    <a class="btn btn--primary btn--block" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+      <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+      <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+    </a>
+    <a class="btn btn--outline btn--block" href="pages/download.html#install">Installation guide</a>
+  </div>
+  <p class="mobile-menu__meta">Release <span data-gh-tag>1.3.0</span> &middot; <span data-gh-min-android>Android 8.0+</span> &middot; <span data-gh-abi>arm64-v8a</span> &middot; No account needed.</p>
+</div>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox__inner">
+    <div class="lightbox__bar">
+      <span class="lightbox__counter" data-lb-counter>1 / 10</span>
+      <div class="lightbox__nav">
+        <button class="icon-btn" type="button" data-lb-prev aria-label="Previous gallery item">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+        </button>
+        <button class="icon-btn" type="button" data-lb-next aria-label="Next gallery item">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+        </button>
+        <button class="icon-btn" type="button" data-lb-close aria-label="Close gallery">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox__stage" data-lb-stage></div>
+    <div class="lightbox__caption">
+      <h2 class="lightbox__title" id="lightbox-title" data-lb-title></h2>
+      <p class="lightbox__desc" data-lb-desc></p>
+    </div>
+  </div>
+</dialog>
+
+
+  <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/cache-manager.js"></script>
+  <script defer src="js/github-api.js"></script>
+  <script defer src="js/release-manager.js"></script>
+  <script defer src="js/feature-manager.js"></script>
+  <script defer src="js/download.js"></script>
+  <script defer src="js/site-renderer.js"></script>
+  <script defer src="js/board-data.js"></script>
+  <script defer src="js/board.js"></script>
+  <script defer src="js/chart-data.js"></script>
+  <script defer src="js/charts.js"></script>
+  
+</body>
+</html>

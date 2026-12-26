@@ -1,0 +1,245 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Puzzles &amp; Training</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Puzzles &amp; training</p>
+        <h1>46,345 puzzles. No signal required.</h1>
+        <p class="page-hero__lead">Nightfall Chess bundles the Lichess puzzle database under CC0 and turns it into an offline tactics trainer. Solve at your own rating, chase a daily puzzle, sprint against a clock or settle in for a marathon, then drill openings, endgames and classic games in the same app.</p>
+        <div class="page-hero__meta">
+          <span class="pill pill--green">46,345 puzzles</span>
+          <span class="pill">7 puzzle modes</span>
+          <span class="pill">15 theme filters</span>
+          <span class="pill">100% offline</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Download APK &middot; 70.4 MB
+          </a>
+          <a class="btn btn--outline btn--lg" href="#sample">Try a puzzle now</a>
+        </div>
+      </div>
+      <figure class="page-hero__art">
+        <img src="{{root}}assets/images/nf_hero_strategist.webp" alt="Official Nightfall Strategist artwork: a hooded chess strategist in violet and gold." width="512" height="512" fetchpriority="high" decoding="async">
+        <figcaption>Official bundled artwork: Nightfall Strategist (512 &times; 512 WebP).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== COUNTS ============================== -->
+<section class="section section--tight theme-dark section--bordered" aria-label="Training at a glance">
+  <div class="container">
+    <div class="fact-grid">
+      <div class="fact"><span class="fact__value">46,345</span><span class="fact__label">Offline puzzles</span></div>
+      <div class="fact"><span class="fact__value">7</span><span class="fact__label">Puzzle modes</span></div>
+      <div class="fact"><span class="fact__value">15</span><span class="fact__label">Theme filters</span></div>
+      <div class="fact"><span class="fact__value">7,981</span><span class="fact__label">ECO opening lines</span></div>
+      <div class="fact"><span class="fact__value">10</span><span class="fact__label">Structured lessons</span></div>
+      <div class="fact"><span class="fact__value">11</span><span class="fact__label">Endgame drills</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== MODES ============================== -->
+<section class="section theme-light" id="modes" aria-labelledby="modes-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Seven ways to solve</p>
+        <h2 class="section__title" id="modes-title">A puzzle mode for every kind of session.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Every mode draws from the same bundled database of 46,345 puzzles. Nothing is streamed and nothing expires, so a five-minute break or a two-hour flight works the same way.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--3 grid--stretch">
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+        <h3 class="card__title">Rated Tactics</h3>
+        <p class="card__text">The core training loop. Solve puzzles served around your level and watch your separate Puzzle Elo move as you go. Puzzle rating never mixes with your game ratings.</p>
+        <p class="card__meta">Puzzle Elo &middot; endless solve queue</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"></use></svg></span>
+        <h3 class="card__title">Daily Puzzle</h3>
+        <p class="card__text">One offline puzzle dated for the day. The daily runs on your device calendar, so it is waiting whether or not you have a connection.</p>
+        <p class="card__meta">Daily offline puzzle (date)</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"></use></svg></span>
+        <h3 class="card__title">Puzzle Rush</h3>
+        <p class="card__text">Three minutes on the clock, three strikes allowed, and puzzles that get harder the deeper you go. A short burst that rewards accuracy under pressure.</p>
+        <p class="card__meta">3 minutes &middot; 3 strikes &middot; escalating difficulty</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+        <h3 class="card__title">Survival Mode</h3>
+        <p class="card__text">An untimed gauntlet with three strikes in your pocket. Take as long as each position deserves and see how far you can carry a clean run.</p>
+        <p class="card__meta">Untimed gauntlet &middot; 3 strikes allowed</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-flag"></use></svg></span>
+        <h3 class="card__title">Puzzle Streak</h3>
+        <p class="card__text">One mistake ends the run. No safety net, no second chance: just precision under the pressure of your own best streak.</p>
+        <p class="card__meta">One mistake ends the run</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-bot"></use></svg></span>
+        <h3 class="card__title">Puzzle Battle vs Bot</h3>
+        <p class="card__text">A two-minute tactical sprint against a bot that solves at a calibrated pace. Quick tactics, a running clock and no network.</p>
+        <p class="card__meta">2-minute sprint &middot; calibrated bot pace</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-history"></use></svg></span>
+        <h3 class="card__title">Puzzle Marathon</h3>
+        <p class="card__text">Ten strikes of breathing room and a long queue of tactics. Built for volume: settle in, build stamina and rack up solved puzzles.</p>
+        <p class="card__meta">10-strike endurance challenge</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></span>
+        <h3 class="card__title">15 theme filters</h3>
+        <p class="card__text">Focus on the tactical ideas you want to train. Missed puzzles get their own review list, so the ones that beat you come back around.</p>
+        <p class="card__meta">Theme filters &middot; Missed Puzzle review</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"></use></svg></span>
+        <h3 class="card__title">Performance Report</h3>
+        <p class="card__text">A local report on your solving habits shows where points are being lost. The same workflow includes a Custom Puzzle creator for positions you want to drill.</p>
+        <p class="card__meta">Report &middot; Custom Puzzle creator</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SAMPLE PUZZLE ============================== -->
+<section class="section theme-dark" id="sample" aria-labelledby="sample-title">
+  <div class="container split split--top">
+    <div data-reveal>
+      <p class="eyebrow">Try it on this page</p>
+      <h2 id="sample-title">One real database puzzle. Mate in two.</h2>
+      <p class="lead">This is Lichess puzzle <strong>Hiwsz</strong>, rated 1051, taken from the same puzzle database bundled inside the APK. White to move. Tap a white piece, then tap its destination square, or press Show solution to step through both moves.</p>
+
+      <ul class="check-list mt-3">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>The real solution:</strong> 20. Qa7+ Kc8 21. Qa8#.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Illegal moves are refused politely.</strong> If a move is legal but wrong, the board shakes and you can try again.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>This is a website demo.</strong> The board is drawn with the app&rsquo;s Classic piece art and Classic Green theme; it is not an app screenshot.</span></li>
+      </ul>
+
+      <p class="muted mt-3">The submitted answer and rating come from the Lichess puzzle database (CC0). The interactive board is a static-site reproduction, not the app&rsquo;s puzzle engine.</p>
+
+      <div class="cluster mt-3">
+        <a class="btn btn--primary" href="{{root}}pages/download.html">Get the full offline trainer <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <a class="btn btn--outline" href="{{root}}pages/features.html#train">More training features</a>
+      </div>
+    </div>
+
+    <div class="puzzle-card" data-puzzle data-reveal>
+      <div class="puzzle-card__bar">
+        <span class="puzzle-card__id">Lichess puzzle <strong>Hiwsz</strong> &middot; Rated 1051</span>
+        <span class="pill pill--green">Mate in 2 &middot; White to move</span>
+      </div>
+      <div class="puzzle-card__boardwrap">
+        <div class="board" data-puzzle-board data-board-theme="classic-green" role="img" aria-label="Puzzle position. White to move and mate in 2."></div>
+      </div>
+      <div class="puzzle-card__body">
+        <p class="puzzle-card__status" data-puzzle-status>
+          <svg class="icon" aria-hidden="true"><use href="#i-target"></use></svg>
+          <span data-puzzle-status-text aria-live="polite">White to move and mate in 2. Tap a white piece, then its destination square.</span>
+        </p>
+        <div class="puzzle-card__actions">
+          <button class="btn btn--primary btn--sm" type="button" data-puzzle-show>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-eye"></use></svg>
+            Show solution
+          </button>
+          <button class="btn btn--outline btn--sm" type="button" data-puzzle-reset>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-rotate"></use></svg>
+            Reset
+          </button>
+        </div>
+        <ol class="puzzle-card__moves" data-puzzle-moves hidden aria-label="Puzzle solution"></ol>
+        <p class="puzzle-card__source">Position: 1k1r1b1r/1ppb1ppp/3p4/1q6/Q7/4B3/PPP2PPP/R3R1K1 w - - 0 20. Rendered with the Classic piece set as a website demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TRAINING ROOM ============================== -->
+<section class="section theme-light" id="training" aria-labelledby="training-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">More than tactics</p>
+        <h2 class="section__title" id="training-title">A full training room, not just a puzzle queue.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Openings, endgames, structured lessons and guess-the-move practice all live next to the puzzle trainer and feed the same local profile.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Openings &amp; traps</h3>
+        <p class="card__text"><strong>7,981 ECO opening lines</strong> from <code>lichess-org/chess-openings</code> (CC0) are bundled for study and lookup. The Personal Opening Move Tree keeps track of the lines you actually play, and the Opening Trap Trainer rehearses the punishments behind common mistakes.</p>
+        <p class="card__meta">7,981 lines &middot; Personal Opening Move Tree &middot; Opening Trap Trainer</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+        <h3 class="card__title">Endgame drills</h3>
+        <p class="card__text"><strong>11 endgame drills</strong> give you the technical finishes that decide long games: practice each position directly instead of hoping it appears in a random game.</p>
+        <p class="card__meta">11 endgame drills</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+        <h3 class="card__title">Lessons &amp; trainers</h3>
+        <p class="card__text"><strong>10 structured lessons</strong> cover the fundamentals, while Calculation and Visualization trainers push you to see lines before you move the pieces.</p>
+        <p class="card__meta">10 lessons &middot; Calculation trainer &middot; Visualization trainer</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-crown"></use></svg></span>
+        <h3 class="card__title">Master Games: Guess the Move</h3>
+        <p class="card__text">Play through historic games from the Master Games library (including Morphy&rsquo;s 1858 Opera Game) and try to find the next move yourself before the score reveals it.</p>
+        <p class="card__meta">Historic games &middot; Move-by-move practice</p>
+        <a class="card__link" href="{{root}}index.html#studio">Replay the Opera Game on the home page <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></span>
+        <h3 class="card__title">Review what you missed</h3>
+        <p class="card__text">Missed puzzles are collected for another attempt, and you can build your own positions with the Custom Puzzle creator. The Performance Report shows where your solving breaks down.</p>
+        <p class="card__meta">Missed Puzzle review &middot; Custom Puzzle creator &middot; Performance Report</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"></use></svg></span>
+        <h3 class="card__title">Progress you can read</h3>
+        <p class="card__text">Puzzle Elo and Training Elo are tracked separately from your game ratings, with the same local history and analytics as the rest of the app. Nothing is uploaded anywhere.</p>
+        <p class="card__meta">Separate Puzzle &amp; Training ratings</p>
+        <a class="card__link" href="{{root}}pages/features.html#elo">How the rating pools work <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+{{cta}}

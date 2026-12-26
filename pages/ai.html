@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess AI Opponents: 113 Offline Bots | Nightfall Chess</title>
+  <meta name="description" content="Challenge 113 offline chess AI opponents powered by the Stockfish 17.1 chess engine: 31 originals, 10 Pro specialists, 72 anime-pack bots and 300-3200 Elo.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nightfallchess.example/pages/ai.html">
+  <meta name="theme-color" content="#262522">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nightfall Chess">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Chess AI Opponents | Nightfall Chess">
+  <meta property="og:description" content="113 offline chess AI opponents with distinct ratings and styles, from Wisp at 350 to Stockfish 17.1 at 3200.">
+  <meta property="og:url" content="https://nightfallchess.example/pages/ai.html">
+  <meta property="og:image" content="https://nightfallchess.example/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chess AI Opponents | Nightfall Chess">
+  <meta name="twitter:description" content="113 offline chess AI opponents with distinct ratings and styles, from Wisp at 350 to Stockfish 17.1 at 3200.">
+  <meta name="twitter:image" content="https://nightfallchess.example/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Icons and manifest -->
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <!-- Styles: fonts are self-hosted subset WOFF2 files -->
+  <link rel="preload" href="../assets/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <!-- Flag JS early so reveal animations do not flash, while no-JS keeps full visibility -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://nightfallchess.example/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Features",
+          "item": "https://nightfallchess.example/pages/features.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Opponents",
+          "item": "https://nightfallchess.example/pages/ai.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="" data-root="../">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Inline icon sprite: 24x24 stroke icons, single source for every page. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16 9.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4Z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M5.5 15.5h-1A1.5 1.5 0 0 1 3 14V4.5A1.5 1.5 0 0 1 4.5 3H14a1.5 1.5 0 0 1 1.5 1.5v1"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/><rect x="13.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-step-back" viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5.5 9 12l10 6.5Z"/></symbol>
+  <symbol id="i-step-forward" viewBox="0 0 24 24"><path d="M18 5v14"/><path d="m5 5.5 10 6.5-10 6.5Z"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.2" r="1"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"/><path d="M9 16.5h6"/><path d="M2 12.5V15M22 12.5V15"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+  <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="m3 3 18 18"/><path d="M8.5 8.7A11.5 11.5 0 0 1 21 10.7"/><path d="M5 13.2a10.4 10.4 0 0 1 3.1-2.1"/><path d="M1.8 8.7a15.5 15.5 0 0 1 4.1-2.5"/><path d="M13.4 13.5a5.3 5.3 0 0 1 3.6 1.6"/><path d="M8.9 16.2a5.2 5.2 0 0 1 4.3-1.4"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M19.4 7.9a1 1 0 0 0 .3.8l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.6 1.6a1 1 0 0 1-.9.3c-.5-.1-.8-.5-1-.9a2.5 2.5 0 1 0-3.2 3.2c.4.2.8.5.9 1a1 1 0 0 1-.3.8l-1.6 1.6a2.4 2.4 0 0 1-3.4 0l-1.6-1.6a1 1 0 0 0-.9-.3c-.5.1-.8.5-1 1a2.5 2.5 0 1 1-3.2-3.2c.5-.2.9-.5 1-1a1 1 0 0 0-.3-.9L2.6 13.7a2.4 2.4 0 0 1 0-3.4l1.6-1.6a1 1 0 0 1 .9-.3c.5.1.9.5 1 1a2.5 2.5 0 1 0 3.3-3.2c-.5-.2-.9-.6-1-1.1a1 1 0 0 1 .3-.9l1.5-1.5a2.4 2.4 0 0 1 3.4 0l1.6 1.6a1 1 0 0 0 .9.3c.5-.1.8-.5 1-1a2.5 2.5 0 1 1 3.2 3.2c-.5.2-.9.5-1 1Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 3.5v17h17"/><path d="m7 15 4-4 3 2.5 5-6.5"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12Z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.2 11"/><path d="M17 6h3v1.5A3.5 3.5 0 0 1 16.8 11"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6"/><path d="M17.5 14.2A6.5 6.5 0 0 1 21.5 20"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.5 4L12 5l4.5 7L21 8l-2 11H5Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 19.5 6v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3.5 12.5 8.5 4.7 8.5-4.7"/><path d="m3.5 16.5 8.5 4.7 8.5-4.7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z"/><path d="M8.5 7.5h7M8.5 11h5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 5h12l-2.5 4L17 13H5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></symbol>
+</svg>
+
+  <header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="container site-header__inner">
+    <a class="brand" href="../index.html" aria-label="Nightfall Chess home">
+      <img class="brand__mark" src="../assets/icons/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand__text">
+        <span class="brand__name">NIGHTFALL CHESS</span>
+        <span class="brand__sub">OFFLINE CHESS</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../index.html">Home</a></li>
+        <li class="nav-dropdown">
+          <button class="site-nav__link nav-dropdown__toggle is-active" type="button" aria-expanded="false" aria-controls="features-menu">
+            Features
+            <svg class="icon icon--xs nav-dropdown__chev" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+          </button>
+          <div class="nav-dropdown__panel" id="features-menu" hidden>
+            <a class="nav-dropdown__item" href="../pages/features.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+              <span><strong>All features</strong><small>Play, train, analyze and customize</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/ai.html" aria-current="page">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-bot"></use></svg></span>
+              <span><strong>AI opponents</strong><small>113 bots, from Wisp to Stockfish 17.1</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/puzzles.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-puzzle"></use></svg></span>
+              <span><strong>Puzzles &amp; training</strong><small>46,345 tactics puzzles and drill rooms</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/analysis.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+              <span><strong>Game review &amp; analysis</strong><small>Move labels, accuracy and eval graph</small></span>
+            </a>
+          </div>
+        </li>
+        <li><a class="site-nav__link" href="../pages/download.html">Download</a></li>
+        <li><a class="site-nav__link" href="../pages/updates.html">Updates</a></li>
+        <li><a class="site-nav__link" href="../pages/about.html">About</a></li>
+        <li><a class="site-nav__link" href="../pages/faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm header-cta" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+        <span class="header-cta__label">Download APK</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <main id="main-content" tabindex="-1">
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">AI Opponents</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">AI opponents</p>
+        <h1>113 opponents. Every one lives on your device.</h1>
+        <p class="page-hero__lead">Nightfall Chess ships a full ladder of offline rivals: 31 original personalities from Wisp at 350 to Stockfish 17.1 at 3200, 10 Pro style specialists and 72 opponents across three original anime packs. Each has its own rating, playing style and table talk.</p>
+        <div class="page-hero__meta">
+          <span class="pill pill--green">Stockfish 17.1 bundled</span>
+          <span class="pill">350 to 3200 Elo</span>
+          <span class="pill">No internet needed</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Download APK &middot; 70.4 MB
+          </a>
+          <a class="btn btn--outline btn--lg" href="#roster">Browse the roster</a>
+        </div>
+      </div>
+      <figure class="page-hero__art">
+        <img src="../assets/images/nf_crest_ultimate.webp" alt="Official Nightfall Chess Ultimate Edition Crest artwork in violet and gold." width="512" height="512" fetchpriority="high" decoding="async">
+        <figcaption>Official bundled artwork: Ultimate Edition Crest (512 &times; 512 WebP).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== COUNTS ============================== -->
+<section class="section section--tight theme-dark section--bordered" aria-label="AI roster at a glance">
+  <div class="container">
+    <div class="fact-grid">
+      <div class="fact"><span class="fact__value">113</span><span class="fact__label">Built-in bots</span></div>
+      <div class="fact"><span class="fact__value">31</span><span class="fact__label">Originals, incl. Stockfish</span></div>
+      <div class="fact"><span class="fact__value">10</span><span class="fact__label">Pro style specialists</span></div>
+      <div class="fact"><span class="fact__value">72</span><span class="fact__label">Anime pack opponents</span></div>
+      <div class="fact"><span class="fact__value">350&ndash;3200</span><span class="fact__label">Rating ladder</span></div>
+      <div class="fact"><span class="fact__value">3</span><span class="fact__label">Original anime packs</span></div>
+    </div>
+    <p class="muted mt-2">Counted from <code>BotCatalog.kt</code> and <code>AnimeBotPack.kt</code> at release tag 1.3.0. Shadow Mirror, the custom Elo dial and locally imported bots sit on top of the built-in roster.</p>
+  </div>
+</section>
+
+<!-- ============================== LADDER ============================== -->
+<section class="section theme-light" id="ladder" aria-labelledby="ladder-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">The climb</p>
+        <h2 class="section__title" id="ladder-title">From your first game to the unrestricted engine.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">The rating ladder is not a difficulty slider on one bot. Each opponent is a separate character with its own name, title, style and preferred openings. Here is a short arc through the 113.</p>
+      </div>
+    </header>
+
+    <div class="split split--top split--wide-left">
+      <div class="ladder" data-reveal aria-label="Sample ladder of eight opponents out of 113">
+        <div class="ladder__head">
+          <strong>Sample ladder</strong>
+          <span>8 of 113 opponents</span>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">350</span>
+          <div><div class="ladder__name">Wisp <small>Novice &middot; Nightfall Originals</small></div><p class="ladder__note">Just learning piece values and simple mates.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">850</span>
+          <div><div class="ladder__name">Vesper <small>Defender &middot; Nightfall Originals</small></div><p class="ladder__note">Solid fundamentals and stubborn defense.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">1250</span>
+          <div><div class="ladder__name">Quill <small>Scholar &middot; Nightfall Originals</small></div><p class="ladder__note">Harmonious pieces and quiet improvements.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2120</span>
+          <div><div class="ladder__name">Clara Trickster <small>Style Specialist &middot; Gambit &middot; Pro</small></div><p class="ladder__note">Sharp gambits, cheeky traps, and double-edged sidelines.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2350</span>
+          <div><div class="ladder__name">Nocturne <small>Tactical Assassin &middot; Nightfall Originals</small></div><p class="ladder__note">One loose piece is all it needs.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2650</span>
+          <div><div class="ladder__name">Sovereign <small>Grandmaster &middot; Nightfall Originals</small></div><p class="ladder__note">Grandmaster strength. Zero room for inaccuracy.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating ladder__rating--elite">2800</span>
+          <div><div class="ladder__name">Ragnar Cinder <small>Warlord of Embers &middot; Crimson Blades</small></div><p class="ladder__note">Endgame expert with precise technique in simplified positions.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating ladder__rating--elite">3200</span>
+          <div><div class="ladder__name">Stockfish 17.1 <small>Unleashed &middot; Bundled engine</small></div><p class="ladder__note">Unrestricted Stockfish engine at maximum strength.</p></div>
+        </div>
+      </div>
+
+      <div class="stack" data-reveal>
+        <div class="callout">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <div>
+            <p><strong>A note on the count.</strong> The project README advertises 109 AI opponents and 27 Nightfall Originals, and names a couple of Pro rivals that no longer exist in the code. Counting the 1.3.0 source gives 31 originals including Stockfish 17.1, 10 Pro specialists and 72 anime-pack opponents: <strong>113 built-in bots</strong>. This site reports the counted figure.</p>
+          </div>
+        </div>
+        <div class="panel panel--tint">
+          <div class="panel__head">
+            <h3 class="panel__title">How ratings work offline</h3>
+          </div>
+          <ul class="dot-list">
+            <li>Each bot is calibrated to an Elo-style number between <strong>350 and 3200</strong>. It is a strength target, not a guarantee against every human.</li>
+            <li>Stronger opponents unlock as your peak local rating rises, or when you beat them directly.</li>
+            <li>Bots think at their own pace. A default response delay of about <strong>750 ms</strong> keeps games readable and scales with time control.</li>
+            <li>Table talk comes from a local dialogue engine with anti-repeat memory, and you can switch it off.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ROSTER ============================== -->
+<section class="section theme-dark" id="roster" aria-labelledby="roster-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Sample roster</p>
+        <h2 class="section__title" id="roster-title">Eighteen of the 113, with their real source data.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Names, ratings, titles and taglines below are taken from the 1.3.0 source. Use the filters to move between the originals, the Pro style specialists and the anime packs.</p>
+      </div>
+    </header>
+
+    <div class="filter-bar" role="group" aria-label="Filter sampled opponents" data-bot-filter>
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All <span class="filter-btn__count">18</span></button>
+      <button class="filter-btn" type="button" data-filter="originals" aria-pressed="false">Nightfall Originals <span class="filter-btn__count">6</span></button>
+      <button class="filter-btn" type="button" data-filter="pro" aria-pressed="false">Pro specialists <span class="filter-btn__count">6</span></button>
+      <button class="filter-btn" type="button" data-filter="anime" aria-pressed="false">Anime packs <span class="filter-btn__count">6</span></button>
+    </div>
+    <p class="muted mb-3" data-bot-status aria-live="polite">Showing 18 of 18 sampled opponents.</p>
+
+    <div class="grid grid--3 grid--stretch" data-bot-grid>
+      <!-- Nightfall Originals -->
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Wi</span>
+          <span class="bot-card__rating">350 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Wisp</h3>
+          <span class="bot-card__title">Novice</span>
+        </div>
+        <p class="bot-card__text">Just learning piece values and simple mates.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Italian Game</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Ve</span>
+          <span class="bot-card__rating">850 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Vesper</h3>
+          <span class="bot-card__title">Defender</span>
+        </div>
+        <p class="bot-card__text">Solid fundamentals and stubborn defense.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Caro-Kann</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Qu</span>
+          <span class="bot-card__rating">1250 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Quill</h3>
+          <span class="bot-card__title">Scholar</span>
+        </div>
+        <p class="bot-card__text">Harmonious pieces and quiet improvements.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Ruy Lopez</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">No</span>
+          <span class="bot-card__rating">2350 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Nocturne</h3>
+          <span class="bot-card__title">Tactical Assassin</span>
+        </div>
+        <p class="bot-card__text">One loose piece is all it needs.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Tactical</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">So</span>
+          <span class="bot-card__rating">2650 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Sovereign</h3>
+          <span class="bot-card__title">Grandmaster</span>
+        </div>
+        <p class="bot-card__text">Grandmaster strength. Zero room for inaccuracy.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Grandmaster</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Sf</span>
+          <span class="bot-card__rating">3200 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Stockfish 17.1</h3>
+          <span class="bot-card__title">Unleashed</span>
+        </div>
+        <p class="bot-card__text">Unrestricted Stockfish engine at maximum strength.</p>
+        <span class="bot-card__pack">Bundled engine &middot; no rating limit</span>
+      </article>
+
+      <!-- Pro style specialists -->
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">RB</span>
+          <span class="bot-card__rating">2450 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Renzo Blitz</h3>
+          <span class="bot-card__title">Style Specialist &middot; Speed</span>
+        </div>
+        <p class="bot-card__text">Instant intuition and relentless time-trouble tactics.</p>
+        <span class="bot-card__pack">Pro specialist &middot; speed</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">BF</span>
+          <span class="bot-card__rating">2680 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Bjorn Fjeld</h3>
+          <span class="bot-card__title">Style Specialist &middot; Positional</span>
+        </div>
+        <p class="bot-card__text">Clinical endgame squeeze from seemingly equal positions.</p>
+        <span class="bot-card__pack">Pro specialist &middot; positional</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">MS</span>
+          <span class="bot-card__rating">2520 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Miro Spark</h3>
+          <span class="bot-card__title">Style Specialist &middot; Sacrifice</span>
+        </div>
+        <p class="bot-card__text">Romantic king hunts and speculative piece sacrifices.</p>
+        <span class="bot-card__pack">Pro specialist &middot; sacrifice</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AV</span>
+          <span class="bot-card__rating">2560 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Alden Vane</h3>
+          <span class="bot-card__title">Style Specialist &middot; Prophylaxis</span>
+        </div>
+        <p class="bot-card__text">Suffocating prophylaxis that neutralizes counterplay.</p>
+        <span class="bot-card__pack">Pro specialist &middot; prophylaxis</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">GT</span>
+          <span class="bot-card__rating">2740 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Galen Tempest</h3>
+          <span class="bot-card__title">Style Specialist &middot; Dynamic</span>
+        </div>
+        <p class="bot-card__text">Explosive opening preparation and central domination.</p>
+        <span class="bot-card__pack">Pro specialist &middot; dynamic</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">CT</span>
+          <span class="bot-card__rating">2120 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Clara Trickster</h3>
+          <span class="bot-card__title">Style Specialist &middot; Gambit</span>
+        </div>
+        <p class="bot-card__text">Sharp gambits, cheeky traps, and double-edged sidelines.</p>
+        <span class="bot-card__pack">Pro specialist &middot; gambit</span>
+      </article>
+
+      <!-- Anime packs -->
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AV</span>
+          <span class="bot-card__rating">2180 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Astra Vale</h3>
+          <span class="bot-card__title">Star Cartographer</span>
+        </div>
+        <p class="bot-card__text">Deep original thinker who balances structure and initiative.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Queen&rsquo;s Gambit</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">VN</span>
+          <span class="bot-card__rating">2600 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Vespera Nyx</h3>
+          <span class="bot-card__title">Void Navigator</span>
+        </div>
+        <p class="bot-card__text">Grandmaster-calibrated original rival with deep strategic understanding.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Nimzo-Indian</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">DA</span>
+          <span class="bot-card__rating">2730 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Dorian Atlas</h3>
+          <span class="bot-card__title">Celestial Warden</span>
+        </div>
+        <p class="bot-card__text">Elite original rival pushing Stockfish to its strongest calibration.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Grunfeld Defense</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AR</span>
+          <span class="bot-card__rating">2210 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Akane Rook</h3>
+          <span class="bot-card__title">Crimson Blade</span>
+        </div>
+        <p class="bot-card__text">Sharp original tactician alert to forks, pins and loose pieces.</p>
+        <span class="bot-card__pack">Crimson Blades &middot; Sicilian Dragon</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">RC</span>
+          <span class="bot-card__rating">2800 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Ragnar Cinder</h3>
+          <span class="bot-card__title">Warlord of Embers</span>
+        </div>
+        <p class="bot-card__text">Endgame expert with precise technique in simplified positions.</p>
+        <span class="bot-card__pack">Crimson Blades &middot; Pirc Defense</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">MD</span>
+          <span class="bot-card__rating">2850 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Malachar Dusk</h3>
+          <span class="bot-card__title">Shadow Sovereign</span>
+        </div>
+        <p class="bot-card__text">Elite original rival pushing Stockfish to its strongest calibration.</p>
+        <span class="bot-card__pack">Mythic Echoes &middot; Grunfeld Defense</span>
+      </article>
+    </div>
+
+    <p class="muted mt-3">Every character in the anime packs is original work created for Nightfall Chess. None is affiliated with or derived from an existing anime, manga, game or franchise.</p>
+  </div>
+</section>
+
+<!-- ============================== BEYOND THE ROSTER ============================== -->
+<section class="section theme-light" id="beyond" aria-labelledby="beyond-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Beyond the 113</p>
+        <h2 class="section__title" id="beyond-title">More ways to tune an opponent.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">The roster is only the starting point. On-device tools let you dial in a strength target, mirror your own rating or bring your own bot definitions.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--3 grid--stretch">
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-user"></use></svg></span>
+        <h3 class="card__title">Shadow Mirror</h3>
+        <p class="card__text">A dedicated rival that copies your own local rating and calibrates its strength to match. It is always available and never needs unlocking.</p>
+        <p class="card__meta">Matches your rating dynamically</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+        <h3 class="card__title">Custom Elo dial</h3>
+        <p class="card__text">Pick any target from <strong>300 to 3200</strong> and the app calibrates a custom engine opponent around that number. It is an intended strength band, not a guaranteed human rating.</p>
+        <p class="card__meta">300 &ndash; 3200 in one control</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Local bot import</h3>
+        <p class="card__text">Load your own opponents from a local JSON file. Imported bots join the same roster and play using the app&rsquo;s offline engine. No server, no marketplace.</p>
+        <p class="card__meta">JSON import &middot; stays on device</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-bot"></use></svg></span>
+        <h3 class="card__title">Personality &amp; table talk</h3>
+        <p class="card__text">Each original has a personality and a voice. The dialogue engine remembers recent lines so bots do not repeat themselves and can be switched off for silent games.</p>
+        <p class="card__meta">Anti-repeat memory &middot; opt-out</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+        <h3 class="card__title">Human-paced timing</h3>
+        <p class="card__text">Bots do not answer instantly. Response timing is separated from the engine search, scales with the time control and leaves the bot&rsquo;s own clock running during its pause.</p>
+        <p class="card__meta">Default delay about 750 ms</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <h3 class="card__title">The same engine in review</h3>
+        <p class="card__text">The bundled Stockfish 17.1 engine is not only an opponent. It also powers post-game review, Multi-PV analysis and the optional live coach while you play.</p>
+        <p class="card__meta">Review &middot; Multi-PV &middot; Live coach</p>
+        <a class="card__link" href="../pages/analysis.html">See game review <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="download" aria-labelledby="cta-title">
+  <div class="container cta-band__inner">
+    <div>
+      <p class="cta-band__kicker">Get the app</p>
+      <h2 id="cta-title">Ready to Make Your Move?</h2>
+      <p class="cta-band__lead">Download Nightfall Chess for Android and play offline from the first move.</p>
+      <div class="cta-band__actions">
+        <a class="btn btn--dark btn--lg" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+        </a>
+        <a class="btn btn--outline-on-green btn--lg" href="../pages/download.html#install">Installation guide</a>
+      </div>
+      <p class="cta-band__meta" data-gh-cta-meta>Release tag 1.3.0 (APK manifest 1.0.0) &middot; Android 8.0+ &middot; arm64-v8a &middot; 70.4 MB &middot; SHA-256 verified 26 Dec 2026.</p>
+      <p class="cta-band__meta" data-gh-apk-availability hidden></p>
+    </div>
+
+    <div class="cta-band__guide">
+      <h3>Install in four steps</h3>
+      <ol class="steps steps--on-green">
+        <li><strong>Check your device.</strong><p>Android 8.0 or newer on an arm64-v8a phone or tablet.</p></li>
+        <li><strong>Allow installs from your browser.</strong><p>When Android asks, allow &ldquo;Install unknown apps&rdquo; for the app you downloaded with.</p></li>
+        <li><strong>Open nightfall-chess.apk.</strong><p>Confirm the install. Play Protect may ask you to verify the source first.</p></li>
+        <li><strong>Launch and play offline.</strong><p>No sign-in, no network permission and no account setup.</p></li>
+      </ol>
+      <a class="text-link" href="../pages/download.html">Requirements, checksum &amp; verification <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="brand" href="../index.html" aria-label="Nightfall Chess home">
+          <img class="brand__mark" src="../assets/icons/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand__text">
+            <span class="brand__name">NIGHTFALL CHESS</span>
+            <span class="brand__sub">OFFLINE CHESS</span>
+          </span>
+        </a>
+        <p class="site-footer__tagline">Your Chess. Your Rules.</p>
+        <p class="site-footer__blurb">An offline-first Android chess platform powered by Stockfish 17.1. No accounts, no ads and no network permission.</p>
+        <a class="btn btn--primary btn--sm" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+        </a>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Explore features">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="../pages/features.html">All features</a></li>
+          <li><a href="../pages/ai.html">AI opponents</a></li>
+          <li><a href="../pages/puzzles.html">Puzzles &amp; training</a></li>
+          <li><a href="../pages/analysis.html">Game review &amp; analysis</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Get Nightfall">
+        <h2 class="site-footer__heading">Get Nightfall</h2>
+        <ul>
+          <li><a href="../pages/download.html">Download &amp; install</a></li>
+          <li><a href="../pages/download.html#verify">Verify the APK</a></li>
+          <li><a href="../pages/updates.html">Release notes &amp; roadmap</a></li>
+          <li><a href="../pages/faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Project">
+        <h2 class="site-footer__heading">Project</h2>
+        <ul>
+          <li><a href="../pages/about.html">About &amp; credits</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
+          <li><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">License: GPL-3.0</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__notice">
+      <span><strong>Developer:</strong> Nightfall Chess Contributors.</span>
+      <span><strong>Contact:</strong> GitHub Issues is the only listed channel. No public email address or chat server is published yet, so treat direct contact as a placeholder until one is announced.</span>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Nightfall Chess Contributors. Free software under the GNU GPL-3.0. Stockfish 17.1 is bundled under GPL-3.0; puzzle and opening data are CC0.</p>
+      <p>Static site, no trackers. <a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+  <div class="mobile-menu__backdrop" id="mobile-menu-backdrop" hidden></div>
+<div class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
+  <nav aria-label="Mobile primary navigation">
+    <a class="mobile-menu__link" href="../index.html">
+      Home
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Explore features</p>
+    <a class="mobile-menu__link is-active" href="../pages/features.html">
+      All features
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link is-active" href="../pages/ai.html" aria-current="page">
+      AI opponents
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/puzzles.html">
+      Puzzles &amp; training
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/analysis.html">
+      Game review &amp; analysis
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Product</p>
+    <a class="mobile-menu__link" href="../pages/download.html">
+      Download &amp; install
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/updates.html">
+      Updates
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/faq.html">
+      FAQ
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Project</p>
+    <a class="mobile-menu__link" href="../pages/about.html">
+      About &amp; credits
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">
+      GitHub repository
+      <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+    </a>
+  </nav>
+
+  <div class="mobile-menu__actions">
+    <a class="btn btn--primary btn--block" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk" data-apk-link>
+      <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+      <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+    </a>
+    <a class="btn btn--outline btn--block" href="../pages/download.html#install">Installation guide</a>
+  </div>
+  <p class="mobile-menu__meta">Release <span data-gh-tag>1.3.0</span> &middot; <span data-gh-min-android>Android 8.0+</span> &middot; <span data-gh-abi>arm64-v8a</span> &middot; No account needed.</p>
+</div>
+
+  
+
+  <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script defer src="../js/navigation.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/cache-manager.js"></script>
+  <script defer src="../js/github-api.js"></script>
+  <script defer src="../js/release-manager.js"></script>
+  <script defer src="../js/feature-manager.js"></script>
+  <script defer src="../js/download.js"></script>
+  <script defer src="../js/site-renderer.js"></script>
+  
+</body>
+</html>

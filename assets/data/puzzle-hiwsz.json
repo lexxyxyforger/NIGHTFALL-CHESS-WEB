@@ -1,0 +1,28 @@
+{
+  "id": "Hiwsz",
+  "rating": 1051,
+  "themes": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "short"
+  ],
+  "source": "Lichess puzzle database (CC0 1.0), bundled in NIGHTFALL CHESS as app/src/main/assets/puzzles.dat",
+  "fen": "1k1r1b1r/1ppb1ppp/3p4/1q6/Q7/4B3/PPP2PPP/R3R1K1 w - - 0 20",
+  "solution": [
+    {
+      "san": "20.Qa7+",
+      "uci": "a4a7"
+    },
+    {
+      "san": "Kc8",
+      "uci": "b8c8"
+    },
+    {
+      "san": "21.Qa8#",
+      "uci": "a7a8"
+    }
+  ],
+  "note": "White to move and mate in 2. Solution verified move by move from the bundled puzzle database line."
+}

@@ -1,0 +1,452 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">AI Opponents</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">AI opponents</p>
+        <h1>113 opponents. Every one lives on your device.</h1>
+        <p class="page-hero__lead">Nightfall Chess ships a full ladder of offline rivals: 31 original personalities from Wisp at 350 to Stockfish 17.1 at 3200, 10 Pro style specialists and 72 opponents across three original anime packs. Each has its own rating, playing style and table talk.</p>
+        <div class="page-hero__meta">
+          <span class="pill pill--green">Stockfish 17.1 bundled</span>
+          <span class="pill">350 to 3200 Elo</span>
+          <span class="pill">No internet needed</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Download APK &middot; 70.4 MB
+          </a>
+          <a class="btn btn--outline btn--lg" href="#roster">Browse the roster</a>
+        </div>
+      </div>
+      <figure class="page-hero__art">
+        <img src="{{root}}assets/images/nf_crest_ultimate.webp" alt="Official Nightfall Chess Ultimate Edition Crest artwork in violet and gold." width="512" height="512" fetchpriority="high" decoding="async">
+        <figcaption>Official bundled artwork: Ultimate Edition Crest (512 &times; 512 WebP).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== COUNTS ============================== -->
+<section class="section section--tight theme-dark section--bordered" aria-label="AI roster at a glance">
+  <div class="container">
+    <div class="fact-grid">
+      <div class="fact"><span class="fact__value">113</span><span class="fact__label">Built-in bots</span></div>
+      <div class="fact"><span class="fact__value">31</span><span class="fact__label">Originals, incl. Stockfish</span></div>
+      <div class="fact"><span class="fact__value">10</span><span class="fact__label">Pro style specialists</span></div>
+      <div class="fact"><span class="fact__value">72</span><span class="fact__label">Anime pack opponents</span></div>
+      <div class="fact"><span class="fact__value">350&ndash;3200</span><span class="fact__label">Rating ladder</span></div>
+      <div class="fact"><span class="fact__value">3</span><span class="fact__label">Original anime packs</span></div>
+    </div>
+    <p class="muted mt-2">Counted from <code>BotCatalog.kt</code> and <code>AnimeBotPack.kt</code> at release tag 1.3.0. Shadow Mirror, the custom Elo dial and locally imported bots sit on top of the built-in roster.</p>
+  </div>
+</section>
+
+<!-- ============================== LADDER ============================== -->
+<section class="section theme-light" id="ladder" aria-labelledby="ladder-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">The climb</p>
+        <h2 class="section__title" id="ladder-title">From your first game to the unrestricted engine.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">The rating ladder is not a difficulty slider on one bot. Each opponent is a separate character with its own name, title, style and preferred openings. Here is a short arc through the 113.</p>
+      </div>
+    </header>
+
+    <div class="split split--top split--wide-left">
+      <div class="ladder" data-reveal aria-label="Sample ladder of eight opponents out of 113">
+        <div class="ladder__head">
+          <strong>Sample ladder</strong>
+          <span>8 of 113 opponents</span>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">350</span>
+          <div><div class="ladder__name">Wisp <small>Novice &middot; Nightfall Originals</small></div><p class="ladder__note">Just learning piece values and simple mates.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">850</span>
+          <div><div class="ladder__name">Vesper <small>Defender &middot; Nightfall Originals</small></div><p class="ladder__note">Solid fundamentals and stubborn defense.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">1250</span>
+          <div><div class="ladder__name">Quill <small>Scholar &middot; Nightfall Originals</small></div><p class="ladder__note">Harmonious pieces and quiet improvements.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2120</span>
+          <div><div class="ladder__name">Clara Trickster <small>Style Specialist &middot; Gambit &middot; Pro</small></div><p class="ladder__note">Sharp gambits, cheeky traps, and double-edged sidelines.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2350</span>
+          <div><div class="ladder__name">Nocturne <small>Tactical Assassin &middot; Nightfall Originals</small></div><p class="ladder__note">One loose piece is all it needs.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating">2650</span>
+          <div><div class="ladder__name">Sovereign <small>Grandmaster &middot; Nightfall Originals</small></div><p class="ladder__note">Grandmaster strength. Zero room for inaccuracy.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating ladder__rating--elite">2800</span>
+          <div><div class="ladder__name">Ragnar Cinder <small>Warlord of Embers &middot; Crimson Blades</small></div><p class="ladder__note">Endgame expert with precise technique in simplified positions.</p></div>
+        </div>
+        <div class="ladder__row">
+          <span class="ladder__rating ladder__rating--elite">3200</span>
+          <div><div class="ladder__name">Stockfish 17.1 <small>Unleashed &middot; Bundled engine</small></div><p class="ladder__note">Unrestricted Stockfish engine at maximum strength.</p></div>
+        </div>
+      </div>
+
+      <div class="stack" data-reveal>
+        <div class="callout">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <div>
+            <p><strong>A note on the count.</strong> The project README advertises 109 AI opponents and 27 Nightfall Originals, and names a couple of Pro rivals that no longer exist in the code. Counting the 1.3.0 source gives 31 originals including Stockfish 17.1, 10 Pro specialists and 72 anime-pack opponents: <strong>113 built-in bots</strong>. This site reports the counted figure.</p>
+          </div>
+        </div>
+        <div class="panel panel--tint">
+          <div class="panel__head">
+            <h3 class="panel__title">How ratings work offline</h3>
+          </div>
+          <ul class="dot-list">
+            <li>Each bot is calibrated to an Elo-style number between <strong>350 and 3200</strong>. It is a strength target, not a guarantee against every human.</li>
+            <li>Stronger opponents unlock as your peak local rating rises, or when you beat them directly.</li>
+            <li>Bots think at their own pace. A default response delay of about <strong>750 ms</strong> keeps games readable and scales with time control.</li>
+            <li>Table talk comes from a local dialogue engine with anti-repeat memory, and you can switch it off.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ROSTER ============================== -->
+<section class="section theme-dark" id="roster" aria-labelledby="roster-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Sample roster</p>
+        <h2 class="section__title" id="roster-title">Eighteen of the 113, with their real source data.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Names, ratings, titles and taglines below are taken from the 1.3.0 source. Use the filters to move between the originals, the Pro style specialists and the anime packs.</p>
+      </div>
+    </header>
+
+    <div class="filter-bar" role="group" aria-label="Filter sampled opponents" data-bot-filter>
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All <span class="filter-btn__count">18</span></button>
+      <button class="filter-btn" type="button" data-filter="originals" aria-pressed="false">Nightfall Originals <span class="filter-btn__count">6</span></button>
+      <button class="filter-btn" type="button" data-filter="pro" aria-pressed="false">Pro specialists <span class="filter-btn__count">6</span></button>
+      <button class="filter-btn" type="button" data-filter="anime" aria-pressed="false">Anime packs <span class="filter-btn__count">6</span></button>
+    </div>
+    <p class="muted mb-3" data-bot-status aria-live="polite">Showing 18 of 18 sampled opponents.</p>
+
+    <div class="grid grid--3 grid--stretch" data-bot-grid>
+      <!-- Nightfall Originals -->
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Wi</span>
+          <span class="bot-card__rating">350 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Wisp</h3>
+          <span class="bot-card__title">Novice</span>
+        </div>
+        <p class="bot-card__text">Just learning piece values and simple mates.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Italian Game</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Ve</span>
+          <span class="bot-card__rating">850 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Vesper</h3>
+          <span class="bot-card__title">Defender</span>
+        </div>
+        <p class="bot-card__text">Solid fundamentals and stubborn defense.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Caro-Kann</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Qu</span>
+          <span class="bot-card__rating">1250 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Quill</h3>
+          <span class="bot-card__title">Scholar</span>
+        </div>
+        <p class="bot-card__text">Harmonious pieces and quiet improvements.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Ruy Lopez</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">No</span>
+          <span class="bot-card__rating">2350 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Nocturne</h3>
+          <span class="bot-card__title">Tactical Assassin</span>
+        </div>
+        <p class="bot-card__text">One loose piece is all it needs.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Tactical</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">So</span>
+          <span class="bot-card__rating">2650 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Sovereign</h3>
+          <span class="bot-card__title">Grandmaster</span>
+        </div>
+        <p class="bot-card__text">Grandmaster strength. Zero room for inaccuracy.</p>
+        <span class="bot-card__pack">Nightfall Originals &middot; Grandmaster</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="originals">
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">Sf</span>
+          <span class="bot-card__rating">3200 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Stockfish 17.1</h3>
+          <span class="bot-card__title">Unleashed</span>
+        </div>
+        <p class="bot-card__text">Unrestricted Stockfish engine at maximum strength.</p>
+        <span class="bot-card__pack">Bundled engine &middot; no rating limit</span>
+      </article>
+
+      <!-- Pro style specialists -->
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">RB</span>
+          <span class="bot-card__rating">2450 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Renzo Blitz</h3>
+          <span class="bot-card__title">Style Specialist &middot; Speed</span>
+        </div>
+        <p class="bot-card__text">Instant intuition and relentless time-trouble tactics.</p>
+        <span class="bot-card__pack">Pro specialist &middot; speed</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">BF</span>
+          <span class="bot-card__rating">2680 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Bjorn Fjeld</h3>
+          <span class="bot-card__title">Style Specialist &middot; Positional</span>
+        </div>
+        <p class="bot-card__text">Clinical endgame squeeze from seemingly equal positions.</p>
+        <span class="bot-card__pack">Pro specialist &middot; positional</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">MS</span>
+          <span class="bot-card__rating">2520 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Miro Spark</h3>
+          <span class="bot-card__title">Style Specialist &middot; Sacrifice</span>
+        </div>
+        <p class="bot-card__text">Romantic king hunts and speculative piece sacrifices.</p>
+        <span class="bot-card__pack">Pro specialist &middot; sacrifice</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AV</span>
+          <span class="bot-card__rating">2560 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Alden Vane</h3>
+          <span class="bot-card__title">Style Specialist &middot; Prophylaxis</span>
+        </div>
+        <p class="bot-card__text">Suffocating prophylaxis that neutralizes counterplay.</p>
+        <span class="bot-card__pack">Pro specialist &middot; prophylaxis</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">GT</span>
+          <span class="bot-card__rating">2740 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Galen Tempest</h3>
+          <span class="bot-card__title">Style Specialist &middot; Dynamic</span>
+        </div>
+        <p class="bot-card__text">Explosive opening preparation and central domination.</p>
+        <span class="bot-card__pack">Pro specialist &middot; dynamic</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="pro" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">CT</span>
+          <span class="bot-card__rating">2120 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Clara Trickster</h3>
+          <span class="bot-card__title">Style Specialist &middot; Gambit</span>
+        </div>
+        <p class="bot-card__text">Sharp gambits, cheeky traps, and double-edged sidelines.</p>
+        <span class="bot-card__pack">Pro specialist &middot; gambit</span>
+      </article>
+
+      <!-- Anime packs -->
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AV</span>
+          <span class="bot-card__rating">2180 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Astra Vale</h3>
+          <span class="bot-card__title">Star Cartographer</span>
+        </div>
+        <p class="bot-card__text">Deep original thinker who balances structure and initiative.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Queen&rsquo;s Gambit</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">VN</span>
+          <span class="bot-card__rating">2600 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Vespera Nyx</h3>
+          <span class="bot-card__title">Void Navigator</span>
+        </div>
+        <p class="bot-card__text">Grandmaster-calibrated original rival with deep strategic understanding.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Nimzo-Indian</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">DA</span>
+          <span class="bot-card__rating">2730 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Dorian Atlas</h3>
+          <span class="bot-card__title">Celestial Warden</span>
+        </div>
+        <p class="bot-card__text">Elite original rival pushing Stockfish to its strongest calibration.</p>
+        <span class="bot-card__pack">Starlight Vanguard &middot; Grunfeld Defense</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">AR</span>
+          <span class="bot-card__rating">2210 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Akane Rook</h3>
+          <span class="bot-card__title">Crimson Blade</span>
+        </div>
+        <p class="bot-card__text">Sharp original tactician alert to forks, pins and loose pieces.</p>
+        <span class="bot-card__pack">Crimson Blades &middot; Sicilian Dragon</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">RC</span>
+          <span class="bot-card__rating">2800 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Ragnar Cinder</h3>
+          <span class="bot-card__title">Warlord of Embers</span>
+        </div>
+        <p class="bot-card__text">Endgame expert with precise technique in simplified positions.</p>
+        <span class="bot-card__pack">Crimson Blades &middot; Pirc Defense</span>
+      </article>
+
+      <article class="card bot-card" data-bot-group="anime" hidden>
+        <div class="bot-card__top">
+          <span class="bot-card__sigil" aria-hidden="true">MD</span>
+          <span class="bot-card__rating">2850 <small>Elo</small></span>
+        </div>
+        <div>
+          <h3 class="bot-card__name">Malachar Dusk</h3>
+          <span class="bot-card__title">Shadow Sovereign</span>
+        </div>
+        <p class="bot-card__text">Elite original rival pushing Stockfish to its strongest calibration.</p>
+        <span class="bot-card__pack">Mythic Echoes &middot; Grunfeld Defense</span>
+      </article>
+    </div>
+
+    <p class="muted mt-3">Every character in the anime packs is original work created for Nightfall Chess. None is affiliated with or derived from an existing anime, manga, game or franchise.</p>
+  </div>
+</section>
+
+<!-- ============================== BEYOND THE ROSTER ============================== -->
+<section class="section theme-light" id="beyond" aria-labelledby="beyond-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Beyond the 113</p>
+        <h2 class="section__title" id="beyond-title">More ways to tune an opponent.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">The roster is only the starting point. On-device tools let you dial in a strength target, mirror your own rating or bring your own bot definitions.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--3 grid--stretch">
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-user"></use></svg></span>
+        <h3 class="card__title">Shadow Mirror</h3>
+        <p class="card__text">A dedicated rival that copies your own local rating and calibrates its strength to match. It is always available and never needs unlocking.</p>
+        <p class="card__meta">Matches your rating dynamically</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+        <h3 class="card__title">Custom Elo dial</h3>
+        <p class="card__text">Pick any target from <strong>300 to 3200</strong> and the app calibrates a custom engine opponent around that number. It is an intended strength band, not a guaranteed human rating.</p>
+        <p class="card__meta">300 &ndash; 3200 in one control</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Local bot import</h3>
+        <p class="card__text">Load your own opponents from a local JSON file. Imported bots join the same roster and play using the app&rsquo;s offline engine. No server, no marketplace.</p>
+        <p class="card__meta">JSON import &middot; stays on device</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-bot"></use></svg></span>
+        <h3 class="card__title">Personality &amp; table talk</h3>
+        <p class="card__text">Each original has a personality and a voice. The dialogue engine remembers recent lines so bots do not repeat themselves and can be switched off for silent games.</p>
+        <p class="card__meta">Anti-repeat memory &middot; opt-out</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+        <h3 class="card__title">Human-paced timing</h3>
+        <p class="card__text">Bots do not answer instantly. Response timing is separated from the engine search, scales with the time control and leaves the bot&rsquo;s own clock running during its pause.</p>
+        <p class="card__meta">Default delay about 750 ms</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <h3 class="card__title">The same engine in review</h3>
+        <p class="card__text">The bundled Stockfish 17.1 engine is not only an opponent. It also powers post-game review, Multi-PV analysis and the optional live coach while you play.</p>
+        <p class="card__meta">Review &middot; Multi-PV &middot; Live coach</p>
+        <a class="card__link" href="{{root}}pages/analysis.html">See game review <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+{{cta}}

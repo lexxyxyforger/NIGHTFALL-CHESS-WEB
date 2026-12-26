@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "repo": {
+    "owner": "lexxyxyforger",
+    "name": "NIGHTFALL-CHESS",
+    "fullName": "lexxyxyforger/NIGHTFALL-CHESS",
+    "url": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS",
+    "releasesUrl": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases",
+    "defaultBranch": "main",
+    "description": "An offline-first Android chess platform powered by Stockfish.",
+    "license": "GPL-3.0"
+  },
+  "stats": {
+    "aiOpponents": 109,
+    "sourceOpponents": 113,
+    "puzzles": 46345,
+    "variants": 9,
+    "leagueTiers": 20,
+    "openings": 7981,
+    "analyticsCharts": 12
+  },
+  "requirements": {
+    "minAndroid": "Android 8.0+ (API 26)",
+    "targetSdk": 35,
+    "abi": "arm64-v8a",
+    "permissions": "Zero INTERNET permission (DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION only)",
+    "engine": "Stockfish 17.1 (libstockfish.so)"
+  },
+  "about": {
+    "summary": "NIGHTFALL CHESS is an independent, offline-first Android chess platform derived conceptually and under GPL-3.0 open-source compliance from SonderChess.",
+    "pillars": [
+      {
+        "title": "Zero Network Permissions",
+        "text": "Declares only com.nightfall.chess.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION in AndroidManifest.xml (INTERNET is absent)."
+      },
+      {
+        "title": "Zero Accounts or Paywalls",
+        "text": "No external logins, no Chess.com API dependency, no cloud backend, no ads, and no locked tiers."
+      },
+      {
+        "title": "Persistent Local Data",
+        "text": "All profiles, ELO histories, saved PGNs, puzzle attempts, achievements, coins, and customization presets live locally in Room SQLite v4 and Preferences DataStore."
+      }
+    ]
+  },
+  "featureGroups": [
+    {
+      "id": "gameplay-variants",
+      "title": "Chess Gameplay, Variants & Board UX",
+      "status": "Implemented",
+      "items": [
+        {
+          "name": "Standard Chess Rules",
+          "status": "Implemented",
+          "details": "Legal move validation, castling, en passant, promotion (auto-queen option), threefold/Zobrist repetition, 50-move rule, insufficient material, resignation, and rematch."
+        },
+        {
+          "name": "9 Playable Chess Variants",
+          "status": "Implemented",
+          "details": "Standard, Chess960, King of the Hill, Three-Check, Atomic Chess, Giveaway (Antichess), Crazyhouse (capture pockets & X@sq drops), Horde, and Blindfold Practice."
+        },
+        {
+          "name": "4 Material Odds Presets",
+          "status": "Implemented",
+          "details": "Pawn, Knight, Rook, and Queen odds plus Custom FEN position setup."
+        },
+        {
+          "name": "Time Controls & Chess Clocks",
+          "status": "Implemented",
+          "details": "Bullet (1+0, 1+1, 2+1), Blitz (3+0, 3+2, 5+0, 5+3), Rapid (10+0, 10+5, 15+10), Classical (30+0, 30+20), custom base/increment/delay, and Pass & Play."
+        },
+        {
+          "name": "Tactile Board UX",
+          "status": "Implemented",
+          "details": "Immediate legal moves, drag-and-drop or tap-to-move, configurable 190ms piece animation, last-move and check highlights, PGN viewer, and auto-replay."
+        }
+      ]
+    },
+    {
+      "id": "engine-ai",
+      "title": "Chess Engine & AI Bot Opponents",
+      "status": "Implemented",
+      "items": [
+        {
+          "name": "Bundled Stockfish 17.1 UCI Engine",
+          "status": "Implemented",
+          "details": "Pre-packaged native arm64-v8a binary (libstockfish.so), non-blocking coroutine UCI communication, Multi-PV analysis, and configurable threads/hash/depth."
+        },
+        {
+          "name": "109 Built-In AI Opponents",
+          "status": "Implemented",
+          "details": "Nightfall Originals, 10 Pro-Style Archetypes, 72 Original Anime Pack Opponents, plus Shadow Mirror, Custom Elo dial (300-3200), and Local JSON bot import."
+        },
+        {
+          "name": "Natural Move Cadence & Dialogue",
+          "status": "Implemented",
+          "details": "Configurable botDelayMs (default 750ms) decoupled from engine search, plus event-driven BotDialogueEngine with anti-repeat memory and opt-out toggle."
+        },
+        {
+          "name": "Live Play Coach & Eval Bar",
+          "status": "Implemented",
+          "details": "Optional real-time move hints, blunder alerts, threat arrows, and animated vertical evaluation bar."
+        }
+      ]
+    },
+    {
+      "id": "ranked-events",
+      "title": "Ranked Progression, Matchmaking, Challenges & Seasonal Events",
+      "status": "Implemented",
+      "items": [
+        {
+          "name": "20-Tier Competitive League Ladder",
+          "status": "Implemented",
+          "details": "Sequential divisions from Bronze III (0 Elo) through Grandmaster (2600 Elo) to Legendary (2800 Elo) with XP and Coin milestone rewards."
+        },
+        {
+          "name": "Real Elo Rating Engine",
+          "status": "Implemented",
+          "details": "Expected-score formula per time category (Bullet, Blitz, Rapid, Classical, Puzzle, Training, Variant) with K=40/24/16 scaling and anti-repeat damping."
+        },
+        {
+          "name": "Offline Matchmaking & 24h Rotation",
+          "status": "Implemented",
+          "details": "Animated full-screen search scanning a deterministic 6-opponent daily pool calibrated around player Elo with local-midnight reset."
+        },
+        {
+          "name": "Separate Offline Leaderboard",
+          "status": "Implemented",
+          "details": "Compares on-device profiles and local/rotated AI challengers across Global Offline, Rapid, Blitz, Bullet, Classical, Win Rate, Player Level, and Most Wins."
+        }
+      ]
+    },
+    {
+      "id": "review-puzzles-training",
+      "title": "Game Review, Puzzles, Training & 12-Chart Analytics",
+      "status": "Implemented",
+      "items": [
+        {
+          "name": "Automatic Stockfish Game Review",
+          "status": "Implemented",
+          "details": "Accuracy score calculation, 11 move classifications, evaluation graph, critical moments, and plain-language explanations."
+        },
+        {
+          "name": "46,345 Offline Tactics Puzzles",
+          "status": "Implemented",
+          "details": "Gzipped Lichess CC0 dataset with Rated Elo, Daily Puzzle, Rush, Survival, Streak, Puzzle Battle vs Bot, Marathon, 15 themes, Missed Puzzle review, and Custom creator."
+        },
+        {
+          "name": "Learn, Openings & Training Studios",
+          "status": "Implemented",
+          "details": "10 structured lessons, 7,981 CC0 ECO opening lines, Personal Opening Move Tree, Opening Trap Trainer, 11 Endgame Drills, and Master Games Guess the Move."
+        },
+        {
+          "name": "12 Interactive Analytics Charts & 6-Format Tournaments",
+          "status": "Implemented",
+          "details": "StatsAnalytics across 7d/30d/90d/1y/All Time/Custom ranges with clipboard export, plus Swiss, Round-Robin, Knockout, Arena, Bot Championship, and Custom AI Lineup."
+        }
+      ]
+    },
+    {
+      "id": "profiles-customization",
+      "title": "Player Profile, PGN History & Customization",
+      "status": "Implemented",
+      "items": [
+        {
+          "name": "Clean 5-Section Profile",
+          "status": "Implemented",
+          "details": "Player Header, Competitive Status, Statistics, 21 Achievements, and multi-profile local switching."
+        },
+        {
+          "name": "110 Banners & 122 Avatars + Custom Art",
+          "status": "Implemented",
+          "details": "110 procedural Canvas banners, 122 procedural portraits, local photo picker, frames, badges, and animated emoji reactions."
+        },
+        {
+          "name": "Boards, Themes & Accessibility",
+          "status": "Implemented",
+          "details": "27 board presets, 7 piece sets + 6 anime overlays, 5 synthesized OGG sound packs, High Contrast, Colorblind Board, Large Text, and Reduced Motion."
+        },
+        {
+          "name": "PGN Import/Export & Backup",
+          "status": "Implemented",
+          "details": "Android SEND/VIEW PGN intents, searchable archive, multi-game PGN import/export, FEN editor, and versioned JSON backup/restore."
+        }
+      ]
+    }
+  ],
+  "techStack": [
+    { "layer": "Language", "technology": "Kotlin", "details": "2.2.10 (kotlin-compose + KSP 2.2.10-2.0.2)" },
+    { "layer": "Android SDK & Build", "technology": "Android Gradle Plugin / Gradle", "details": "AGP 9.0.1, Gradle 9.1.0, compileSdk 35, minSdk 26, targetSdk 35, Java 17" },
+    { "layer": "UI Toolkit", "technology": "Jetpack Compose + Material 3", "details": "Compose BOM 2025.02.00, custom Canvas board & artwork" },
+    { "layer": "Navigation", "technology": "Navigation Compose", "details": "2.8.9 (NightfallNav.kt)" },
+    { "layer": "Architecture & Async", "technology": "MVVM + StateFlow + Coroutines", "details": "NightfallViewModel, AppContainer DI, kotlinx-coroutines-android 1.9.0" },
+    { "layer": "Local Database", "technology": "Room SQLite", "details": "2.7.1 (NightfallDatabase schema v4)" },
+    { "layer": "Preferences", "technology": "Preferences DataStore", "details": "1.1.3 (SettingsDataStore)" },
+    { "layer": "Chess Engine", "technology": "Stockfish (Native Binary)", "details": "Stockfish 17.1 for arm64-v8a (libstockfish.so)" },
+    { "layer": "Testing", "technology": "JUnit 4", "details": "4.13.2 (9 JVM test suites, 48 unit tests)" }
+  ],
+  "roadmap": {
+    "inProgress": [
+      "Capturing and committing real unlocked device screenshots under docs/screenshots/.",
+      "Adding standard Gradle Wrapper (gradlew, gradle-wrapper.jar) scripts to the repository root."
+    ],
+    "planned": [
+      "Expanded connectedDebugAndroidTest Compose UI instrumentation suite.",
+      "Optional x86_64 and armeabi-v7a Stockfish 17.1 native binaries for emulators and 32-bit devices."
+    ],
+    "outOfScope": [
+      "Online human multiplayer, matchmaking queues, cloud accounts, cloud sync, global online leaderboards, ads, and paywalls."
+    ]
+  },
+  "limitations": [
+    {
+      "title": "arm64-v8a ABI Only",
+      "details": "Only libstockfish.so (arm64-v8a) is bundled. Running on x86_64 emulators or 32-bit armeabi-v7a phones requires additional native binaries."
+    },
+    {
+      "title": "No Committed Gradle Wrapper",
+      "details": "Building from source requires local Gradle 9.1.0 and JDK 17 until gradlew is committed."
+    },
+    {
+      "title": "No Instrumented UI Tests Yet",
+      "details": "Automated coverage consists of 48 JVM unit tests plus manual ADB cold-launch verification."
+    },
+    {
+      "title": "Local Ratings & Leaderboards Only",
+      "details": "All matchmaking, Elo pools, coins, Ranked League tiers, and events operate strictly on-device."
+    }
+  ]
+}

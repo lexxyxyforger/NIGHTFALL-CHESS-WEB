@@ -1,0 +1,158 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><a href="{{root}}pages/features.html">Features</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Game Review &amp; Analysis</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Game review &amp; analysis</p>
+        <h1>Stockfish 17.1 reviews every game on your phone.</h1>
+        <p class="page-hero__lead">After any match or imported PGN, Nightfall Chess runs the bundled native <code class="inline">libstockfish.so</code> engine locally: scoring accuracy, tagging every move across 11 classifications, flagging critical moments and explaining engine lines in plain language.</p>
+        <div class="page-hero__meta">
+          <span class="pill pill--green">Stockfish 17.1 arm64-v8a</span>
+          <span class="pill">11 move labels</span>
+          <span class="pill">Multi-PV lines</span>
+          <span class="pill">100% offline</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Download APK &middot; 70.4 MB
+          </a>
+          <a class="btn btn--outline btn--lg" href="#eval-sample">Inspect sample graph</a>
+        </div>
+      </div>
+      <figure class="page-hero__art">
+        <img src="{{root}}assets/images/nf_emblem_badge.webp" alt="Official Nightfall Chess Geometric Knight Emblem artwork in violet and gold." width="512" height="512" fetchpriority="high" decoding="async">
+        <figcaption>Official bundled artwork: Geometric Knight Emblem (512 &times; 512 WebP).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== AT A GLANCE ============================== -->
+<section class="section section--tight theme-dark section--bordered" aria-label="Analysis engine at a glance">
+  <div class="container">
+    <div class="fact-grid">
+      <div class="fact"><span class="fact__value">17.1</span><span class="fact__label">Stockfish engine bundled</span></div>
+      <div class="fact"><span class="fact__value">11</span><span class="fact__label">Move classifications</span></div>
+      <div class="fact"><span class="fact__value">Multi-PV</span><span class="fact__label">Candidate engine lines</span></div>
+      <div class="fact"><span class="fact__value">0</span><span class="fact__label">Cloud analysis requests</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== EVAL CHART & LABELS ============================== -->
+<section class="section theme-light" id="eval-sample" aria-labelledby="eval-sample-title">
+  <div class="container split split--top">
+    <div class="eval-card" data-reveal>
+      <div class="eval-card__head">
+        <div>
+          <h2 class="eval-card__title" id="eval-sample-title">Evaluation trace from a 58-move test game</h2>
+          <p class="eval-card__sub">First-line Stockfish scores, White&rsquo;s perspective (hover or use Left/Right arrows)</p>
+        </div>
+        <span class="pill pill--violet">JVM test fixture</span>
+      </div>
+      <div class="eval-card__legend" aria-hidden="true">
+        <span><i class="eval-legend-dot"></i> First-line evaluation</span>
+        <span><i class="eval-legend-dot eval-legend-dot--violet"></i> Active position</span>
+      </div>
+      <div class="eval-chart" data-eval-chart>
+        <p>Chart requires JavaScript. The evaluation stays positive for most of the 58-move test game, enters a mapped mate band at ply 66 and ends with a terminal marker at ply 115.</p>
+      </div>
+      <span class="sr-only" aria-live="polite" data-eval-live></span>
+      <p class="eval-card__foot">
+        <span>116 positions &middot; <code class="inline">player-vs-bot.evals.json</code></span>
+        <span>Mate scores use a bounded plotting scale</span>
+      </p>
+    </div>
+
+    <div id="labels" data-reveal>
+      <p class="eyebrow">Move classifications</p>
+      <h2>Eleven labels defined in <code class="inline">Review.kt</code>.</h2>
+      <p class="lead">Every half-move in a reviewed game receives one of 11 classifications based on centipawn loss, tactical sacrifice checks and missed winning continuations.</p>
+
+      <div class="review-legend mt-3" aria-label="All 11 move classifications">
+        <span class="review-chip" style="--badge:#22D3EE"><span class="review-chip__sym">!!</span>Brilliant</span>
+        <span class="review-chip" style="--badge:#38BDF8"><span class="review-chip__sym">!</span>Great</span>
+        <span class="review-chip" style="--badge:#A855F7"><span class="review-chip__sym">!?</span>Tricky</span>
+        <span class="review-chip" style="--badge:#8B5CF6"><span class="review-chip__sym">&#9733;</span>Best</span>
+        <span class="review-chip" style="--badge:#10B981"><span class="review-chip__sym">&#10003;&#10003;</span>Excellent</span>
+        <span class="review-chip" style="--badge:#34D399"><span class="review-chip__sym">&#10003;</span>Good</span>
+        <span class="review-chip" style="--badge:#C084FC"><span class="review-chip__sym">B</span>Book</span>
+        <span class="review-chip" style="--badge:#FACC15"><span class="review-chip__sym">?!</span>Inaccuracy</span>
+        <span class="review-chip" style="--badge:#FB923C"><span class="review-chip__sym">?</span>Mistake</span>
+        <span class="review-chip" style="--badge:#F472B6"><span class="review-chip__sym">&#10005;</span>Miss</span>
+        <span class="review-chip" style="--badge:#EF4444"><span class="review-chip__sym">??</span>Blunder</span>
+      </div>
+
+      <ul class="check-list mt-3">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Accuracy percentage:</strong> overall accuracy scores computed per side alongside classification counts.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Saved locally:</strong> evaluation traces serialize via <code class="inline">EvalSerializer</code> so revisited games open without re-running Stockfish.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Real fixture data:</strong> the interactive chart on the left is plotted directly from <code class="inline">assets/data/eval-trace.json</code>, extracted from the Android project&rsquo;s JVM test suite.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ANALYSIS MODULES ============================== -->
+<section class="section theme-dark" id="modules" aria-labelledby="modules-title">
+  <div class="container">
+    <header class="section__header" data-reveal>
+      <div>
+        <p class="eyebrow">Inside the review suite</p>
+        <h2 class="section__title" id="modules-title">From live-board hints to deep Multi-PV study.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Analysis tools work across freshly finished games, archived history entries, imported PGNs and custom FEN setups.</p>
+        <a class="text-link" href="{{root}}pages/features.html#history">PGN &amp; FEN tools <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"></use></svg></span>
+        <h3 class="card__title">Critical moment navigation</h3>
+        <p class="card__text">Jump straight to the moves that decided the game. <code class="inline">nextKeyMove()</code> steps through major evaluation swings, missed mates and blunders without clicking through quiet opening moves.</p>
+        <p class="card__meta">Review.kt &middot; Key turning points</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Plain-language explanations</h3>
+        <p class="card__text"><code class="inline">Explain.kt</code> pairs engine scores with readable explanations: hanging pieces, undefended back ranks, missed tactical forks or stronger positional alternatives.</p>
+        <p class="card__meta">Explain.kt &middot; Tactical &amp; positional cues</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <h3 class="card__title">Multi-PV engine explorer</h3>
+        <p class="card__text">Open any position in the analysis board to inspect multiple ranked candidate lines side by side, flip the board, test sidelines and inspect centipawn or mate evaluations in real time.</p>
+        <p class="card__meta">AnalysisScreens.kt &middot; Local UCI Stockfish 17.1</p>
+      </article>
+
+      <article class="card feature-card">
+        <span class="card__icon card__icon--amber" aria-hidden="true"><svg class="icon"><use href="#i-eye"></use></svg></span>
+        <h3 class="card__title">Live Play Coach &amp; eval bar</h3>
+        <p class="card__text">When practicing, turn on optional live coaching for move hints, blunder alerts, threat arrows and an animated vertical evaluation bar. Toggle any aid off for strict match play.</p>
+        <p class="card__meta">Hints &middot; Blunder alerts &middot; Threat arrows</p>
+      </article>
+    </div>
+
+    <div class="callout mt-4">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>No cloud queue or token limits:</strong> because <code class="inline">libstockfish.so</code> runs natively on your phone&rsquo;s arm64-v8a CPU, post-match reviews and Multi-PV lines never wait in a server queue or lock behind a paid tier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{cta}}

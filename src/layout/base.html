@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="{{robots}}">
+  {{canonical_tag}}
+  <meta name="theme-color" content="#262522">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:site_name" content="Nightfall Chess">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{og_description}}">
+  <meta property="og:url" content="{{og_url}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{og_title}}">
+  <meta name="twitter:description" content="{{og_description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <meta name="twitter:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Icons and manifest -->
+  <link rel="icon" href="{{root}}favicon.ico" sizes="any">
+  <link rel="icon" href="{{root}}assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{{root}}assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="{{root}}assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="{{root}}assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="{{root}}site.webmanifest">
+
+  <!-- Styles: fonts are self-hosted subset WOFF2 files -->
+  <link rel="preload" href="{{root}}assets/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{root}}assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{root}}css/global.css">
+  <link rel="stylesheet" href="{{root}}css/components.css">
+  <link rel="stylesheet" href="{{root}}css/home.css">
+  <link rel="stylesheet" href="{{root}}css/responsive.css">
+
+  <!-- Flag JS early so reveal animations do not flash, while no-JS keeps full visibility -->
+  <script>document.documentElement.classList.add('js');</script>
+  {{jsonld}}
+</head>
+<body class="{{body_class}}" data-root="{{root}}">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  {{icons}}
+  {{header}}
+
+  <main id="main-content" tabindex="-1">
+{{content}}
+  </main>
+
+  {{footer}}
+  {{mobile_menu}}
+  {{lightbox}}
+
+  <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script defer src="{{root}}js/navigation.js"></script>
+  <script defer src="{{root}}js/main.js"></script>
+  <script defer src="{{root}}js/animations.js"></script>
+  <script defer src="{{root}}js/cache-manager.js"></script>
+  <script defer src="{{root}}js/github-api.js"></script>
+  <script defer src="{{root}}js/release-manager.js"></script>
+  <script defer src="{{root}}js/feature-manager.js"></script>
+  <script defer src="{{root}}js/download.js"></script>
+  <script defer src="{{root}}js/site-renderer.js"></script>
+  {{extra_scripts}}
+</body>
+</html>

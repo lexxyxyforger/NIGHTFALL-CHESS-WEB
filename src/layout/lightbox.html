@@ -1,0 +1,23 @@
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox__inner">
+    <div class="lightbox__bar">
+      <span class="lightbox__counter" data-lb-counter>1 / 10</span>
+      <div class="lightbox__nav">
+        <button class="icon-btn" type="button" data-lb-prev aria-label="Previous gallery item">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+        </button>
+        <button class="icon-btn" type="button" data-lb-next aria-label="Next gallery item">
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+        </button>
+        <button class="icon-btn" type="button" data-lb-close aria-label="Close gallery">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox__stage" data-lb-stage></div>
+    <div class="lightbox__caption">
+      <h2 class="lightbox__title" id="lightbox-title" data-lb-title></h2>
+      <p class="lightbox__desc" data-lb-desc></p>
+    </div>
+  </div>
+</dialog>

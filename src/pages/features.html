@@ -1,0 +1,388 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Features</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">All features</p>
+        <h1>Every feature runs on your device.</h1>
+        <p class="page-hero__lead">Nightfall Chess packs a full chess platform into a 70.4 MB APK: nine variants, a local Stockfish 17.1 engine, 46,345 puzzles, a ranked ladder and a deep training room. None of it needs an account or a connection.</p>
+        <div class="page-hero__meta">
+          <span class="pill pill--green">100% offline</span>
+          <span class="pill">No accounts</span>
+          <span class="pill">No ads or paywalls</span>
+          <span class="pill">GPL-3.0</span>
+        </div>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 70.4 MB</span>
+          </a>
+          <a class="btn btn--outline btn--lg" href="#play">Jump to gameplay</a>
+        </div>
+        <div class="gh-sync" data-gh-sync-bar aria-live="polite">
+          <span class="gh-sync__status-wrap">
+            <span class="gh-sync__dot" data-gh-sync-dot aria-hidden="true"></span>
+            <span data-gh-sync-status>Syncing documented features from GitHub…</span>
+          </span>
+          <span class="gh-sync__time" data-gh-sync-time></span>
+          <button class="gh-sync__btn" type="button" data-gh-refresh aria-label="Refresh features from GitHub README">
+            <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>
+            Refresh
+          </button>
+        </div>
+      </div>
+      <figure class="page-hero__art">
+        <img src="{{root}}assets/images/nf_emblem_badge.webp" alt="Official Nightfall Chess Geometric Knight Emblem artwork in violet and gold." width="512" height="512" fetchpriority="high" decoding="async">
+        <figcaption>Official bundled artwork: Geometric Knight Emblem (512 &times; 512 WebP).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== AT A GLANCE ============================== -->
+<section class="section section--tight theme-dark section--bordered" aria-label="Nightfall Chess feature counts">
+  <div class="container">
+    <div class="fact-grid">
+      <div class="fact"><span class="fact__value" data-gh-stat="sourceOpponents">113</span><span class="fact__label">AI opponents</span></div>
+      <div class="fact"><span class="fact__value" data-gh-stat="puzzles">46,345</span><span class="fact__label">Offline puzzles</span></div>
+      <div class="fact"><span class="fact__value" data-gh-stat="variants">9</span><span class="fact__label">Chess variants</span></div>
+      <div class="fact"><span class="fact__value" data-gh-stat="openings">7,981</span><span class="fact__label">ECO opening lines</span></div>
+      <div class="fact"><span class="fact__value" data-gh-stat="leagueTiers">20</span><span class="fact__label">League tiers</span></div>
+      <div class="fact"><span class="fact__value" data-gh-stat="analyticsCharts">12</span><span class="fact__label">Analytics charts</span></div>
+    </div>
+    <p class="muted mt-2">Counts verified in the Android source tree on 26 Dec 2026. Every item above works without a network connection.</p>
+  </div>
+</section>
+
+<!-- ============================== PLAY ============================== -->
+<section class="section theme-light" id="play" aria-labelledby="play-title">
+  <div class="container">
+    <header class="section__header">
+      <div>
+        <p class="eyebrow">Play</p>
+        <h2 class="section__title" id="play-title">Real chess rules, nine ways to bend them.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Standard chess is fully policed: legal move validation, castling, en passant, promotion, threefold repetition, the fifty-move rule and insufficient material. Variants, material odds and a live coach sit alongside it.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card" id="time-controls">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+        <h3 class="card__title">Time controls that fit the session</h3>
+        <p class="card__text">Choose a preset or build your own clock. Resignation, rematch and Pass &amp; Play on one device are included.</p>
+        <ul class="dot-list card__text">
+          <li><strong>Bullet:</strong> 1+0, 1+1, 2+1</li>
+          <li><strong>Blitz:</strong> 3+0, 3+2, 5+0, 5+3</li>
+          <li><strong>Rapid:</strong> 10+0, 10+5, 15+10</li>
+          <li><strong>Classical:</strong> 30+0, 30+20</li>
+          <li><strong>Custom:</strong> base time, increment and delay</li>
+        </ul>
+      </article>
+
+      <article class="card" id="variants">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-grid"></use></svg></span>
+        <h3 class="card__title">9 playable variants</h3>
+        <p class="card__text">Each variant has its own rules in the engine; none is a cosmetic relabel.</p>
+        <ul class="dot-list card__text">
+          <li><strong>Standard</strong></li>
+          <li><strong>Chess960</strong> with full non-standard rook castling</li>
+          <li><strong>King of the Hill</strong> and <strong>Three-Check</strong></li>
+          <li><strong>Atomic Chess</strong> and <strong>Giveaway (Antichess)</strong></li>
+          <li><strong>Crazyhouse</strong> with live capture pockets, pawn drop rules, promoted-piece reversion and <code class="inline">X@sq</code> notation</li>
+          <li><strong>Horde:</strong> 36 pawns and a kingless White army with extinction rules</li>
+          <li><strong>Blindfold Practice:</strong> pieces are hidden until you spend a 2-second peek</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+        <h3 class="card__title">Material odds and custom positions</h3>
+        <p class="card__text">Give yourself a head start or spot your opponent one. Pawn, Knight, Rook and Queen odds are one tap away, and the FEN editor launches any legal position you want to practice or share.</p>
+        <p class="card__meta">Pawn &middot; Knight &middot; Rook &middot; Queen &middot; Custom FEN</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+        <h3 class="card__title">A board that stays out of the way</h3>
+        <p class="card__text">Drag or tap to move. Legal moves run immediately, with no confirmation prompt by default. Piece animation lasts 190 ms and can be configured, and last-move and check highlights make the position easy to read.</p>
+        <p class="card__meta">Auto-queen option &middot; Post-match PGN viewer &middot; Auto-replay</p>
+      </article>
+
+      <article class="card" id="coach">
+        <span class="card__icon card__icon--amber" aria-hidden="true"><svg class="icon"><use href="#i-eye"></use></svg></span>
+        <h3 class="card__title">A coach on the side of the board</h3>
+        <p class="card__text">While you play, optional live coaching can show move hints, blunder alerts and threat arrows, backed by an animated vertical evaluation bar. Every aid can be switched off when you want a clean game.</p>
+        <p class="card__meta">Hints &middot; Blunder alerts &middot; Threat arrows &middot; Eval bar</p>
+      </article>
+
+      <article class="card" id="offline">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-wifi-off"></use></svg></span>
+        <h3 class="card__title">Offline by design, not by accident</h3>
+        <p class="card__text">The manifest declares only the internal <code class="inline">com.nightfall.chess.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>. There is no <code class="inline">INTERNET</code> permission, no telemetry SDK, no ad library and no login.</p>
+        <p class="card__text">Profiles, Elo histories, saved PGNs, puzzle attempts, achievements, coins and presets live in local Room SQLite v4 and Preferences DataStore.</p>
+        <p class="card__meta">Verified with <code>aapt2</code> on the published 1.3.0 APK</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TRAIN ============================== -->
+<section class="section theme-dark" id="train" aria-labelledby="train-title">
+  <div class="container">
+    <header class="section__header">
+      <div>
+        <p class="eyebrow">Train &amp; review</p>
+        <h2 class="section__title" id="train-title">A training room that never closes.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Puzzles, lessons, openings, endgames and engine review all feed the same local profile. There is no daily limit, subscription or upsell.</p>
+        <a class="text-link" href="{{root}}pages/puzzles.html">Try a puzzle on this site <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </header>
+
+    <div class="grid grid--3 grid--stretch">
+      <article class="card card--hover feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-puzzle"></use></svg></span>
+        <h3 class="card__title">Tactics puzzles</h3>
+        <p class="card__text"><strong>46,345</strong> puzzles from the Lichess database (CC0) are bundled in the APK. Rated tactics, Daily Puzzle, Puzzle Rush, Survival, Streak, Battle vs Bot and Marathon are all here, with 15 theme filters, Missed Puzzle review, a Custom Puzzle creator and a Performance Report.</p>
+        <p class="card__meta">Offline dataset &middot; Puzzle Elo &middot; 7 modes</p>
+        <a class="card__link" href="{{root}}pages/puzzles.html">Puzzles &amp; training <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <h3 class="card__title">Automatic game review</h3>
+        <p class="card__text">Stockfish 17.1 scores every move after the game. Review shows an accuracy score, 11 move classifications, an evaluation graph, critical moments and plain-language explanations, with Multi-PV analysis when you want the raw lines.</p>
+        <p class="card__meta">Accuracy &middot; 11 labels &middot; Critical moments</p>
+        <a class="card__link" href="{{root}}pages/analysis.html">How review works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </article>
+
+      <article class="card card--hover feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-book"></use></svg></span>
+        <h3 class="card__title">Learn, openings &amp; endgames</h3>
+        <p class="card__text">Work through 10 structured lessons, 7,981 ECO opening lines from <code>lichess-org/chess-openings</code> (CC0), a Personal Opening Move Tree, the Opening Trap Trainer and 11 endgame drills. Calculation and Visualization trainers round out the room.</p>
+        <p class="card__meta">7,981 ECO lines &middot; 10 lessons &middot; 11 endgame drills</p>
+      </article>
+
+      <article class="card card--hover feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-eye"></use></svg></span>
+        <h3 class="card__title">Master Games: Guess the Move</h3>
+        <p class="card__text">Replay classic games from the Master Games library, including Morphy&rsquo;s 1858 Opera Game, and try to find the next move yourself. The home page&rsquo;s <a href="{{root}}index.html#studio">Board Studio</a> uses that game as an interactive preview.</p>
+        <p class="card__meta">Historic games &middot; Move-by-move practice</p>
+      </article>
+
+      <article class="card card--hover feature-card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"></use></svg></span>
+        <h3 class="card__title">12 interactive analytics charts</h3>
+        <p class="card__text">See how your results move across 7 days, 30 days, 90 days, 1 year, all time or a custom range. When you want the numbers somewhere else, export a plain-text report to the clipboard in one tap.</p>
+        <p class="card__meta">6 time ranges &middot; Clipboard report export</p>
+      </article>
+
+      <article class="card card--hover feature-card">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-trophy"></use></svg></span>
+        <h3 class="card__title">Six local tournament formats</h3>
+        <p class="card__text">Run your own events against the AI roster: Swiss, Round-Robin, Knockout, Arena, Bot Championship or a Custom AI Lineup. Tournaments are simulated locally, so there is no entry fee and no waiting for other players.</p>
+        <p class="card__meta">Swiss &middot; Round-Robin &middot; Knockout &middot; Arena &middot; Bot Championship &middot; Custom</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PROGRESS ============================== -->
+<section class="section theme-light" id="progress" aria-labelledby="progress-title">
+  <div class="container">
+    <header class="section__header">
+      <div>
+        <p class="eyebrow">Progress &amp; identity</p>
+        <h2 class="section__title" id="progress-title">Climb the ladder. Keep the record.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Ratings, league tiers, daily tasks and 21 achievements give every game a stake. Profiles and customization make the app feel like yours, even when you share a phone.</p>
+      </div>
+    </header>
+
+    <div class="grid grid--2">
+      <article class="card" id="elo">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"></use></svg></span>
+        <h3 class="card__title">Elo that reflects how you play</h3>
+        <p class="card__text">Seven rating pools keep different skills separate: Bullet, Blitz, Rapid, Classical, Puzzle, Training and Variant. Each game updates the relevant pool through an expected-score formula with provisional K=40, K=24 and K=16 scaling.</p>
+        <p class="card__text">There is no silent loss protection, and an anti-repeat damping rule discourages farming the same match-up. These are local ratings, not FIDE or online-server ratings.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></span>
+        <h3 class="card__title">Matchmaking and a local leaderboard</h3>
+        <p class="card__text">Animated offline matchmaking scans a deterministic six-opponent daily pool calibrated around your rating, with a countdown to the local-midnight reset.</p>
+        <p class="card__text">A separate Local Leaderboard compares on-device profiles and local or rotated AI challengers across Global Offline, Rapid, Blitz, Bullet, Classical, Win Rate, Player Level and Most Wins, complete with a Rank #1 crown card.</p>
+        <p class="card__meta">Six-opponent daily pool &middot; No connection required</p>
+      </article>
+    </div>
+
+    <div class="split split--top split--wide-left mt-4" id="league">
+      <div>
+        <p class="eyebrow">Ranked league</p>
+        <h3>Twenty divisions, one step at a time</h3>
+        <p>The Ranked League climbs from <strong>Bronze III at 0 Elo</strong> to <strong>Legendary at 2800</strong>. Promotion and demotion move exactly one division, so there is no skipping a tier on a hot streak. Post-match overlays mark promotions, and each band unlocks XP and Coin rewards as you progress.</p>
+        <p class="muted">The league is a local progression system. It measures your results against on-device opponents and does not rank you against players online.</p>
+        <div class="tier-strip" aria-label="League bands">
+          <span class="tier-chip" style="--tier:#c77d44">Bronze</span>
+          <span class="tier-chip" style="--tier:#cbd5e1">Silver</span>
+          <span class="tier-chip" style="--tier:#fbbf24">Gold</span>
+          <span class="tier-chip" style="--tier:#22d3ee">Platinum</span>
+          <span class="tier-chip" style="--tier:#60a5fa">Diamond</span>
+          <span class="tier-chip" style="--tier:#a855f7">Master</span>
+          <span class="tier-chip" style="--tier:#f43f5e">Grandmaster</span>
+          <span class="tier-chip" style="--tier:#fde047">Legendary</span>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <caption>Entry Elo and the reward at each band&rsquo;s highest division, from <code>LeagueEngine.kt</code>.</caption>
+          <thead>
+            <tr><th scope="col">Band</th><th scope="col">Divisions (entry Elo)</th><th scope="col">Top reward</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Bronze</strong></td><td>III 0 &middot; II 750 &middot; I 900</td><td>60 XP + 40 coins</td></tr>
+            <tr><td><strong>Silver</strong></td><td>III 1025 &middot; II 1150 &middot; I 1275</td><td>150 XP + 100 coins</td></tr>
+            <tr><td><strong>Gold</strong></td><td>III 1375 &middot; II 1475 &middot; I 1575</td><td>260 XP + 180 coins</td></tr>
+            <tr><td><strong>Platinum</strong></td><td>III 1675 &middot; II 1775 &middot; I 1875</td><td>450 XP + 300 coins</td></tr>
+            <tr><td><strong>Diamond</strong></td><td>III 1975 &middot; II 2075 &middot; I 2175</td><td>700 XP + 500 coins</td></tr>
+            <tr><td><strong>Master</strong></td><td>III 2275 &middot; II 2375 &middot; I 2475</td><td>1,200 XP + 850 coins</td></tr>
+            <tr><td><strong>Grandmaster</strong></td><td>2600</td><td>1,500 XP + 1,200 coins</td></tr>
+            <tr><td><strong>Legendary</strong></td><td>2800</td><td>2,000 XP + 2,000 coins</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid grid--2 mt-4">
+      <article class="card" id="profiles">
+        <span class="card__icon card__icon--violet" aria-hidden="true"><svg class="icon"><use href="#i-user"></use></svg></span>
+        <h3 class="card__title">Profiles built for a shared phone</h3>
+        <p class="card__text">A clean five-section profile covers your player header, competitive status (league and category Elo), statistics, an achievements showcase with 21 badges and a shortcut to customization. Several local profiles can live on one device, each with its own progress.</p>
+        <p class="card__meta">5 sections &middot; 21 achievements &middot; Multi-profile switching</p>
+      </article>
+
+      <article class="card" id="customize">
+        <span class="card__icon card__icon--amber" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+        <h3 class="card__title">Customization without a store</h3>
+        <p class="card__text"><strong>110 banners</strong> across 11 themes plus seasonal exclusives and <strong>122 procedural portraits</strong> are painted on-device, with a local photo picker, frames, badges and animated emoji reactions.</p>
+        <p class="card__text"><strong>27 board presets</strong> with custom hex colors, <strong>7 piece sets</strong> (Neo, Warm, Classic, Chessnut, Merida, Mono, Spatial), 6 anime piece overlays and 5 synthesized sound packs.</p>
+        <p class="card__meta">Light, Dark and System themes &middot; High Contrast &middot; Colorblind Board &middot; Large Text &middot; Reduced Motion</p>
+      </article>
+
+      <article class="card" id="history">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-history"></use></svg></span>
+        <h3 class="card__title">History, PGN and backup</h3>
+        <p class="card__text">Every finished game can be searched in the archive, replayed through the PGN viewer and exported. Games also arrive through Android <code>SEND</code> and <code>VIEW</code> intents, and multiple games can be imported or exported together.</p>
+        <p class="card__text">A FEN editor sets up positions for analysis or play, while versioned JSON backup and restore keeps local data portable between installs.</p>
+        <p class="card__meta">Searchable archive &middot; Multi-game PGN &middot; Versioned JSON backup</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"></use></svg></span>
+        <h3 class="card__title">Daily tasks and seasonal events</h3>
+        <p class="card__text">Five daily activity tasks are driven by real game and puzzle counts. Completing them feeds a daily Mystery Reward chest and a Player Level that is tracked separately from Elo. A monotonic day counter guards against clock rollback.</p>
+        <p class="card__text">Two seasonal event tabs, <strong>Christmas 2026</strong> and <strong>New Year 2027</strong>, add missions, particle visuals and cosmetics. They expire on <strong>4 January 2027 at 23:59:59 local time</strong> and then become read-only archives.</p>
+        <p class="card__meta">5 daily tasks &middot; Mystery chest &middot; Event deadline: 4 Jan 2027</p>
+      </article>
+    </div>
+
+    <div class="callout mt-4">
+      <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+      <div>
+        <p><strong>The Nightfall Experience Center is free.</strong> Nightfall Plus, Pro and Elite are one-tap board, engine and theme presets that unlock locally at no cost. They are not subscriptions, and no feature is held back behind them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SCOPE ============================== -->
+<section class="section theme-dark" id="scope" aria-labelledby="scope-title">
+  <div class="container">
+    <header class="section__header section__header--center">
+      <div class="section__intro">
+        <p class="eyebrow">Scope &amp; limits</p>
+        <h2 class="section__title" id="scope-title">What Nightfall Chess deliberately leaves out.</h2>
+        <p class="section__lead">Offline-first is a boundary, not a slogan. These features are out of scope rather than waiting on a server.</p>
+      </div>
+    </header>
+
+    <div class="limit-grid">
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-users"></use></svg></span>
+        <div><h3>No online human multiplayer</h3><p>Every opponent is an on-device bot. There are no human matchmaking queues, lobbies or online games.</p></div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-user"></use></svg></span>
+        <div><h3>No cloud accounts</h3><p>Profiles exist only on your device. There is no sign-in, no cloud profile and no remote backend.</p></div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-trophy"></use></svg></span>
+        <div><h3>No global online leaderboard</h3><p>The Local Leaderboard ranks profiles and AI challengers stored on your device. It is not a worldwide ranking.</p></div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-wifi-off"></use></svg></span>
+        <div><h3>No cloud sync</h3><p>Progress stays in local Room SQLite and DataStore. Moving to another device means using local backup and restore, not signing in.</p></div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-lock"></use></svg></span>
+        <div><h3>No ads, paywalls or premium locks</h3><p>Every feature and tier is available offline. Coins and XP are earned in play; nothing in the app is sold.</p></div>
+      </div>
+      <div class="limit-card">
+        <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-smartphone"></use></svg></span>
+        <div><h3>No iOS, 32-bit or x86_64 build yet</h3><p>The current release is an arm64-v8a Android APK. Other ABIs are listed as planned work in the repository, not shipped today.</p></div>
+      </div>
+    </div>
+
+    <div class="callout mt-4">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>Community and contact:</strong> the project does not run a Discord server or publish an email address. GitHub Issues on the repository is the listed contact channel until another is announced. <a href="{{root}}pages/about.html#contact">More on contact and contributing</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== LIVE README SYNC ============================== -->
+<section class="section theme-light" id="readme-sync" aria-labelledby="readme-sync-title">
+  <div class="container stack stack--xl">
+    <header class="section__header">
+      <div>
+        <p class="eyebrow">Live repository sync</p>
+        <h2 class="section__title" id="readme-sync-title">Documented features &amp; technology stack.</h2>
+      </div>
+      <div class="section__intro">
+        <p class="section__lead">Automatically parsed from the official GitHub repository <code class="inline">README.md</code> (with <code class="inline">site-data.json</code> fallback) so updates on GitHub appear here automatically.</p>
+      </div>
+    </header>
+
+    <div data-gh-readme-features aria-live="polite"></div>
+
+    <div class="panel">
+      <div class="panel__head">
+        <h3 class="panel__title">Technology Stack (Verified from README)</h3>
+        <span class="pill">Kotlin &middot; Compose &middot; Room &middot; Stockfish 17.1</span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th scope="col">Layer</th><th scope="col">Technology</th><th scope="col">Verified Version / Details</th></tr>
+          </thead>
+          <tbody data-gh-tech-stack></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{cta}}

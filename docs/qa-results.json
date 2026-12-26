@@ -1,0 +1,2355 @@
+{
+ "base": "http://127.0.0.1:8765",
+ "passed": 379,
+ "failed": 12,
+ "results": [
+  {
+   "group": "http",
+   "name": "1920:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/features.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/download.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/updates.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/about.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1920:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1920:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1920, \"scrollWidth\": 1920, \"bodyScrollWidth\": 1920, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/features.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": [\"TABLE.data-table right=1441\", \"CAPTION. right=1441\", \"THEAD. right=1441\", \"TR. right=1441\", \"TH. right=1441\"]}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/download.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/updates.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/about.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1440:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1440:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1440, \"scrollWidth\": 1440, \"bodyScrollWidth\": 1440, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/features.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": [\"TABLE.data-table right=1212\", \"CAPTION. right=1212\", \"CODE. right=1072\", \"THEAD. right=1212\", \"TR. right=1212\"]}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/download.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/updates.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/about.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "1024:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "1024:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 1024, \"scrollWidth\": 1024, \"bodyScrollWidth\": 1024, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/features.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/download.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/updates.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/about.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "768:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "768:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 768, \"scrollWidth\": 768, \"bodyScrollWidth\": 768, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/features.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": [\"TABLE.data-table right=581\", \"CAPTION. right=581\", \"CODE. right=501\", \"THEAD. right=581\", \"TR. right=581\"]}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/download.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": [\"CODE. right=413\", \"TABLE.data-table right=581\", \"CAPTION. right=581\", \"THEAD. right=581\", \"TR. right=581\"]}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/updates.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": [\"TABLE.data-table right=581\", \"CAPTION. right=581\", \"THEAD. right=581\", \"TR. right=581\", \"TH. right=581\"]}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/about.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": [\"CODE. right=400\"]}"
+  },
+  {
+   "group": "http",
+   "name": "390:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "390:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "390:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 390, \"scrollWidth\": 390, \"bodyScrollWidth\": 390, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:index.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:index.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/features.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/features.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": [\"TABLE.data-table right=541\", \"CAPTION. right=541\", \"CODE. right=501\", \"THEAD. right=541\", \"TR. right=541\"]}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/ai.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/ai.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/puzzles.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/puzzles.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/analysis.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/analysis.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/download.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/download.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": [\"CODE. right=413\", \"TABLE.data-table right=541\", \"CAPTION. right=541\", \"THEAD. right=541\", \"TR. right=541\"]}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/updates.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/updates.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": [\"TABLE.data-table right=541\", \"CAPTION. right=541\", \"THEAD. right=541\", \"TR. right=541\", \"TH. right=541\"]}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/about.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/about.html no horizontal overflow",
+   "ok": false,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": [\"CODE. right=400\"]}"
+  },
+  {
+   "group": "http",
+   "name": "360:pages/faq.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:pages/faq.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "http",
+   "name": "360:404.html responds 200",
+   "ok": true,
+   "detail": "status=200"
+  },
+  {
+   "group": "layout",
+   "name": "360:404.html no horizontal overflow",
+   "ok": true,
+   "detail": "{\"innerWidth\": 360, \"scrollWidth\": 360, \"bodyScrollWidth\": 360, \"offenders\": []}"
+  },
+  {
+   "group": "content",
+   "name": "index.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "index.html title 15-70 chars",
+   "ok": true,
+   "detail": "61: Nightfall Chess | Offline Android Chess Game & Stockfish 17.1"
+  },
+  {
+   "group": "seo",
+   "name": "index.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "157"
+  },
+  {
+   "group": "seo",
+   "name": "index.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/"
+  },
+  {
+   "group": "seo",
+   "name": "index.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "index.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "index.html all 86 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "index.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "index.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "index.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "index.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "index.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "index.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/features.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/features.html title 15-70 chars",
+   "ok": true,
+   "detail": "60: Features | Nightfall Chess: Variants, Leagues & Offline Play"
+  },
+  {
+   "group": "seo",
+   "name": "pages/features.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "group": "seo",
+   "name": "pages/features.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/features.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/features.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/features.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/features.html all 3 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/features.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/features.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/features.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/features.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/features.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/features.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/ai.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/ai.html title 15-70 chars",
+   "ok": true,
+   "detail": "54: Chess AI Opponents: 113 Offline Bots | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/ai.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "group": "seo",
+   "name": "pages/ai.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/ai.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/ai.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/ai.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/ai.html all 3 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/ai.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/ai.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/ai.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/ai.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/ai.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/ai.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/puzzles.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/puzzles.html title 15-70 chars",
+   "ok": true,
+   "detail": "62: Chess Puzzle Android Trainer: 46,345 Puzzles | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/puzzles.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "152"
+  },
+  {
+   "group": "seo",
+   "name": "pages/puzzles.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/puzzles.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/puzzles.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/puzzles.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/puzzles.html all 26 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/puzzles.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/puzzles.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/puzzles.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/puzzles.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/puzzles.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/puzzles.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/analysis.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/analysis.html title 15-70 chars",
+   "ok": true,
+   "detail": "57: Chess Game Analysis with Stockfish 17.1 | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/analysis.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "group": "seo",
+   "name": "pages/analysis.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/analysis.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/analysis.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/analysis.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/analysis.html all 3 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/analysis.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/analysis.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/analysis.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/analysis.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/analysis.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/analysis.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/download.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/download.html title 15-70 chars",
+   "ok": true,
+   "detail": "57: Download Nightfall Chess APK for Android (v1.3.0 Release)"
+  },
+  {
+   "group": "seo",
+   "name": "pages/download.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "group": "seo",
+   "name": "pages/download.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/download.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/download.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/download.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/download.html all 3 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/download.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/download.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/download.html APK links (6) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/download.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/download.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/download.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/updates.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/updates.html title 15-70 chars",
+   "ok": true,
+   "detail": "50: Updates & Release Notes (v1.3.0) | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/updates.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "157"
+  },
+  {
+   "group": "seo",
+   "name": "pages/updates.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/updates.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/updates.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/updates.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/updates.html all 2 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/updates.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/updates.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/updates.html APK links (6) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/updates.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/updates.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/updates.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/about.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/about.html title 15-70 chars",
+   "ok": true,
+   "detail": "50: About, Credits & GPL-3.0 License | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/about.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "150"
+  },
+  {
+   "group": "seo",
+   "name": "pages/about.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/about.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/about.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/about.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/about.html all 3 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/about.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/about.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/about.html APK links (4) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/about.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/about.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/about.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "pages/faq.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "pages/faq.html title 15-70 chars",
+   "ok": true,
+   "detail": "63: FAQ: Android Support, Offline Play & Versions | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "pages/faq.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "152"
+  },
+  {
+   "group": "seo",
+   "name": "pages/faq.html canonical uses site URL",
+   "ok": true,
+   "detail": "https://nightfallchess.example/pages/faq.html"
+  },
+  {
+   "group": "seo",
+   "name": "pages/faq.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "pages/faq.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "pages/faq.html all 2 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/faq.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "pages/faq.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "pages/faq.html APK links (5) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "pages/faq.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "pages/faq.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "pages/faq.html marks current page in navigation",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "content",
+   "name": "404.html has one h1",
+   "ok": true,
+   "detail": "count=1"
+  },
+  {
+   "group": "seo",
+   "name": "404.html title 15-70 chars",
+   "ok": true,
+   "detail": "38: Page Not Found (404) | Nightfall Chess"
+  },
+  {
+   "group": "seo",
+   "name": "404.html meta description 70-170 chars",
+   "ok": true,
+   "detail": "142"
+  },
+  {
+   "group": "seo",
+   "name": "404.html has no canonical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "404.html has og:title",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "404.html lang and charset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "seo",
+   "name": "404.html is noindex",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "assets",
+   "name": "404.html all 2 images loaded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "404.html every image has alt attr",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "a11y",
+   "name": "404.html no duplicate ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "404.html APK links (4) use verified URL",
+   "ok": true,
+   "detail": "[\"https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk\"]"
+  },
+  {
+   "group": "download",
+   "name": "404.html every APK anchor carries data-apk-link",
+   "ok": true,
+   "detail": "untagged=0"
+  },
+  {
+   "group": "assets",
+   "name": "404.html svg icon references resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "links",
+   "name": "internal links & anchors resolve (166 checked)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "links",
+   "name": "external link hosts are expected (8)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "links",
+   "name": "no invented GitHub release URLs",
+   "ok": true,
+   "detail": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases, https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk, https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/tag/1.3.0"
+  },
+  {
+   "group": "home",
+   "name": "hero headline exact",
+   "ok": true,
+   "detail": "Your Chess. / Your Rules."
+  },
+  {
+   "group": "home",
+   "name": "hero lead exact",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "group": "home",
+   "name": "hero CTAs present",
+   "ok": true,
+   "detail": "[\"Download for Android\", \"Explore Features\"]"
+  },
+  {
+   "group": "home",
+   "name": "9 feature cards with required titles",
+   "ok": true,
+   "detail": "[\"AI Opponents\", \"Offline Chess\", \"Rapid, Blitz & Bullet\", \"Chess Puzzles\", \"Stockfish Game Analysis\", \"ELO Rating\", \"Ranked League\", \"Game History\", \"Player Profiles & Leaderboard\"]"
+  },
+  {
+   "group": "home",
+   "name": "download CTA section heading",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "home",
+   "name": "gallery has 10 tiles",
+   "ok": true,
+   "detail": "count=10"
+  },
+  {
+   "group": "home",
+   "name": "gallery labels 7 pending screenshots",
+   "ok": true,
+   "detail": "count=7"
+  },
+  {
+   "group": "home",
+   "name": "gallery has 3 official artwork tiles",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "home",
+   "name": "JSON-LD SoftwareApplication",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "home",
+   "name": "JSON-LD valid JSON + installUrl",
+   "ok": false,
+   "detail": "{\"@type\": null, \"softwareVersion\": null, \"downloadUrl\": null, \"image\": null}"
+  },
+  {
+   "group": "mobile-nav",
+   "name": "toggle visible on phone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "drawer hidden initially",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "drawer opens on toggle",
+   "ok": true,
+   "detail": "expanded=true"
+  },
+  {
+   "group": "mobile-nav",
+   "name": "body scroll locked while open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "backdrop visible while open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "Escape closes drawer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "backdrop click closes drawer",
+   "ok": true,
+   "detail": "expanded=false"
+  },
+  {
+   "group": "mobile-nav",
+   "name": "toggle button closes drawer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "mobile-nav",
+   "name": "drawer link navigates",
+   "ok": true,
+   "detail": "href=pages/features.html url=http://127.0.0.1:8765/pages/features.html"
+  },
+  {
+   "group": "nav",
+   "name": "features dropdown toggle exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "dropdown opens with links visible",
+   "ok": true,
+   "detail": "expanded=true visible=4"
+  },
+  {
+   "group": "nav",
+   "name": "Escape closes dropdown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "nav",
+   "name": "outside click closes dropdown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "lightbox",
+   "name": "opens from gallery",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "lightbox",
+   "name": "arrow key advances tile",
+   "ok": true,
+   "detail": "Nightfall Strategist -> Ultimate Edition Crest"
+  },
+  {
+   "group": "lightbox",
+   "name": "Escape closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "lightbox",
+   "name": "pending placeholder opens with label",
+   "ok": true,
+   "detail": "Screenshot pending  No runtime device screenshot is committed to the repository "
+  },
+  {
+   "group": "lightbox",
+   "name": "focus returns to trigger after close",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "studio",
+   "name": "board renders 32 pieces",
+   "ok": true,
+   "detail": "count=32"
+  },
+  {
+   "group": "studio",
+   "name": "hero device labelled illustrative, not an app screenshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "studio",
+   "name": "studio fine print says replay is a website demo",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "studio",
+   "name": "move list has 33 plies",
+   "ok": true,
+   "detail": "count=33"
+  },
+  {
+   "group": "studio",
+   "name": "next advances plies",
+   "ok": true,
+   "detail": "Move 2 of 17"
+  },
+  {
+   "group": "studio",
+   "name": "theme and piece selects present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "studio",
+   "name": "4 board themes offered",
+   "ok": true,
+   "detail": "[\"Classic Green\", \"Emerald Night\", \"Purple Dusk\", \"Royal Marble\"]"
+  },
+  {
+   "group": "studio",
+   "name": "4 bundled piece sets offered (website demo subset)",
+   "ok": true,
+   "detail": "[\"Classic\", \"Merida\", \"Chessnut\", \"Spatial\"]"
+  },
+  {
+   "group": "studio",
+   "name": "theme select updates board",
+   "ok": true,
+   "detail": "data-board-theme=purple-dusk"
+  },
+  {
+   "group": "studio",
+   "name": "piece select swaps piece art",
+   "ok": true,
+   "detail": "assets/pieces/classic/wr.webp -> assets/pieces/chessnut/wr.webp"
+  },
+  {
+   "group": "studio",
+   "name": "End jumps to final position Rd8#",
+   "ok": true,
+   "detail": "count='Move 17 of 17' san='17. Rd8#'"
+  },
+  {
+   "group": "studio",
+   "name": "Home returns to start",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "studio",
+   "name": "Play advances the replay automatically",
+   "ok": true,
+   "detail": "Move 1 of 17"
+  },
+  {
+   "group": "puzzle",
+   "name": "puzzle board renders",
+   "ok": true,
+   "detail": "count=23"
+  },
+  {
+   "group": "puzzle",
+   "name": "wrong legal move gives feedback",
+   "ok": true,
+   "detail": "Not quite. Look for a forcing check with the queen."
+  },
+  {
+   "group": "puzzle",
+   "name": "first correct move accepted",
+   "ok": true,
+   "detail": "Qa7+ is correct. Black has only one legal reply."
+  },
+  {
+   "group": "puzzle",
+   "name": "solution sequence solves the puzzle",
+   "ok": true,
+   "detail": "Qa8# is checkmate! Puzzle solved. Reset to try it again."
+  },
+  {
+   "group": "puzzle",
+   "name": "reset restores starting position",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "puzzle",
+   "name": "show solution reveals move list",
+   "ok": true,
+   "detail": "items=3"
+  },
+  {
+   "group": "chart",
+   "name": "SVG chart rendered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "chart",
+   "name": "chart path plotted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "chart",
+   "name": "hover shows tooltip with reading",
+   "ok": true,
+   "detail": "count=1 text='+3.71\\nPly 54 \u00b7 centipawns, White\u2019s perspective'"
+  },
+  {
+   "group": "chart",
+   "name": "chart host is focusable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "chart",
+   "name": "keyboard steps through chart",
+   "ok": true,
+   "detail": " -> Position 56 of 116: +2.16, ply 55."
+  },
+  {
+   "group": "faq",
+   "name": "anchor #download exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #versions exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #offline exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #gameplay exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #analysis exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #devices exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #ranking exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #website exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "anchor #contact exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "FAQ groups present",
+   "ok": true,
+   "detail": "groups=9"
+  },
+  {
+   "group": "faq",
+   "name": "opening second question closes first (exclusive)",
+   "ok": true,
+   "detail": "[false, true, false]"
+  },
+  {
+   "group": "faq",
+   "name": "clicking open question closes it",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "faq",
+   "name": "details/summary works without JS class hacks",
+   "ok": true,
+   "detail": "details=40"
+  },
+  {
+   "group": "faq",
+   "name": "home's faq.html#analysis deep link scrolls into view",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "copy",
+   "name": "copy button gives feedback",
+   "ok": true,
+   "detail": "toast=True label='Copied'"
+  },
+  {
+   "group": "platform",
+   "name": "platform note exists on download page",
+   "ok": true,
+   "detail": "[\"pages/download.html\"]"
+  },
+  {
+   "group": "platform",
+   "name": "desktop browser gets desktop note",
+   "ok": true,
+   "detail": "Desktop browser detected: You can download the APK here and transfer it to an arm64 Android 8.0+ device. It cannot be installed on Windo"
+  },
+  {
+   "group": "platform",
+   "name": "Android UA gets Android-specific note",
+   "ok": true,
+   "detail": "Android device detected: This APK targets Android 8.0+ on arm64-v8a. Most current Android phones are arm64; 32-bit phones and x86_64 em"
+  },
+  {
+   "group": "download",
+   "name": "download page mentions d4b8a96b2d114025994da9a393d4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions 70,430,760",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions com.nightfall.chess",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions 1.3.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions 1.0.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions 3.0.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions arm64-v8a",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions Android 8.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions GPL-3.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page mentions 25 December 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "download page has no green CTA band",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "anchor #download exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "anchor #versions exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "anchor #requirements exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "anchor #install exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "download",
+   "name": "anchor #verify exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions NIGHTFALL CHESS V1.3.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions Initial public release of NIGH",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions 48 / 48",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions 4a7fb53",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions arm64-v8a",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "updates page mentions Gradle 9.1.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "anchor #release exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "anchor #roadmap exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "anchor #limitations exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "updates",
+   "name": "anchor #qa exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions 113",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions Stockfish 17.1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions 46,345",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions 7,981",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions 20",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions Chess960",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions Atomic",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions Crazyhouse",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "features",
+   "name": "features page mentions Horde",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "roster renders 18 sampled bots (6 originals, 6 Pro, 6 anime)",
+   "ok": true,
+   "detail": "cards=18 status='Showing 18 of 18 sampled opponents.'"
+  },
+  {
+   "group": "ai",
+   "name": "6 sample cards in group originals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "6 sample cards in group pro",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "6 sample cards in group anime",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "bot filters present",
+   "ok": true,
+   "detail": "filters=4"
+  },
+  {
+   "group": "ai",
+   "name": "default filter shows all 18 sampled bots",
+   "ok": true,
+   "detail": "visible=18"
+  },
+  {
+   "group": "ai",
+   "name": "filter 0 ('All\\n18') yields cards",
+   "ok": true,
+   "detail": "visible=18"
+  },
+  {
+   "group": "ai",
+   "name": "filter 1 ('Nightfall Originals\\n6') yields cards",
+   "ok": true,
+   "detail": "visible=6"
+  },
+  {
+   "group": "ai",
+   "name": "filter 2 ('Pro specialists\\n6') yields cards",
+   "ok": true,
+   "detail": "visible=6"
+  },
+  {
+   "group": "ai",
+   "name": "filter 3 ('Anime packs\\n6') yields cards",
+   "ok": true,
+   "detail": "visible=6"
+  },
+  {
+   "group": "ai",
+   "name": "filter status announces count",
+   "ok": true,
+   "detail": "Showing 18 of 18 sampled opponents."
+  },
+  {
+   "group": "ai",
+   "name": "no stale 'Kenji Blitz' name",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "no stale 'Anatoly Vane' name",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ai",
+   "name": "discloses README 109 vs 113 mismatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Brilliant",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Great",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Tricky",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Best",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Excellent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Good",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Book",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Inaccuracy",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Mistake",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Miss",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Blunder",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Review.kt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Multi-PV",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "analysis page mentions Live Play Coach",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "analysis",
+   "name": "11 label chips rendered",
+   "ok": true,
+   "detail": "chips=11"
+  },
+  {
+   "group": "404",
+   "name": "404 shows code and links home",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "motion",
+   "name": "reduced motion disables reveal transitions",
+   "ok": true,
+   "detail": "transition=1e-05s"
+  },
+  {
+   "group": "runtime",
+   "name": "no console errors or uncaught exceptions",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "runtime",
+   "name": "no failed network requests",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "console": [],
+ "failedRequests": []
+}

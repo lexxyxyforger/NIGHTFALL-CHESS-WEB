@@ -1,0 +1,404 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">FAQ</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Frequently asked questions</p>
+        <h1>Questions, answered without the marketing fog.</h1>
+        <p class="page-hero__lead">What the APK is, which phones it fits, why three version numbers exist and what Nightfall Chess deliberately does not do. Every answer below comes from the release page, the APK manifest or the tag 1.3.0 source tree.</p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Download APK &middot; 70.4 MB
+          </a>
+          <a class="btn btn--outline btn--lg" href="#download">Start with download</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section theme-light" id="faq" aria-label="Frequently asked questions">
+  <div class="container faq-layout">
+    <aside class="faq-aside">
+      <div>
+        <p class="eyebrow">On this page</p>
+        <h2>Straight answers, grouped by topic.</h2>
+      </div>
+      <p>Click a question to open it. Opening one closes the others in the same group. Everything here applies to the 1.3.0 release and the 26 December 2026 verification pass.</p>
+      <nav class="faq-aside__links" aria-label="FAQ topics">
+        <a href="#install">Download &amp; install <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#versions">Versions &amp; releases <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#devices">Devices &amp; support <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#offline">Offline &amp; privacy <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#gameplay">Bots, puzzles &amp; play <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#analysis">Game review &amp; analysis <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#ranking">Rankings &amp; events <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#website">This website <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+        <a href="#contact">Contact &amp; community <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+      </nav>
+      <div class="callout callout--pending">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <div><p><strong>Still stuck?</strong> GitHub Issues is the only published support channel. <a href="{{repo}}/issues" target="_blank" rel="noopener noreferrer">Open the issue tracker</a>.</p></div>
+      </div>
+    </aside>
+
+    <div>
+      <!-- Download & install -->
+      <section class="faq-group" aria-labelledby="install">
+        <h3 class="faq-group__title" id="install">Download &amp; install</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>Where do I download Nightfall Chess?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Every download button on this site points to the same verified GitHub release asset: <code>nightfall-chess.apk</code> under release tag <strong>1.3.0</strong> in the <code>lexxyxyforger/NIGHTFALL-CHESS</code> repository. It is 70,430,760 bytes, or 70.4 MB (67.2 MiB).</p>
+              <p>There is no mirror, no bundler and no third-party download page.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is Nightfall Chess free?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Yes. The app is free software under GNU GPL-3.0. There are no ads, paywalls, subscriptions or in-app purchases, and the app needs no account. The Nightfall Plus, Pro and Elite presets in the Experience Center unlock locally at no cost; they are presets, not paid tiers.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Why does Android warn about installing the APK?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Android blocks installs of apps from outside Google Play until you allow them. The first time you open the APK, go to the Settings link Android shows and enable &ldquo;Allow from this source&rdquo; for your browser or file manager. The exact menu label varies by manufacturer.</p>
+              <p>Google Play Protect may also ask you to confirm or scan an app from an unknown source. You can check the SHA-256 first if you want certainty. <a href="{{root}}pages/download.html#install">Step-by-step install guide</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How do I verify the APK before installing?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Download the file, then compute its SHA-256 with <code>sha256sum</code> (Linux), <code>shasum -a 256</code> (macOS) or <code>certutil -hashfile nightfall-chess.apk SHA256</code> (Windows). The correct value for the 1.3.0 asset is:</p>
+              <p><code>d4b8a96b2d114025994da9a393d400ee082e1429cc0af7d7b211a49932cd946d</code></p>
+              <p>Do not use the different checksum printed in the project README; that one belongs to a local build, not the release asset. <a href="{{root}}pages/download.html#verify">Verification walkthrough</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Do I need to create an account?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. There is no sign-up, login or email field anywhere. You can create local player profiles that live only on the device, which is useful when several people share one phone or tablet.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How will updates be delivered?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Through new GitHub releases. At the time of writing 1.3.0 is the only public release and its notes read &ldquo;Initial public release of NIGHTFALL CHESS.&rdquo; When a newer tag is published, you download its APK and install it the same way. The app cannot update itself: it has no internet permission.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Versions & releases -->
+      <section class="faq-group" aria-labelledby="versions">
+        <h3 class="faq-group__title" id="versions">Versions &amp; releases</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>Why does the site mention 1.3.0, 1.0.0 and 3.0.0?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>All three numbers exist in the upstream project for the same tag:</p>
+              <ul class="dot-list">
+                <li><strong>1.3.0</strong> is the GitHub Release tag and title (&ldquo;NIGHTFALL CHESS V1.3.0&rdquo;).</li>
+                <li><strong>1.0.0</strong> (versionCode 1) is what the published APK manifest declares, read with <code>aapt2</code>.</li>
+                <li><strong>3.0.0</strong> (versionCode 3) is the version set in the Android source tree on <code>main</code>, which is the same commit as tag 1.3.0.</li>
+              </ul>
+              <p>This site reports all three instead of choosing one. <a href="{{root}}pages/download.html#versions">Full version table</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Which version will Android show after I install?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The installed package reports <strong>1.0.0</strong> with versionCode 1, because that is what the 1.3.0 release asset&rsquo;s manifest contains. Quote <strong>1.3.0</strong> when referring to the release itself.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is 1.3.0 really the first release?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Yes. The GitHub release record for tag 1.3.0 was published on 25 December 2026 at 21:54 UTC and its release notes consist of one sentence: &ldquo;Initial public release of NIGHTFALL CHESS.&rdquo; No older public GitHub release exists under this repository.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Why does the README QA snapshot say version 3.0.0?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The README&rsquo;s QA snapshot records a physical-device install of a build made from the Android source tree, where versionName is 3.0.0 and versionCode is 3. That is not the version string in the release asset&rsquo;s manifest. We reproduce the QA snapshot with that caveat attached on the <a href="{{root}}pages/updates.html#qa">Updates page</a>.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Devices & support -->
+      <section class="faq-group" aria-labelledby="devices">
+        <h3 class="faq-group__title" id="devices">Devices &amp; support</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>Which Android versions are supported?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Android 8.0 (API 26) or newer. The APK is built with minSdk 26 and targetSdk 35.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Why only arm64-v8a? What about my emulator or old phone?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The APK bundles Stockfish 17.1 as a native <code>arm64-v8a</code> library only, so the project currently restricts the build to that ABI. Most modern Android phones and tablets are arm64.</p>
+              <p>32-bit <code>armeabi-v7a</code> phones and <code>x86_64</code> emulators are not supported targets yet. Adding those Stockfish binaries is listed as planned work in the project roadmap.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is there an iPhone, iPad, Windows, macOS or Linux version?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. Nightfall Chess is distributed as an Android APK only. You can download the file on a computer to transfer it to an Android device, but it cannot be installed on desktop operating systems or iOS.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How much storage does it need?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The download itself is 70.4 MB (67.2 MiB). Leave extra room for Android to unpack and install it and for your local profiles, games and backups. The project does not publish a separate installed-size figure.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Does it run without a connection?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Completely. The APK declares no <code>INTERNET</code> permission, so there is no feature that waits for Wi-Fi or cellular data. The 70.4 MB download is the only time the app needs a transfer.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Offline & privacy -->
+      <section class="faq-group" aria-labelledby="offline">
+        <h3 class="faq-group__title" id="offline">Offline &amp; privacy</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>What permissions does the APK request?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>One permission, and it is internal: <code>com.nightfall.chess.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>. There is no <code>INTERNET</code> permission, no location, contacts, camera or storage permission, and no analytics or ad library.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Where is my game data stored?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>In a local Room SQLite database (schema v4) and Preferences DataStore on your device. Profiles, ratings, game history, puzzle attempts, achievements, coins and settings stay there. The app has no server to send them to.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Can I back up or move my progress to another phone?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Progress does not sync automatically. The app includes versioned JSON backup and restore, plus PGN export for your games, so you can move data yourself. There is no cloud account or automatic transfer.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Are my Elo ratings official or compared with other players?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. Every rating is local and calculated against on-device opponents. It is not a FIDE rating and not a rating on any online service. The same applies to the Local Leaderboard, which only compares profiles and AI challengers stored on your device.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Bots, puzzles & play -->
+      <section class="faq-group" aria-labelledby="gameplay">
+        <h3 class="faq-group__title" id="gameplay">Bots, puzzles &amp; play</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>How many AI opponents does the app have?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>113 built-in bots according to the tag 1.3.0 source: 31 entries in the original roster (including Stockfish 17.1 and Wisp at 350), 10 Pro style specialists and 72 opponents across the Starlight Vanguard, Crimson Blades and Mythic Echoes anime packs.</p>
+              <p>On top of those sit Shadow Mirror, a custom Elo dial from 300 to 3200 and locally imported JSON bots. The project README says 109; we counted the roster definitions directly and report 113. <a href="{{root}}pages/ai.html">Browse the roster</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is Stockfish really included?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Yes. Stockfish 17.1 ships as the native <code>arm64-v8a</code> library <code>libstockfish.so</code>. It plays as the 3200-rated &ldquo;Unleashed&rdquo; opponent and powers game review, Multi-PV and the optional live coach.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Which chess variants are included?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Nine: Standard, Chess960, King of the Hill, Three-Check, Atomic, Giveaway (Antichess), Crazyhouse, Horde and Blindfold Practice. Time controls include Bullet, Blitz, Rapid, Classical, a custom clock and Pass &amp; Play on one device.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Are the puzzles free and offline too?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Yes. All 46,345 puzzles come from the Lichess database under CC0 and are bundled inside the APK. There are seven modes (Rated Tactics, Daily Puzzle, Puzzle Rush, Survival, Streak, Battle vs Bot and Marathon) plus 15 theme filters and a separate Puzzle Elo. <a href="{{root}}pages/puzzles.html">Puzzles &amp; training</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>What are Nightfall Plus, Pro and Elite?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Free local presets in the Nightfall Experience Center. They bundle board, engine and theme settings into one-tap configurations. They are not subscriptions, not purchases, and they do not gate any feature.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How long do the seasonal events run?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The two event tabs, Christmas 2026 and New Year 2027, expire on <strong>4 January 2027 at 23:59:59 local time</strong>. After that they become read-only archives in the app.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Game review & analysis -->
+      <section class="faq-group" aria-labelledby="analysis">
+        <h3 class="faq-group__title" id="analysis">Game review &amp; analysis</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>How does game review work?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>After a game, the bundled Stockfish 17.1 engine evaluates the positions on your device. Nightfall Chess turns those scores into win probability, measures what each move gave up, assigns one of 11 labels, and reports accuracy for both sides, phase stats, critical moments and plain-language explanations. Multi-PV lets you open the engine&rsquo;s leading lines for any position.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>What are the 11 move labels?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Brilliant (!!), Great (!), Tricky (!?), Best (&#9733;), Excellent (&#10003;&#10003;), Good (&#10003;), Book (B), Inaccuracy (?!), Mistake (?), Miss (&#10005;) and Blunder (??). Each has its own colour in the app. The <a href="{{root}}pages/analysis.html#labels">analysis page explains every label and what earns it</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is the Live Play Coach on by default?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Coaching is optional and every aid can be switched off. When enabled, it can show move hints, blunder alerts, threat arrows and an animated vertical evaluation bar while you play.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Where does the evaluation chart on this website come from?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>It is real data from the Android project&rsquo;s JVM test fixture, not a picture of the app: 116 positions from a 58-move game, with mate scores mapped to a bounded scale and the terminal position marked separately. It is labelled &ldquo;Test fixture&rdquo; on the page.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Rankings & events -->
+      <section class="faq-group" aria-labelledby="ranking">
+        <h3 class="faq-group__title" id="ranking">Rankings &amp; events</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>How does the Ranked League work?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>It is a local progression ladder of 20 divisions, from Bronze III at 0 Elo to Legendary at 2800. Promotion and demotion move one division at a time, so a hot streak cannot skip a tier. Bands unlock XP and coin rewards. <a href="{{root}}pages/features.html#league">See the full tier table</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is there a global online leaderboard?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. The Local Leaderboard ranks profiles and AI challengers stored on your own device across categories such as Rapid, Blitz, Bullet, Classical, Win Rate, Player Level and Most Wins. It is not a worldwide ranking and there is no online ladder.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>What are daily tasks and the Mystery chest?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Five daily activity tasks are driven by real games and puzzles. Completing them feeds a daily Mystery Reward chest and a Player Level kept separate from Elo. A monotonic day counter guards against rolling the device clock backwards.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Can I play against other people online?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. Nightfall Chess has no online multiplayer, no lobbies and no matchmaking against humans. Every opponent is an on-device bot. Pass &amp; Play on one device is the only way to play another person.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- This website -->
+      <section class="faq-group" aria-labelledby="website">
+        <h3 class="faq-group__title" id="website">This website</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>Are the screenshots on this site real app screenshots?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. Three gallery cards are official bundled artwork that ships with the app. The other seven are labelled &ldquo;Screenshot pending&rdquo; placeholders, because the repository has not committed any runtime device screenshots yet. The board demos on the home page and puzzles page are built in the browser from the app&rsquo;s bundled piece art and are captioned as illustrative previews.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Why show &ldquo;Screenshot pending&rdquo; cards at all?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>The project README tracks seven primary views that contributors plan to capture, from the home dashboard to game review. Showing those slots as clearly labelled placeholders keeps the roadmap visible without pretending the captures exist.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Is the board demo the same engine as the app?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. The Opera Game replay and the Hiwsz puzzle on this site are lightweight JavaScript demonstrations for the browser. The real games, engine and puzzle modes live inside the Android APK.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How was this website built?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>It is a static site: hand-written HTML, CSS and vanilla JavaScript with no frameworks, no trackers and no cookies. A small Python script in <code>tools/build.py</code> assembles the pages from partials in <code>src/</code>.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="faq-group" aria-labelledby="contact">
+        <h3 class="faq-group__title" id="contact">Contact &amp; community</h3>
+        <div class="faq-list" data-faq-group>
+          <details class="faq">
+            <summary>Is there a Discord server or community chat?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No. The project does not run a Discord server or any other chat community, and this site does not link to one.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>How do I report a bug or request a feature?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>Open an issue on the GitHub repository: <a href="{{repo}}/issues" target="_blank" rel="noopener noreferrer">github.com/lexxyxyforger/NIGHTFALL-CHESS/issues</a>. Include your Android version, device model and the exact steps to reproduce the problem.</p>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>Can I email the developer?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span></summary>
+            <div class="faq__body">
+              <p>No public email address is published. GitHub Issues is the only listed contact channel, and any future channel will be announced there and on the <a href="{{root}}pages/about.html#contact">About page</a>.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+{{cta}}
