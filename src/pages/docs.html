@@ -66,11 +66,37 @@
         <nav class="docs-toc" data-docs-toc hidden aria-label="On this page"></nav>
 
         <div class="docs-prose" data-docs-body aria-live="polite">
-          <p class="muted">Loading repository documentation from GitHub…</p>
+          {{prerender_docs_readme}}
         </div>
 
         <nav class="docs-pager" data-docs-pager aria-label="Previous and next documentation pages"></nav>
       </article>
+    </div>
+
+    <div class="mt-4">
+      <h2>Essential Offline Chess &amp; Training Guides</h2>
+      <div class="grid grid--2 grid--stretch mt-2">
+        <article class="card card--hover">
+          <h3 class="card__title">Play Chess Offline on Android</h3>
+          <p class="card__text">Step-by-step APK verification, arm64 compatibility, zero internet permission, and local JSON/PGN backups.</p>
+          <a class="card__link" href="{{root}}pages/guide-offline-chess-android.html">Read offline chess guide <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </article>
+        <article class="card card--hover">
+          <h3 class="card__title">How Stockfish 17.1 AI Works</h3>
+          <p class="card__text">Explore native <code class="inline">libstockfish.so</code> UCI search, 31 originals, 10 Pro bots, and 72 anime-pack opponents.</p>
+          <a class="card__link" href="{{root}}pages/guide-stockfish-ai-android.html">Read Stockfish AI guide <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </article>
+        <article class="card card--hover">
+          <h3 class="card__title">46,345 Puzzles &amp; 7,981 Openings</h3>
+          <p class="card__text">Learn Puzzle Rush, Survival, Streak, 15 theme filters, 10 lessons, and 11 offline endgame drills.</p>
+          <a class="card__link" href="{{root}}pages/guide-chess-puzzles-training.html">Read puzzles &amp; training guide <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </article>
+        <article class="card card--hover">
+          <h3 class="card__title">Elo Ratings, Clocks &amp; Game Analysis</h3>
+          <p class="card__text">Deep dive into 7 local Elo pools, 20 Ranked League tiers, Bullet/Blitz/Rapid clocks, and 11 move labels.</p>
+          <a class="card__link" href="{{root}}pages/guide-elo-time-controls-analysis.html">Read Elo &amp; analysis guide <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </article>
+      </div>
     </div>
   </div>
 </section>

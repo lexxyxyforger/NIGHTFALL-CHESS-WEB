@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Play Chess Offline on Android | Nightfall Chess Guide</title>
+  <meta name="description" content="Learn how to play chess offline on Android using Nightfall Chess: zero INTERNET permission, arm64-v8a APK install, SHA-256 verification and PGN/JSON backups.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nightfall-chess-smoky.vercel.app/pages/guide-offline-chess-android.html">
+  <meta name="theme-color" content="#262522">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Nightfall Chess">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="How to Play Chess Offline on Android">
+  <meta property="og:description" content="Install and play Nightfall Chess offline on Android 8.0+ without an internet connection, ads or accounts.">
+  <meta property="og:url" content="https://nightfall-chess-smoky.vercel.app/pages/guide-offline-chess-android.html">
+  <meta property="og:image" content="https://nightfall-chess-smoky.vercel.app/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Play Chess Offline on Android">
+  <meta name="twitter:description" content="Install and play Nightfall Chess offline on Android 8.0+ without an internet connection, ads or accounts.">
+  <meta name="twitter:image" content="https://nightfall-chess-smoky.vercel.app/assets/images/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Nightfall Chess artwork with the tagline Your Chess. Your Rules.">
+
+  <!-- Icons and manifest -->
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+
+  <!-- Styles: fonts are self-hosted subset WOFF2 files -->
+  <link rel="preload" href="../assets/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <!-- Flag JS early so reveal animations do not flash, while no-JS keeps full visibility -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Play Chess Offline on Android Without an Account or Internet Permission",
+      "description": "Learn how to play chess offline on Android using Nightfall Chess: zero INTERNET permission, arm64-v8a APK install, SHA-256 verification and PGN/JSON backups.",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "inLanguage": "en",
+      "image": "https://nightfall-chess-smoky.vercel.app/assets/images/og-cover.jpg",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://nightfall-chess-smoky.vercel.app/pages/guide-offline-chess-android.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Nightfall Chess Contributors",
+        "url": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nightfall Chess Contributors",
+        "url": "https://github.com/lexxyxyforger/NIGHTFALL-CHESS"
+      },
+      "isPartOf": {
+        "@id": "https://nightfall-chess-smoky.vercel.app/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://nightfall-chess-smoky.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Documentation",
+          "item": "https://nightfall-chess-smoky.vercel.app/pages/docs.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Play Chess Offline on Android",
+          "item": "https://nightfall-chess-smoky.vercel.app/pages/guide-offline-chess-android.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="" data-root="../">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Inline icon sprite: 24x24 stroke icons, single source for every page. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16 9.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4Z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M5.5 15.5h-1A1.5 1.5 0 0 1 3 14V4.5A1.5 1.5 0 0 1 4.5 3H14a1.5 1.5 0 0 1 1.5 1.5v1"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/><rect x="13.5" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-step-back" viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5.5 9 12l10 6.5Z"/></symbol>
+  <symbol id="i-step-forward" viewBox="0 0 24 24"><path d="M18 5v14"/><path d="m5 5.5 10 6.5-10 6.5Z"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.2" r="1"/><circle cx="9" cy="13" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1" fill="currentColor" stroke="none"/><path d="M9 16.5h6"/><path d="M2 12.5V15M22 12.5V15"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+  <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="m3 3 18 18"/><path d="M8.5 8.7A11.5 11.5 0 0 1 21 10.7"/><path d="M5 13.2a10.4 10.4 0 0 1 3.1-2.1"/><path d="M1.8 8.7a15.5 15.5 0 0 1 4.1-2.5"/><path d="M13.4 13.5a5.3 5.3 0 0 1 3.6 1.6"/><path d="M8.9 16.2a5.2 5.2 0 0 1 4.3-1.4"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M19.4 7.9a1 1 0 0 0 .3.8l1.6 1.6a2.4 2.4 0 0 1 0 3.4l-1.6 1.6a1 1 0 0 1-.9.3c-.5-.1-.8-.5-1-.9a2.5 2.5 0 1 0-3.2 3.2c.4.2.8.5.9 1a1 1 0 0 1-.3.8l-1.6 1.6a2.4 2.4 0 0 1-3.4 0l-1.6-1.6a1 1 0 0 0-.9-.3c-.5.1-.8.5-1 1a2.5 2.5 0 1 1-3.2-3.2c.5-.2.9-.5 1-1a1 1 0 0 0-.3-.9L2.6 13.7a2.4 2.4 0 0 1 0-3.4l1.6-1.6a1 1 0 0 1 .9-.3c.5.1.9.5 1 1a2.5 2.5 0 1 0 3.3-3.2c-.5-.2-.9-.6-1-1.1a1 1 0 0 1 .3-.9l1.5-1.5a2.4 2.4 0 0 1 3.4 0l1.6 1.6a1 1 0 0 0 .9.3c.5-.1.8-.5 1-1a2.5 2.5 0 1 1 3.2 3.2c-.5.2-.9.5-1 1Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 3.5v17h17"/><path d="m7 15 4-4 3 2.5 5-6.5"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12Z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.2 11"/><path d="M17 6h3v1.5A3.5 3.5 0 0 1 16.8 11"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.7-6.2"/><path d="M3.5 4.5V10h5.5"/><path d="M12 8v4l3 2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6"/><path d="M17.5 14.2A6.5 6.5 0 0 1 21.5 20"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 8 4.5 4L12 5l4.5 7L21 8l-2 11H5Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 19.5 6v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+  <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3.5 12.5 8.5 4.7 8.5-4.7"/><path d="m3.5 16.5 8.5 4.7 8.5-4.7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z"/><path d="M8.5 7.5h7M8.5 11h5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.2-4.2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 5h12l-2.5 4L17 13H5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><circle cx="4" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></symbol>
+</svg>
+
+  <header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="container site-header__inner">
+    <a class="brand" href="../index.html" aria-label="Nightfall Chess home">
+      <img class="brand__mark" src="../assets/icons/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand__text">
+        <span class="brand__name">NIGHTFALL CHESS</span>
+        <span class="brand__sub">OFFLINE CHESS</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../index.html">Home</a></li>
+        <li class="nav-dropdown">
+          <button class="site-nav__link nav-dropdown__toggle" type="button" aria-expanded="false" aria-controls="features-menu">
+            Features
+            <svg class="icon icon--xs nav-dropdown__chev" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+          </button>
+          <div class="nav-dropdown__panel" id="features-menu" hidden>
+            <a class="nav-dropdown__item" href="../pages/features.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></span>
+              <span><strong>All features</strong><small>Play, train, analyze and customize</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/ai.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-bot"></use></svg></span>
+              <span><strong>AI opponents</strong><small>113 bots, from Wisp to Stockfish 17.1</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/puzzles.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-puzzle"></use></svg></span>
+              <span><strong>Puzzles &amp; training</strong><small>46,345 tactics puzzles and drill rooms</small></span>
+            </a>
+            <a class="nav-dropdown__item" href="../pages/analysis.html">
+              <span class="nav-dropdown__icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span>
+              <span><strong>Game review &amp; analysis</strong><small>Move labels, accuracy and eval graph</small></span>
+            </a>
+          </div>
+        </li>
+        <li><a class="site-nav__link" href="../pages/download.html">Download</a></li>
+        <li><a class="site-nav__link is-active" href="../pages/docs.html" aria-current="page">Docs</a></li>
+        <li><a class="site-nav__link" href="../pages/updates.html">Updates</a></li>
+        <li><a class="site-nav__link" href="../pages/about.html">About</a></li>
+        <li><a class="site-nav__link" href="../pages/faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm header-cta" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/4.0.0/app-release.apk" data-apk-link>
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+        <span class="header-cta__label">Download APK</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <main id="main-content" tabindex="-1">
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><a href="../pages/docs.html">Documentation</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Play Chess Offline on Android</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Offline Android Chess Guide</p>
+        <h1>How to play chess offline on Android without an account or internet permission.</h1>
+        <p class="page-hero__lead">A practical guide to playing, training, and backing up your chess progress locally with Nightfall Chess on Android 8.0+ arm64-v8a devices.</p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/4.0.0/app-release.apk" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 71.3 MB</span>
+          </a>
+          <a class="btn btn--outline btn--lg" href="../pages/download.html#verify">Verify SHA-256 checksum</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDE CONTENT ============================== -->
+<section class="section theme-light">
+  <div class="container stack stack--lg">
+    <article class="card">
+      <h2>Why true offline chess requires zero network permissions</h2>
+      <p>Many mobile chess apps still require an internet connection to authenticate an account, fetch puzzles from a remote API, or run cloud engine analysis. Nightfall Chess omits <code class="inline">android.permission.INTERNET</code> from its Android manifest altogether: all game rules, 46,345 Lichess CC0 puzzles, 7,981 ECO openings, and the Stockfish 17.1 binary (<code class="inline">libstockfish.so</code>) ship inside the APK itself.</p>
+      <ul class="mini-facts mt-2">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Airplane mode ready:</strong> Start AI matches, Puzzle Rush runs, and game reviews mid-flight or on the subway.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Local storage only:</strong> Player profiles, ratings across 7 pools, PGN archives, and 20-tier league standings live in Room SQLite v4 and Preferences DataStore.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Pass &amp; Play on one screen:</strong> Play over-the-board games against a friend locally without creating accounts.</span></li>
+      </ul>
+    </article>
+
+    <div class="grid grid--2 grid--stretch">
+      <article class="card">
+        <h2>How to install the Nightfall Chess APK safely</h2>
+        <ol class="check-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>1. Check device compatibility:</strong> Confirm your phone or tablet runs <strong>Android 8.0+ (API 26+)</strong> with an <strong>arm64-v8a</strong> processor and free storage beyond the 71.3 MB APK download.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>2. Download from verified GitHub Releases:</strong> Use the official <a href="../pages/download.html">Nightfall Chess Download page</a> pointing to <code class="inline">app-release.apk</code> on tag <span data-gh-tag>4.0.0</span>.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>3. Check the SHA-256 digest:</strong> Verify the downloaded file against the published checksum on your computer or terminal before sideloading.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>4. Allow browser/file-manager installs:</strong> Confirm Android&rsquo;s one-time install permission prompt and launch Nightfall Chess with zero sign-in steps.</span></li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>Backing up games and switching Android devices</h2>
+        <p>Because there is no cloud account synchronization, you stay in direct control of your archive:</p>
+        <ul class="dot-list mt-2">
+          <li>Export finished games cleanly as standard <strong>PGN</strong> files or import positions using FEN strings and Android share intents.</li>
+          <li>Use Nightfall&rsquo;s built-in <strong>versioned JSON backup export</strong> in player settings to back up profiles, ratings, achievements, and preferences offline.</li>
+          <li>Explore <a href="../pages/features.html">every offline game mode and 9 chess variants</a> or review <a href="../pages/faq.html#offline">common offline questions</a>.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="callout">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>Continue reading:</strong> Learn how <a href="../pages/guide-stockfish-ai-android.html">Stockfish 17.1 AI bots run offline</a>, or explore the full <a href="../pages/docs.html">GitHub Documentation Center</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="brand" href="../index.html" aria-label="Nightfall Chess home">
+          <img class="brand__mark" src="../assets/icons/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand__text">
+            <span class="brand__name">NIGHTFALL CHESS</span>
+            <span class="brand__sub">OFFLINE CHESS</span>
+          </span>
+        </a>
+        <p class="site-footer__tagline">Your Chess. Your Rules.</p>
+        <p class="site-footer__blurb">An offline-first Android chess platform powered by Stockfish 17.1. No accounts, no ads and no network permission.</p>
+        <a class="btn btn--primary btn--sm" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/4.0.0/app-release.apk" data-apk-link>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 71.3 MB</span>
+        </a>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Explore features">
+        <h2 class="site-footer__heading">Explore</h2>
+        <ul>
+          <li><a href="../pages/features.html">All features</a></li>
+          <li><a href="../pages/ai.html">AI opponents</a></li>
+          <li><a href="../pages/puzzles.html">Puzzles &amp; training</a></li>
+          <li><a href="../pages/analysis.html">Game review &amp; analysis</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Get Nightfall">
+        <h2 class="site-footer__heading">Get Nightfall</h2>
+        <ul>
+          <li><a href="../pages/download.html">Download &amp; install</a></li>
+          <li><a href="../pages/download.html#verify">Verify the APK</a></li>
+          <li><a href="../pages/docs.html">Documentation center</a></li>
+          <li><a href="../pages/guide-offline-chess-android.html">Offline chess guide</a></li>
+          <li><a href="../pages/updates.html">Release notes &amp; roadmap</a></li>
+          <li><a href="../pages/faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Project">
+        <h2 class="site-footer__heading">Project</h2>
+        <ul>
+          <li><a href="../pages/about.html">About &amp; credits</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
+          <li><a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
+          <li><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">License: GPL-3.0</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__notice">
+      <span><strong>Developer:</strong> Nightfall Chess Contributors.</span>
+      <span><strong>Contact:</strong> GitHub Issues is the only listed channel. No public email address or chat server is published yet, so treat direct contact as a placeholder until one is announced.</span>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>&copy; <span data-year>2026</span> Nightfall Chess Contributors. Free software under the GNU GPL-3.0. Stockfish 17.1 is bundled under GPL-3.0; puzzle and opening data are CC0.</p>
+      <p>Static site, no trackers. <a href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+  <div class="mobile-menu__backdrop" id="mobile-menu-backdrop" hidden></div>
+<div class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
+  <nav aria-label="Mobile primary navigation">
+    <a class="mobile-menu__link" href="../index.html">
+      Home
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Explore features</p>
+    <a class="mobile-menu__link" href="../pages/features.html">
+      All features
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/ai.html">
+      AI opponents
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/puzzles.html">
+      Puzzles &amp; training
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/analysis.html">
+      Game review &amp; analysis
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Product</p>
+    <a class="mobile-menu__link" href="../pages/download.html">
+      Download &amp; install
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/updates.html">
+      Updates
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link is-active" href="../pages/docs.html" aria-current="page">
+      Documentation
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="../pages/faq.html">
+      FAQ
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+
+    <p class="mobile-menu__group-title">Project</p>
+    <a class="mobile-menu__link" href="../pages/about.html">
+      About &amp; credits
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </a>
+    <a class="mobile-menu__link" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS" target="_blank" rel="noopener noreferrer">
+      GitHub repository
+      <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+    </a>
+  </nav>
+
+  <div class="mobile-menu__actions">
+    <a class="btn btn--primary btn--block" href="https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/4.0.0/app-release.apk" data-apk-link>
+      <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+      <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 71.3 MB</span>
+    </a>
+    <a class="btn btn--outline btn--block" href="../pages/download.html#install">Installation guide</a>
+  </div>
+  <p class="mobile-menu__meta">Release <span data-gh-tag>4.0.0</span> &middot; <span data-gh-min-android>Android 8.0+</span> &middot; <span data-gh-abi>arm64-v8a</span> &middot; No account needed.</p>
+</div>
+
+  
+
+  <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script defer src="../js/navigation.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/cache-manager.js"></script>
+  <script defer src="../js/github-api.js"></script>
+  <script defer src="../js/asset-manager.js"></script>
+  <script defer src="../js/markdown-renderer.js"></script>
+  <script defer src="../js/release-manager.js"></script>
+  <script defer src="../js/feature-manager.js"></script>
+  <script defer src="../js/download.js"></script>
+  <script defer src="../js/site-renderer.js"></script>
+  
+</body>
+</html>

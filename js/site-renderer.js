@@ -129,8 +129,12 @@
     var host = document.querySelector('[data-gh-screenshots-gallery]');
     var countBadge = document.querySelector('[data-gh-screenshots-count]');
     if (!host) return;
+    if (!assetIndex) {
+      if (host.querySelector('.gh-shot-card')) return;
+      return;
+    }
 
-    var screenshots = (assetIndex && Array.isArray(assetIndex.screenshots)) ? assetIndex.screenshots : [];
+    var screenshots = Array.isArray(assetIndex.screenshots) ? assetIndex.screenshots : [];
     if (countBadge) {
       countBadge.textContent = screenshots.length
         ? screenshots.length + ' official captures'
@@ -574,11 +578,18 @@
         ]).then(function (subResults) {
           var treeRes = subResults[0];
           var readmeRes = subResults[1];
-          if (treeRes && treeRes.data && NF.assets) {
-            state.assetIndex = NF.assets.indexTree(treeRes.data, branch);
-          }
           if (readmeRes && readmeRes.data) {
             state.parsedReadme = NF.features.parseReadme(readmeRes.data, state.siteData);
+          }
+          if (treeRes && treeRes.data && NF.assets) {
+            state.assetIndex = NF.assets.indexTree(treeRes.data, branch);
+          } else if (!state.assetIndex && NF.github.fetchLocalSnapshot && NF.assets) {
+            return NF.github.fetchLocalSnapshot().then(function (snapJson) {
+              if (snapJson && Array.isArray(snapJson.treePaths)) {
+                var nodes = snapJson.treePaths.map(function (p) { return { path: p, type: 'blob' }; });
+                state.assetIndex = NF.assets.indexTree({ tree: nodes }, snapJson.branch || branch);
+              }
+            }).catch(function () {});
           }
         });
       });
@@ -587,15 +598,23 @@
       if (!state.parsedReadme && state.siteData) {
         state.parsedReadme = NF.features.parseReadme('', state.siteData);
       }
-      /* Always try live raw README even if REST API is rate-limited */
+      /* Always try live raw README + bundled snapshot even if REST API is rate-limited */
       return Promise.all([
         NF.github.fetchReadme('main', { force: false }).catch(function () { return null; }),
-        NF.github.fetchLocalReleaseData().catch(function () { return null; })
+        NF.github.fetchLocalReleaseData().catch(function () { return null; }),
+        NF.github.fetchLocalSnapshot ? NF.github.fetchLocalSnapshot().catch(function () { return null; }) : Promise.resolve(null)
       ]).then(function (fbResults) {
         var readmeRes = fbResults[0];
         var relJson = fbResults[1];
+        var snapJson = fbResults[2];
         if (readmeRes && readmeRes.data) {
           state.parsedReadme = NF.features.parseReadme(readmeRes.data, state.siteData);
+        } else if (snapJson && snapJson.readme) {
+          state.parsedReadme = NF.features.parseReadme(snapJson.readme, state.siteData);
+        }
+        if (!state.assetIndex && snapJson && Array.isArray(snapJson.treePaths) && NF.assets) {
+          var treeNodes = snapJson.treePaths.map(function (p) { return { path: p, type: 'blob' }; });
+          state.assetIndex = NF.assets.indexTree({ tree: treeNodes }, snapJson.branch || 'main');
         }
         if (!state.releases && relJson && relJson.release) {
           var rel = relJson.release;

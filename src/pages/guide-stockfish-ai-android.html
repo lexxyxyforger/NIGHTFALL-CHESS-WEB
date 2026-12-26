@@ -1,0 +1,57 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><a href="{{root}}pages/ai.html">AI Opponents</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Stockfish 17.1 Chess AI Guide</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Chess AI Architecture Guide</p>
+        <h1>How Stockfish 17.1 and 113 offline AI opponents work on Android.</h1>
+        <p class="page-hero__lead">From novice 350 Elo bots to unrestricted Stockfish 17.1 at 3200 Elo, see how Nightfall Chess executes local UCI search on your phone&rsquo;s arm64 CPU.</p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{root}}pages/ai.html#roster">Browse AI opponent roster</a>
+          <a class="btn btn--outline btn--lg" href="{{root}}pages/analysis.html">See post-game Stockfish review</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDE CONTENT ============================== -->
+<section class="section theme-light">
+  <div class="container stack stack--lg">
+    <article class="card">
+      <h2>Native on-device UCI engine (no cloud CPU)</h2>
+      <p>Nightfall Chess packages a compiled native <code class="inline">libstockfish.so</code> binary for <strong>arm64-v8a</strong> devices alongside a coroutine-backed Universal Chess Interface (UCI) manager. Every move decision, hint, Multi-PV principal variation, and post-game accuracy scan runs directly on your device hardware without waiting on remote servers.</p>
+    </article>
+
+    <div class="grid grid--3 grid--stretch">
+      <article class="card">
+        <h3>31 Originals (350 to 3200 Elo)</h3>
+        <p>Start against beginner bots such as Wisp (350) that allow natural human-style oversights, progress through club and master tiers, and face Sovereign (2650) or unrestricted Stockfish 17.1 (3200).</p>
+      </article>
+      <article class="card">
+        <h3>10 Pro Style Specialists</h3>
+        <p>Each Pro archetype biases Stockfish search settings and opening choices toward distinct chess habits: sharp gambits, speed blitz pressure, tactical complications, or quiet endgame squeezing.</p>
+      </article>
+      <article class="card">
+        <h3>72 Anime Pack &amp; Custom Bots</h3>
+        <p>Three themed packs (Starlight Vanguard, Crimson Blades, Mythic Echoes) plus Shadow Mirror, a free Elo dial from 300 to 3200, and local JSON bot import expand training variety indefinitely.</p>
+      </article>
+    </div>
+
+    <div class="callout">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>Next steps:</strong> Pair bot sparring with <a href="{{root}}pages/guide-chess-puzzles-training.html">46,345 offline chess puzzles</a> or review <a href="{{root}}pages/guide-elo-time-controls-analysis.html">how post-game accuracy scoring works</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://nightfallchess.example/sitemap.xml
+Sitemap: https://nightfall-chess-smoky.vercel.app/sitemap.xml

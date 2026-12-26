@@ -190,6 +190,14 @@
     });
   }
 
+  function fetchLocalSnapshot() {
+    var url = NF.root() + 'assets/data/github-snapshot.json';
+    return window.fetch(url, { method: 'GET' }).then(function (res) {
+      if (!res.ok) throw new Error('github-snapshot.json HTTP ' + res.status);
+      return res.json();
+    });
+  }
+
   NF.github = {
     REPO_OWNER: REPO_OWNER,
     REPO_NAME: REPO_NAME,
@@ -207,6 +215,7 @@
     fetchRawFile: fetchRawFile,
     fetchReadme: fetchReadme,
     fetchLocalSiteData: fetchLocalSiteData,
-    fetchLocalReleaseData: fetchLocalReleaseData
+    fetchLocalReleaseData: fetchLocalReleaseData,
+    fetchLocalSnapshot: fetchLocalSnapshot
   };
 })();

@@ -7,20 +7,20 @@
   var NF = (window.NF = window.NF || {});
 
   var RELEASE = {
-    tag: '1.3.0',
-    title: 'NIGHTFALL CHESS V1.3.0',
-    publishedAt: '2026-12-25T21:54:00Z',
-    fileName: 'nightfall-chess.apk',
-    sizeBytes: 70430760,
-    sizeLabel: '70.4 MB (67.2 MiB)',
-    sha256: 'd4b8a96b2d114025994da9a393d400ee082e1429cc0af7d7b211a49932cd946d',
+    tag: '4.0.0',
+    title: 'NIGHTFALL CHESS v4.0.0 | PHANTOM ASCENSION',
+    publishedAt: '2026-12-26T17:41:50Z',
+    fileName: 'app-release.apk',
+    sizeBytes: 71325128,
+    sizeLabel: '71.3 MB (68.0 MiB)',
+    sha256: 'd1f42f8d3386be3e3eff2302d3a4183410f964ef694c6c80fd6f7d80c8b8a95f',
     minAndroid: 'Android 8.0 (API 26)',
     targetSdk: 35,
     abi: 'arm64-v8a',
     packageName: 'com.nightfall.chess',
     downloadUrl:
-      'https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/1.3.0/nightfall-chess.apk',
-    releasePageUrl: 'https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/tag/1.3.0',
+      'https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/download/4.0.0/app-release.apk',
+    releasePageUrl: 'https://github.com/lexxyxyforger/NIGHTFALL-CHESS/releases/tag/4.0.0',
     hasApk: true
   };
 

@@ -1,0 +1,51 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><a href="{{root}}pages/analysis.html">Game Analysis</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Elo, Time Controls &amp; Analysis</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Ratings, Clocks &amp; Review Guide</p>
+        <h1>Chess Elo ratings, Bullet vs Blitz vs Rapid clocks, and Stockfish game analysis.</h1>
+        <p class="page-hero__lead">Understand Nightfall Chess&rsquo;s 7 local rating pools, 20 Ranked League tiers, time-control presets, and 11-tier move classification engine.</p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{root}}pages/analysis.html">Inspect analysis chart</a>
+          <a class="btn btn--outline btn--lg" href="{{root}}pages/features.html#league">View Ranked League tiers</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDE CONTENT ============================== -->
+<section class="section theme-light">
+  <div class="container stack stack--lg">
+    <div class="grid grid--2 grid--stretch">
+      <article class="card">
+        <h2>Bullet, Blitz, Rapid, Classical &amp; 7 rating pools</h2>
+        <p>Nightfall Chess tracks local ELO separately across <strong>Bullet</strong> (1+0, 1+1, 2+1), <strong>Blitz</strong> (3+0, 3+2, 5+0, 5+3), <strong>Rapid</strong> (10+0, 10+5, 15+10), <strong>Classical</strong> (30+0, 30+20), <strong>Puzzle</strong>, <strong>Training</strong>, and <strong>Variant</strong> pools, alongside custom base/increment/delay clocks.</p>
+        <p class="mt-2">Standard expected-score calculations adjust K-factors (<code class="inline">K=40</code>, <code class="inline">24</code>, <code class="inline">16</code>) as your local game count grows, feeding 20 Ranked League divisions from Bronze III (0 Elo) up to Legendary (2800 Elo).</p>
+      </article>
+
+      <article class="card">
+        <h2>How offline Stockfish 17.1 game review scores your play</h2>
+        <p>After finishing any game offline, automatic review evaluates each ply with Stockfish 17.1 and classifies moves across 11 clear categories: Brilliant (<code class="inline">!!</code>), Great (<code class="inline">!</code>), Tricky (<code class="inline">!?</code>), Best, Excellent, Good, Book, Inaccuracy (<code class="inline">?!</code>), Mistake (<code class="inline">?</code>), Miss, and Blunder (<code class="inline">??</code>).</p>
+        <p class="mt-2">Interactive evaluation graphs highlight critical swings so you can open Multi-PV lines locally and inspect missed tactics without waiting on cloud queues.</p>
+      </article>
+    </div>
+
+    <div class="callout">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>Related reading:</strong> Play through all <a href="{{root}}pages/guide-chess-puzzles-training.html">46,345 tactical puzzles</a>, review <a href="{{root}}pages/guide-offline-chess-android.html">offline APK installation steps</a>, or check <a href="{{root}}pages/updates.html">release updates</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>

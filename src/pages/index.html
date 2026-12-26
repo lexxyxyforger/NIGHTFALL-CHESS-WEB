@@ -20,16 +20,16 @@
       <p class="hero__proof" data-gh-apk-availability hidden></p>
 
       <ul class="hero__proof">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> <span data-gh-apk-size>70.4 MB</span> APK</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> <span data-gh-apk-size>71.3 MB</span> APK</li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> <span data-gh-min-android>Android 8.0+</span> &middot; <span data-gh-abi>arm64-v8a</span></li>
         <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg> No account, no ads</li>
       </ul>
 
       <div class="hero__release">
-        <img src="{{root}}assets/icons/app-icon-512.png" alt="" width="48" height="48" decoding="async">
+        <img src="{{root}}assets/icons/app-icon-512.png" alt="Nightfall Chess Android app icon" width="48" height="48" decoding="async">
         <div>
-          <strong data-gh-release-title>NIGHTFALL CHESS V1.3.0</strong>
-          <span>GitHub Release <span data-gh-tag>1.3.0</span> &middot; <span data-gh-release-date>Dec 25, 2026</span> &middot; synced with GitHub Releases</span>
+          <strong data-gh-release-title>NIGHTFALL CHESS v4.0.0 | PHANTOM ASCENSION</strong>
+          <span>GitHub Release <span data-gh-tag>4.0.0</span> &middot; <span data-gh-release-date>Dec 26, 2026</span> &middot; synced with GitHub Releases</span>
         </div>
       </div>
 
@@ -400,13 +400,13 @@
       <div class="shot-block__head">
         <div>
           <h3>Official Android Application Screenshots</h3>
-          <p>Loaded dynamically from the GitHub repository tree (<code class="inline">assets/Chess/</code>). Never mocked or fabricated.</p>
+          <p>Loaded dynamically from the GitHub repository tree (<code class="inline">assets/Chess/</code>) and pre-rendered for instant discovery. Never mocked or fabricated.</p>
         </div>
-        <span class="pill pill--green" data-gh-screenshots-count>Loading captures…</span>
+        <span class="pill pill--green" data-gh-screenshots-count>{{prerender_screenshots_count}}</span>
       </div>
 
       <div data-gh-screenshots-gallery aria-live="polite">
-        <p class="muted">Discovering screenshots from GitHub repository…</p>
+        {{prerender_screenshots}}
       </div>
     </div>
   </div>
@@ -592,14 +592,14 @@
         <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-wifi-off"></use></svg></span>
         <div>
           <h3>No network permission in the APK</h3>
-          <p>Verified with <code class="inline">aapt2</code> on release 1.3.0: only Android&rsquo;s internal <code class="inline">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> is present. No analytics, no crash reporters and no ad SDKs.</p>
+          <p>Verified in the manifest: <code class="inline">android.permission.INTERNET</code> is absent (only internal <code class="inline">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> exists). No analytics, no crash reporters and no ad SDKs. <a href="{{root}}pages/guide-offline-chess-android.html">Read the offline chess guide</a>.</p>
         </div>
       </div>
       <div class="limit-card">
         <span class="limit-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
         <div>
           <h3>Bundled Stockfish 17.1 &amp; datasets</h3>
-          <p>Native <code class="inline">libstockfish.so</code> (arm64-v8a), all 46,345 CC0 puzzles and 7,981 ECO opening lines live inside the 70.4 MB package ready to run offline.</p>
+          <p>Native <code class="inline">libstockfish.so</code> (arm64-v8a), all 46,345 CC0 puzzles and 7,981 ECO opening lines live inside the <span data-gh-apk-size>71.3 MB</span> package ready to run offline.</p>
         </div>
       </div>
       <div class="limit-card">
@@ -639,7 +639,7 @@
           <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
         </summary>
         <div class="faq__body">
-          <p>The published <code class="inline">nightfall-chess.apk</code> requires <strong>Android 8.0 or newer (API 26+)</strong> on an <strong>arm64-v8a</strong> device and takes 70.4 MB before install. Most modern Android phones are arm64-v8a; 32-bit ARM devices, x86_64 emulators, iOS and desktop OSes are not supported by this build.</p>
+          <p>The published Android APK requires <strong>Android 8.0 or newer (API 26+)</strong> on an <strong>arm64-v8a</strong> device and takes around <span data-gh-apk-size>71.3 MB</span> before install. Most modern Android phones are arm64-v8a; 32-bit ARM devices, x86_64 emulators, iOS and desktop OSes are not supported by this build.</p>
         </div>
       </details>
 
@@ -669,7 +669,7 @@
           <span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
         </summary>
         <div class="faq__body">
-          <p>Download <code class="inline">nightfall-chess.apk</code> only from the verified GitHub 1.3.0 release and compare its SHA-256 hash against <code class="inline">d4b8a96b2d114025994da9a393d400ee082e1429cc0af7d7b211a49932cd946d</code>. Step-by-step <code class="inline">sha256sum</code> and PowerShell commands are on the <a href="{{root}}pages/download.html#verify">Download &amp; verify page</a>.</p>
+          <p>Download <code class="inline" data-gh-apk-name>app-release.apk</code> only from the official <a href="{{releases}}/tag/4.0.0" data-gh-release-link target="_blank" rel="noopener noreferrer">GitHub Releases</a> page and verify its SHA-256 hash against the checksum shown on the <a href="{{root}}pages/download.html#verify">Download &amp; verify page</a>.</p>
         </div>
       </details>
     </div>

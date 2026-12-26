@@ -1,0 +1,72 @@
+<!-- ============================== PAGE HERO ============================== -->
+<section class="page-hero page-hero--no-art">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{root}}index.html">Home</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><a href="{{root}}pages/docs.html">Documentation</a></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></li>
+        <li><span aria-current="page">Play Chess Offline on Android</span></li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <div class="page-hero__copy">
+        <p class="page-hero__kicker">Offline Android Chess Guide</p>
+        <h1>How to play chess offline on Android without an account or internet permission.</h1>
+        <p class="page-hero__lead">A practical guide to playing, training, and backing up your chess progress locally with Nightfall Chess on Android 8.0+ arm64-v8a devices.</p>
+        <div class="page-hero__actions">
+          <a class="btn btn--primary btn--lg" href="{{apk}}" data-apk-link>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            <span data-apk-btn-label data-prefix="Download APK">Download APK &middot; 71.3 MB</span>
+          </a>
+          <a class="btn btn--outline btn--lg" href="{{root}}pages/download.html#verify">Verify SHA-256 checksum</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== GUIDE CONTENT ============================== -->
+<section class="section theme-light">
+  <div class="container stack stack--lg">
+    <article class="card">
+      <h2>Why true offline chess requires zero network permissions</h2>
+      <p>Many mobile chess apps still require an internet connection to authenticate an account, fetch puzzles from a remote API, or run cloud engine analysis. Nightfall Chess omits <code class="inline">android.permission.INTERNET</code> from its Android manifest altogether: all game rules, 46,345 Lichess CC0 puzzles, 7,981 ECO openings, and the Stockfish 17.1 binary (<code class="inline">libstockfish.so</code>) ship inside the APK itself.</p>
+      <ul class="mini-facts mt-2">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Airplane mode ready:</strong> Start AI matches, Puzzle Rush runs, and game reviews mid-flight or on the subway.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Local storage only:</strong> Player profiles, ratings across 7 pools, PGN archives, and 20-tier league standings live in Room SQLite v4 and Preferences DataStore.</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>Pass &amp; Play on one screen:</strong> Play over-the-board games against a friend locally without creating accounts.</span></li>
+      </ul>
+    </article>
+
+    <div class="grid grid--2 grid--stretch">
+      <article class="card">
+        <h2>How to install the Nightfall Chess APK safely</h2>
+        <ol class="check-list">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>1. Check device compatibility:</strong> Confirm your phone or tablet runs <strong>Android 8.0+ (API 26+)</strong> with an <strong>arm64-v8a</strong> processor and free storage beyond the 71.3 MB APK download.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>2. Download from verified GitHub Releases:</strong> Use the official <a href="{{root}}pages/download.html">Nightfall Chess Download page</a> pointing to <code class="inline">app-release.apk</code> on tag <span data-gh-tag>4.0.0</span>.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>3. Check the SHA-256 digest:</strong> Verify the downloaded file against the published checksum on your computer or terminal before sideloading.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check-circle"></use></svg><span><strong>4. Allow browser/file-manager installs:</strong> Confirm Android&rsquo;s one-time install permission prompt and launch Nightfall Chess with zero sign-in steps.</span></li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>Backing up games and switching Android devices</h2>
+        <p>Because there is no cloud account synchronization, you stay in direct control of your archive:</p>
+        <ul class="dot-list mt-2">
+          <li>Export finished games cleanly as standard <strong>PGN</strong> files or import positions using FEN strings and Android share intents.</li>
+          <li>Use Nightfall&rsquo;s built-in <strong>versioned JSON backup export</strong> in player settings to back up profiles, ratings, achievements, and preferences offline.</li>
+          <li>Explore <a href="{{root}}pages/features.html">every offline game mode and 9 chess variants</a> or review <a href="{{root}}pages/faq.html#offline">common offline questions</a>.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="callout">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+      <div>
+        <p><strong>Continue reading:</strong> Learn how <a href="{{root}}pages/guide-stockfish-ai-android.html">Stockfish 17.1 AI bots run offline</a>, or explore the full <a href="{{root}}pages/docs.html">GitHub Documentation Center</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
